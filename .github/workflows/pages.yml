@@ -1,11 +1,8 @@
-name: Deploy SPIRITUM SANCTI to GitHub Pages
+name: Deploy Veteran Awareness Dublin 2026 to GitHub Pages
 
 on:
   push:
     branches: ["main"]
-    paths:
-      - "game/**"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -30,10 +27,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload game
+      - name: Upload complete website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "./game"
+          path: "."
 
       - name: Deploy
         id: deployment
