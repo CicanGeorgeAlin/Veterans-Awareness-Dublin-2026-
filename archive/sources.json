@@ -696,6 +696,37 @@
         "Only collections currently searchable or digitised through the portal can be discovered online; other records may require reading-room research.",
         "Ireland's wartime Emergency period is not equivalent to combat service in the Allied or Axis armed forces."
       ]
+    },
+    {
+      "id": "UK-TNA-WWI-ARMY-SOLDIERS",
+      "name": "UK National Archives — British Army soldiers of the First World War",
+      "country_scope": [
+        "United Kingdom",
+        "Ireland",
+        "British Empire and associated regiments within the guide's stated scope"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "British_Army_non_commissioned_officers",
+        "British_Army_other_ranks",
+        "selected_Indian_Army_personnel",
+        "British_Army_nurses_and_associated_service_categories_in_related_indexes"
+      ],
+      "source_type": "official_research_guide_to_individual_service_medal_pension_and_unit_records",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
+      "coverage_note": "The National Archives guide explains how to search surviving British Army WWI service records (WO 363 and WO 364), medal index cards (WO 372), campaign medal rolls (WO 329), pension material and unit war diaries. It is particularly relevant to people from Ireland who served in Irish or other regiments of the British Army before the establishment of the Irish Defence Forces.",
+      "access": "research_guide_public; many digitised service and medal records available through commercial partner websites; original records and catalogue access vary",
+      "ingestion": "manual_research_across_service_medal_and_pension_series; capture service number, regiment, rank, record series and partner URL",
+      "limitations": [
+        "Most WWI service records were destroyed following bomb and fire damage at the record office; surviving files are incomplete.",
+        "The guide primarily covers non-commissioned officers and other ranks, not commissioned officers.",
+        "Many online record images are available through paid partner services rather than freely on The National Archives website.",
+        "Medal index cards and medal rolls can identify service numbers and units but are not complete service histories and do not by themselves establish every posting or action.",
+        "Unit war diaries are unit-level records; most mention only officers by name and cannot independently prove an individual's service.",
+        "Commonwealth national forces' personnel records should be researched through their respective national archives."
+      ]
     }
   ]
 }
