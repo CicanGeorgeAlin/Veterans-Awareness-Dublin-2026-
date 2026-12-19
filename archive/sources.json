@@ -1445,6 +1445,230 @@
         "The database is compiled by local non-profit registers, so source depth and coverage may vary.",
         "Entries should be corroborated against original military rolls before treating service details as fully verified."
       ]
+    },
+    {
+      "id": "NL-NA-ARMY-NAVY-MUSTER-BOOKS-TO-1950",
+      "name": "Netherlands — National Archives Army and Navy personnel registers",
+      "country_scope": [
+        "Netherlands",
+        "Dutch East Indies (KNIL)",
+        "Dutch West Indies"
+      ],
+      "conflicts": [
+        "16th-century to 20th-century conflicts",
+        "WWI",
+        "WWII",
+        "colonial conflicts"
+      ],
+      "population": [
+        "Royal Netherlands Army officers and enlisted personnel",
+        "Royal Netherlands Navy personnel",
+        "Royal Netherlands Marines",
+        "Royal Netherlands East Indies Army (KNIL) personnel",
+        "West Indies military personnel"
+      ],
+      "source_type": "official_individual_military_personnel_registers_and_finding_aids",
+      "url": "https://nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-en-marinepersoneel",
+      "coverage_note": "The Dutch National Archives preserves administrative personnel registers (stamboeken) for Dutch Army and Navy personnel to approximately 1950. Its research guide links separate finding aids for Army officers 1813–1940/45, non-commissioned officers and soldiers 1813–1940, Navy personnel 1795–1940, KNIL officers and other ranks 1815–1950, and West Indies personnel 1815–1950.",
+      "access": "online research guides and catalogue; some registers digitised, others require archival consultation; access depends on series and privacy status",
+      "ingestion": "identify service branch, rank, time period and colonial or territorial force; follow the relevant finding aid and record the original register reference",
+      "limitations": [
+        "The holdings are distributed across multiple finding aids and series, not one universal name-search database.",
+        "Researchers often need rank and approximate service period.",
+        "Some records concern colonial forces and must be described with their historical context.",
+        "A register entry is not necessarily a complete service narrative."
+      ]
+    },
+    {
+      "id": "NL-MOD-PERSONNEL-DOSSIERS",
+      "name": "Netherlands — Ministry of Defence personnel dossiers and service histories",
+      "country_scope": [
+        "Netherlands"
+      ],
+      "conflicts": [
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Former Dutch armed forces personnel",
+        "Former Dutch military civilian personnel"
+      ],
+      "source_type": "official_individual_personnel_file_request_service",
+      "url": "https://www.defensie.nl/onderwerpen/a/archief/persoonsarchief",
+      "coverage_note": "The Dutch Ministry of Defence retains personnel dossiers and service histories for former military and civilian staff. A service history can summarize career, postings, ranks, training and deployments; a personnel dossier may contain supporting documents. Requests can also concern deceased persons, subject to privacy rights and applicable conditions.",
+      "access": "formal request through the Ministry's privacy-rights procedure; the Ministry says it normally responds within one month, with possible extension",
+      "ingestion": "submit full identifying details and evidence of eligibility; preserve the Ministry response and any supplied document references",
+      "limitations": [
+        "This is a request service, not a public searchable personnel database.",
+        "Access may be limited by privacy rights and requester eligibility.",
+        "The one-month response target may be extended in some cases.",
+        "The response may be a summary rather than a complete original file."
+      ]
+    },
+    {
+      "id": "BE-WAR-DEAD-REGISTER",
+      "name": "Belgium — Belgian War Dead Register",
+      "country_scope": [
+        "Belgium"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "other recognised conflicts"
+      ],
+      "population": [
+        "Belgian fallen soldiers"
+      ],
+      "source_type": "official_individual_name_searchable_casualty_register",
+      "url": "https://wardeadregister.be/en/soldier-search",
+      "coverage_note": "The Belgian War Dead Register provides name searching and basic personal information for Belgian fallen soldiers, including birth details and death or burial information where recorded. It explicitly does not contain complete military files; it directs researchers to the Royal Military Museum or Belgian Defence archives according to the person's birth date and file location.",
+      "access": "public online name search",
+      "ingestion": "search surname first and test spelling variants; capture conflict, personal identifiers, death details and cemetery; follow the indicated archive route for the underlying military file",
+      "limitations": [
+        "The register lists Belgian fallen soldiers only, not all who served.",
+        "It provides basic identity and casualty information, not a full service career.",
+        "Name spelling variants can affect discovery.",
+        "Some underlying Defence files are in transfer to the General State Archives and availability may change."
+      ]
+    },
+    {
+      "id": "BE-RMM-PERSONAL-MILITARY-FILES",
+      "name": "Belgium — Royal Military Museum personal military files",
+      "country_scope": [
+        "Belgium"
+      ],
+      "conflicts": [
+        "19th-century conflicts",
+        "WWI",
+        "interwar period",
+        "WWII"
+      ],
+      "population": [
+        "Belgian Army officers born before 1900",
+        "Belgian Army non-commissioned officers and privates born 1845–1888"
+      ],
+      "source_type": "official_individual_personnel_file_database_and_archive",
+      "url": "https://klm-mra.be/en/personal-military-files",
+      "coverage_note": "The Royal Military Museum holds personal files for Belgian officers born before 1900 and non-commissioned officers and privates born between 1845 and 1888. The museum states that its database of these files is online. Later-born personnel files are held partly at the Defence archives and partly at the State Archives of Belgium.",
+      "access": "online file database and archive reading-room consultation; later cohorts require referral to other repositories",
+      "ingestion": "search the online personal-file database by name and birth details; preserve file identifier and consult original file or archival copy",
+      "limitations": [
+        "The museum's direct holdings are restricted to specified birth cohorts and ranks.",
+        "Files for later cohorts are held at other institutions.",
+        "The existence of a database entry does not mean the complete file is digitised.",
+        "Some records may be temporarily unavailable during archival transfer."
+      ]
+    },
+    {
+      "id": "BE-RESISTANCE-WIKIBASE",
+      "name": "Belgium — Wikibase Resistance in Belgium, 1936–1945",
+      "country_scope": [
+        "Belgium"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Belgian resistance members",
+        "men and women involved in resistance networks and movements"
+      ],
+      "source_type": "individual_name_searchable_resistance_person_database",
+      "url": "https://resistanceinbelgium.be/",
+      "coverage_note": "The online Wikibase Resistance in Belgium platform enables searches for people involved in the Belgian Resistance using name, date of birth, place of residence or resistance movement. The Belgian State Security Service reported that the platform launched in 2024 and allows searching information on as many as 150,000 men and women. Underlying archival files are held at CegeSoma and related repositories.",
+      "access": "public online search; archival files consulted through CegeSoma and holding institutions subject to access rules",
+      "ingestion": "search name, date of birth, residence and movement; capture the platform record and follow cited archival references to original files",
+      "limitations": [
+        "A database record is a finding aid, not proof of every claimed activity or role.",
+        "Resistance participation should be corroborated with the underlying archival file.",
+        "The database is not a military personnel register and resistance roles must be categorised separately from regular armed forces service.",
+        "Some original files require archival requests or reading-room consultation."
+      ]
+    },
+    {
+      "id": "FI-NA-MILITARY-ROLLS-AND-WWII-CARDS",
+      "name": "Finland — National Archives military personnel cards and wartime indexes",
+      "country_scope": [
+        "Finland"
+      ],
+      "conflicts": [
+        "Finnish Civil War",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Finnish Defence Forces conscripts",
+        "Finnish wartime personnel 1939–1945",
+        "Finnish Jaegers and career officers"
+      ],
+      "source_type": "official_individual_personnel_cards_and_name_indexes",
+      "url": "https://portti.kansallisarkisto.fi/arkistojen-portti/sotiin-ja-puolustushallintoon-liittyvat-hakemistot",
+      "coverage_note": "The Finnish National Archives research guide describes military personnel cards as a key source for investigating participation in the 1939–1945 wars. Cards can record conscription, service dates, units, promotions, important battle locations and decorations; name and date of birth are sufficient starting details. The guide also identifies earlier unit-based military rolls and later personnel registers.",
+      "access": "search and order archival records through the Astia service and National Archives; some materials are accessible online, others require copies or reading-room use",
+      "ingestion": "search by name and date of birth; identify the personnel card, then cross-reference unit war diaries and other archival material",
+      "limitations": [
+        "Earlier military rolls are organised by unit and lack a single consolidated name index.",
+        "Decoration information on cards may be incomplete.",
+        "A personnel card is an important starting record but should be supplemented with unit records where possible.",
+        "Some card attachments contain sensitive medical information."
+      ]
+    },
+    {
+      "id": "LV-LNA-WWII-MILITARY-SERVICE-ENQUIRIES",
+      "name": "Latvia — National Archives military service and WWII personnel enquiry records",
+      "country_scope": [
+        "Latvia"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Latvian Defence Forces personnel before 1940",
+        "Latvians serving in German forces during WWII",
+        "Latvians serving in Soviet forces through 1991"
+      ],
+      "source_type": "official_individual_archival_enquiry_and_document_copy_service",
+      "url": "https://www.arhivi.gov.lv/en/enquiry-services",
+      "coverage_note": "The National Archives of Latvia accepts detailed enquiries for archival statements and copies relating to military service in the Latvian Defence Forces up to 1940, German Army service during 1941–1945 and Soviet Army service through 1991. Applicants are expected to provide identifying details such as name, date of birth and other relevant context; the archive says a detailed enquiry is normally prepared within one month.",
+      "access": "formal online, email or in-person request; supporting identity and relationship documents may be required; fees can apply",
+      "ingestion": "submit full name, birth date, locality and known formation; retain archival statement, copies and fonds references",
+      "limitations": [
+        "This is an enquiry service, not a public comprehensive name-search database.",
+        "The archive requires sufficient initial identifying information.",
+        "Some requests require proof of relationship or other eligibility documentation.",
+        "The archive's holdings for WWII Legion service are explicitly described as incomplete in its research guidance."
+      ]
+    },
+    {
+      "id": "LT-LYA-ELECTRONIC-SURNAME-ARCHIVE",
+      "name": "Lithuania — Lithuanian Special Archives Electronic Surname Archive",
+      "country_scope": [
+        "Lithuania"
+      ],
+      "conflicts": [
+        "WWII",
+        "Soviet occupation 1940–1941",
+        "Soviet occupation 1944–1990",
+        "postwar resistance"
+      ],
+      "population": [
+        "Lithuanians mobilised into the Red Army",
+        "Soviet partisans and persons killed or wounded in WWII",
+        "Lithuanian freedom fighters and resistance members",
+        "persons arrested, deported or held in Soviet filtration camps"
+      ],
+      "source_type": "official_individual_name_searchable_archival_index",
+      "url": "https://lyapavardes.archyvai.lt/en",
+      "coverage_note": "The Lithuanian Special Archives Electronic Surname Archive allows searches by surname, first name, pseudonym and year of birth across archival documents of Soviet security and government bodies. It identifies people deported, arrested, imprisoned, mobilised into the Red Army, involved in WWII Soviet partisan units or Lithuanian postwar resistance, and provides fonds, inventory and case references for follow-up research.",
+      "access": "free public name-search interface; original documents requested from the Lithuanian Special Archives under its application procedure",
+      "ingestion": "search original and variant spellings, pseudonyms and birth year; record fonds, inventory and case references; inspect original document before publishing service claims",
+      "limitations": [
+        "This is an index to people mentioned in Soviet-era archival documents, not a comprehensive Lithuanian military service register.",
+        "Names may be transliterated or misspelled because source documents were often created in Russian.",
+        "An index mention does not by itself prove military rank, unit or service role.",
+        "The archive is continuously supplemented; a missing search result is not proof of absence."
+      ]
     }
   ]
 }
