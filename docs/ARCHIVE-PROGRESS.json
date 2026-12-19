@@ -41,37 +41,35 @@
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Continue Italy pilot selection using Antenati: choose a province with indexed WWII-era conscription/matricular records and document the exact draft-class span, image availability and index coverage; compare with Caserta's 1870-1935 military-roll indexes as a potential pilot. For the Netherlands, obtain the BRIOP XML download and parse the full inventory into a machine-readable series table with availability flags and dates. For Poland, send/prepare a narrowly scoped official WBH enquiry asking how overseas researchers may request personal/decorations files identified by the online database and what reproduction/publication conditions apply; do not infer an answer without official confirmation.",
+  "next_task": "Next batch: attempt a real OAI-PMH GetRecord/ListRecords retrieval for BRIOP set 2.13.251 and parse the EAD inventory if the endpoint is reachable; otherwise preserve the documented access route and request an alternate official download path. For Perugia, inspect the Antenati/State Archives digital rollout and identify one actually viewable draft-class index and linked service-sheet workflow, documenting exact image availability. Prepare (but do not send) a concise Polish/English WBH enquiry using the official contact details; only send if the user explicitly authorises it.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-004",
+    "id": "SOURCE-ASSESSMENT-005",
     "completed": [
-      "Reviewed official BRIOP inventory content and structure: personnel cards, service statements, personnel and POW cards, registration/control lists, alphabetical indexes, volunteer and resistance material",
-      "Confirmed individual BRIOP inventory entries explicitly carry availability values; examples include PHYSICAL, proving catalogue/XML access is not equivalent to digitised record access",
-      "Updated BRIOP source-register entry to require item-by-item classification of record category, availability flag and scan status; did not claim XML was downloaded or parsed",
-      "Refined Poland WBH/CAW entry to separate official search/signature discovery from dossier access; noted general Polish State Archives public-access rules do not establish WBH-specific overseas request procedures",
-      "Confirmed official Polish State Archives genealogy guidance identifies WBH/CAW personal files, conscription registers, underground organisation records, wounded and fallen lists",
-      "Added the official Italian Antenati national portal as a distinct source collection, documenting free access to digitised conscription lists and matricular rolls, conditional name indexing and province-specific coverage",
-      "Updated ledger and verified repository writes and CSV schema"
+      "Selected the State Archives of Perugia as the best current Italian pilot candidate: official online alphabetical matricular-roll rubrics cover draft classes 1848-1925, while underlying rolls extend 1848-1952 and NCO cards 1906-1949",
+      "Recorded Perugia's distinction between online indexes and individual service sheets; archive requires name, draft class and matriculation number, with category for classes through 1900, and warns of material gaps",
+      "Recorded the archive's statement that military rolls and conscription lists were digitised in 2024-2026 and will be uploaded progressively; did not claim those individual scans are already online",
+      "Found the Dutch National Archives' official open-data documentation: archival inventories are available as EAD/XML via OAI-PMH and CC0, while scans are a separate data stream linked only where present in the EAD",
+      "Recorded the BRIOP OAI-PMH harvest route and reinforced that inventory metadata does not prove a record scan exists; actual BRIOP XML retrieval/parsing remains incomplete",
+      "Verified the official WBH contact record and prepared the exact access questions needed for a future enquiry; no email was sent",
+      "Updated the source register and progress ledger on the research branch; checked all CSV rows retain the 18-column schema"
     ],
     "not_completed": [
-      "BRIOP XML file has not been downloaded or parsed; item-level examples were inspected through the official inventory pages",
-      "No full WBH overseas dossier request procedure confirmed directly with the military archive",
-      "No full assessment of Antenati province coverage or per-image reuse rights",
-      "No individual veteran records imported or published",
-      "No photographs cleared for republication",
-      "No search prototype or production website integration",
+      "BRIOP EAD/XML was not successfully retrieved or parsed; no series-level counts or scan-availability percentages calculated",
+      "No official WBH answer received about overseas access, remote copies or publication permissions; no enquiry sent",
+      "Perugia pilot not yet tested against a sample name or actual individual service-sheet image; upload status by class remains to be checked",
+      "No full collection assessment completed; no individual veteran records imported or published",
+      "No photographs cleared for republication; no search prototype or production website integration",
       "No live production website test"
     ],
     "sources_consulted": [
+      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/risorse-digitali",
+      "https://archiviodistatoperugia.cultura.gov.it/servizi-al-pubblico/ricerche-per-corrispondenza",
+      "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-objecten-en-scans-van-archieven",
       "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/content_and_structure",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/access_and_use",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/invnr/@F.%20~F.2~790-810",
-      "https://archiwa.gov.pl/szukaj/genealogia/",
-      "https://archiwa.gov.pl/en/search-in-archives/our-services/",
-      "https://wbh.wp.mil.pl/pl/skany/detale_wyszukiwarka_bazy_personalne/86879/",
-      "https://icar.cultura.gov.it/sistemi-e-portali/antenati",
-      "https://archivi-italiani.cultura.gov.it/it/web/guest/-/portale-archivi-della-moda-del-novecento",
-      "https://ascaserta.cultura.gov.it/en/public-services/correspondence-services"
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/invnr/%40F.%20~F.2~790-810",
+      "https://www.gov.pl/web/bip/wojskowe-biuro-historyczne-mazowieckie-warszawa-warszawa"
     ]
-  }
+  },
+  "last_updated_utc": "2026-12-19"
 }
