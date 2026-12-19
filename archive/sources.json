@@ -1,0 +1,336 @@
+{
+  "dataset": "Veteran Awareness Dublin 2026 — Global Veterans Archive",
+  "catalogue_version": "1.0.0",
+  "last_researched": "2026-12-19",
+  "note": "Initial curated discovery catalogue. Source inclusion is not a claim of completeness or permission to bulk-copy. Check current access, privacy, API and reuse terms before ingestion.",
+  "sources": [
+    {
+      "id": "ICRC-WWI-POW",
+      "name": "International Committee of the Red Cross — Prisoners of the First World War",
+      "country_scope": [
+        "international"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "prisoners_of_war",
+        "civilian_internees"
+      ],
+      "source_type": "searchable_individual_index_and_digitised_documents",
+      "url": "https://grandeguerre.icrc.org/en/",
+      "coverage_note": "Searches approximately five million digitised individual index records and associated lists. Covers people recorded as prisoners or detainees, not all military personnel.",
+      "access": "public_search",
+      "ingestion": "manual_research_or_authorised_access",
+      "limitations": [
+        "Indexing imperfections are acknowledged by the ICRC.",
+        "Not a complete roll of all veterans or all casualties."
+      ]
+    },
+    {
+      "id": "ICRC-TRACING",
+      "name": "ICRC Tracing Archives — Researching victims of conflict",
+      "country_scope": [
+        "international"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "prisoners_of_war",
+        "civilian_internees",
+        "people_traced_by_ICRC"
+      ],
+      "source_type": "archive_research_guide",
+      "url": "https://www.icrc.org/en/icrc-archives",
+      "coverage_note": "Explains access to ICRC individual archives, including WWI and selected WWII-related tracing material.",
+      "access": "mixed_public_and_restricted",
+      "ingestion": "manual_research",
+      "limitations": [
+        "Access varies by collection and privacy rules.",
+        "Not a universal military personnel register."
+      ]
+    },
+    {
+      "id": "NARA-AAD",
+      "name": "US National Archives — Access to Archival Databases (AAD)",
+      "country_scope": [
+        "United States",
+        "international records held by NARA"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "enlistees",
+        "casualties",
+        "prisoners_of_war",
+        "other_electronic_records"
+      ],
+      "source_type": "searchable_electronic_archival_databases",
+      "url": "https://www.archives.gov/research/military/veterans/aad.html",
+      "coverage_note": "Searches selected NARA electronic records, including military enlistment, casualty and prisoner-of-war data.",
+      "access": "public_search",
+      "ingestion": "dataset_specific_review",
+      "limitations": [
+        "Only selected electronic series are represented.",
+        "A result's meaning and population must be interpreted using its series documentation."
+      ]
+    },
+    {
+      "id": "NARA-WWII-ARMY",
+      "name": "US National Archives — WWII Army Enlistment Records",
+      "country_scope": [
+        "United States"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "army_enlisted_personnel",
+        "women_army_auxiliary_corps"
+      ],
+      "source_type": "searchable_and_downloadable_electronic_record_series",
+      "url": "https://www.archives.gov/research/military/ww2/electronic-records.html",
+      "coverage_note": "Approximately nine million Army enlistment records for 1938–1946, including WAAC and Enlisted Reserve Corps records.",
+      "access": "public_search_and_download",
+      "ingestion": "review_series_documentation_and_download_terms",
+      "limitations": [
+        "Enlistment information, not a complete service history.",
+        "Does not include Army officers or other service branches.",
+        "Known coverage and digitisation gaps exist."
+      ]
+    },
+    {
+      "id": "UK-TNA-MOD",
+      "name": "The National Archives (UK) — Ministry of Defence service records project",
+      "country_scope": [
+        "United Kingdom",
+        "British armed forces"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "service_personnel"
+      ],
+      "source_type": "catalogue_and_service_record_access",
+      "url": "https://www.nationalarchives.gov.uk/about-us/how-we-work/plans-policies-performance-and-projects/our-projects/ministry-of-defence-service-records-project/",
+      "coverage_note": "Describes transfer and access to historic MOD service personnel records; millions of transferred records are catalogued.",
+      "access": "catalogue_public_some_records_restricted_or_fee_based",
+      "ingestion": "catalogue_linking_and_manual_research",
+      "limitations": [
+        "Not all records are online or openly viewable.",
+        "Access rules and fees can apply."
+      ]
+    },
+    {
+      "id": "UK-TNA-WWI-POW",
+      "name": "The National Archives (UK) — British and Commonwealth WWI prisoner of war research guide",
+      "country_scope": [
+        "United Kingdom",
+        "Commonwealth"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "prisoners_of_war"
+      ],
+      "source_type": "research_guide_and_surviving_record_references",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-prisoners-of-war-1790-1919/",
+      "coverage_note": "Guides researchers to surviving records and the ICRC prisoner cards.",
+      "access": "public_guide_mixed_record_access",
+      "ingestion": "manual_research",
+      "limitations": [
+        "The National Archives states there is no comprehensive list of all British and Commonwealth WWI POWs.",
+        "Surviving documents cover only a fraction."
+      ]
+    },
+    {
+      "id": "CWGC",
+      "name": "Commonwealth War Graves Commission — Find War Dead",
+      "country_scope": [
+        "Commonwealth and associated forces"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "commemorated_war_dead"
+      ],
+      "source_type": "searchable_casualty_and_commemoration_database",
+      "url": "https://www.cwgc.org/find-records/find-war-dead/",
+      "coverage_note": "Searchable records for Commonwealth and other eligible war dead commemorated by CWGC.",
+      "access": "public_search",
+      "ingestion": "link_and_manual_verification",
+      "limitations": [
+        "Casualty/commemoration scope; not a register of all veterans or survivors."
+      ]
+    },
+    {
+      "id": "LAC-WWI",
+      "name": "Library and Archives Canada — First World War personnel records",
+      "country_scope": [
+        "Canada"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "army",
+        "navy",
+        "air_service_personnel"
+      ],
+      "source_type": "searchable_personnel_file_database",
+      "url": "https://www.canada.ca/en/library-archives/collection/research-help/military-history/first-world-war.html",
+      "coverage_note": "Research gateway to Canadian First World War personnel files and related military collections.",
+      "access": "public_search_and_digitised_files_varies",
+      "ingestion": "manual_or_authorised_data_access",
+      "limitations": [
+        "Collection scope and digitisation vary by series.",
+        "Not every service detail is necessarily present in an index."
+      ]
+    },
+    {
+      "id": "LAC-WWII-WAR-DEAD",
+      "name": "Library and Archives Canada — Second World War service files, War Dead",
+      "country_scope": [
+        "Canada"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "canadian_service_personnel_who_died_1939_1947"
+      ],
+      "source_type": "searchable_service_file_database",
+      "url": "https://www.canada.ca/en/library-archives/collection/research-help/military-history/second-world-war.html",
+      "coverage_note": "Open files for Canadian service personnel who died between 1939 and 1947 in the defined categories.",
+      "access": "public_search_and_files",
+      "ingestion": "manual_or_authorised_data_access",
+      "limitations": [
+        "This public database is focused on war dead; surviving personnel files are restricted under privacy legislation."
+      ]
+    },
+    {
+      "id": "AWM-WWI",
+      "name": "Australian War Memorial — First World War nominal and embarkation rolls",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "australian_imperial_force_personnel"
+      ],
+      "source_type": "searchable_nominal_rolls_and_research_guide",
+      "url": "https://www.awm.gov.au/research/guide/ww1",
+      "coverage_note": "Includes nominal and embarkation roll collections covering hundreds of thousands of AIF personnel.",
+      "access": "public_search",
+      "ingestion": "manual_or_authorised_data_access",
+      "limitations": [
+        "Roll-specific population and dates; not every Australian service member or all services."
+      ]
+    },
+    {
+      "id": "AWM-WWII",
+      "name": "Australian War Memorial — Second World War service research",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "australian_service_personnel"
+      ],
+      "source_type": "research_guide_and_linked_nominal_roll",
+      "url": "https://www.awm.gov.au/research/guide/ww2",
+      "coverage_note": "Guides researchers to the WWII Nominal Roll and National Archives of Australia service files.",
+      "access": "public_search_and_record_access_varies",
+      "ingestion": "manual_or_authorised_data_access",
+      "limitations": [
+        "The nominal roll and personnel files have their own scope and access conditions."
+      ]
+    },
+    {
+      "id": "NZ-ONLINE-CENOTAPH",
+      "name": "Auckland Museum — Online Cenotaph",
+      "country_scope": [
+        "New Zealand",
+        "international personnel with New Zealand connections"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "army",
+        "navy",
+        "air_force",
+        "medical_and_other_service_personnel"
+      ],
+      "source_type": "searchable_biographical_database",
+      "url": "https://www.aucklandmuseum.com/cenotaph",
+      "coverage_note": "Biographical database drawing on government records, newspapers, photographs, publications and family/community contributions.",
+      "access": "public_search",
+      "ingestion": "link_and_manual_verification",
+      "limitations": [
+        "Museum documents uneven coverage by conflict and service branch; some records may be community-contributed or unverified."
+      ]
+    },
+    {
+      "id": "ROM-AMNR",
+      "name": "Romanian National Military Archives (Arhivele Militare Naționale Române)",
+      "country_scope": [
+        "Romania"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "romanian_military_personnel"
+      ],
+      "source_type": "national_military_archive_and_research_service",
+      "url": "https://amnr.defense.ro/",
+      "coverage_note": "Official Romanian military archive. Provides a process for requests certifying military status for people incorporated into the Romanian Army and those who participated in the two world wars.",
+      "access": "research_requests_and_reading_room",
+      "ingestion": "manual_research_and_formal_requests",
+      "limitations": [
+        "Online searchable person-level coverage is not established by this catalogue entry; research may require a formal request."
+      ]
+    },
+    {
+      "id": "FR-MEMOIRE-DES-HOMMES",
+      "name": "France — Mémoire des hommes",
+      "country_scope": [
+        "France",
+        "French armed forces"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "military_dead",
+        "unit_records",
+        "selected_personnel_collections"
+      ],
+      "source_type": "searchable_digitised_archival_collections",
+      "url": "https://www.memoiredeshommes.defense.gouv.fr/",
+      "coverage_note": "French Ministry of Armed Forces historical portal. Includes a fully digitised set of approximately 1.3 million WWI 'Morts pour la France' files, plus other military collections.",
+      "access": "public_search",
+      "ingestion": "manual_or_authorised_data_access",
+      "limitations": [
+        "The WWI 'Morts pour la France' database is a death-record collection, not all French veterans.",
+        "Coverage differs by collection."
+      ]
+    }
+  ]
+}
