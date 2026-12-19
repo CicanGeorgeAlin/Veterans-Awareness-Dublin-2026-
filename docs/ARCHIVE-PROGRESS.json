@@ -35,7 +35,7 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 15
+    "source_collections_registered": 16
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
   "next_task": "Continue identifying official sources in Poland, the Netherlands, Italy, Japan, India and other major participating states; then begin formal access, rights and coverage assessments for priority collections.",
@@ -46,7 +46,8 @@
       "Added France's Ministry of the Armed Forces Mémoire des Hommes portal and its WWI/WWII nominal databases",
       "Added Ireland's Military Archives WWII Unit Journals and Emergency Period records as contextual/unit-level sources, not complete veteran rolls",
       "Added Belgium's Royal Military Museum historical archives and personal-file holdings with explicit birth-cohort limitations",
-      "Recorded access, rights, privacy and coverage questions still requiring formal assessment"
+      "Recorded access, rights, privacy and coverage questions still requiring formal assessment",
+      "Post-write verification confirmed 16 source-register data rows; progress ledger corrected to match"
     ],
     "not_completed": [
       "No collection has yet passed a complete rights, privacy and technical-access assessment",
