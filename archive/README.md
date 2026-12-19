@@ -1,0 +1,52 @@
+# Global Veterans Archive — Research Foundation
+
+Part of **Veteran Awareness Dublin 2026**.
+
+## Purpose
+Build an evidence-first, internationally scoped discovery index for people who served in the armed forces during the First World War (1914–1918) and Second World War (1939–1945). The archive is not limited to casualties, famous figures, one nationality, or one service branch.
+
+## Current stage
+This directory establishes the data contract and initial source catalogue. It does **not** claim that a complete global personnel database exists yet. The public records dataset starts empty until individual records have been researched and checked.
+
+## Files
+- `sources.json`: curated research-source register, including coverage and known limitations.
+- `records.json`: published individual profiles. Initially empty.
+- `schema/veteran-record.schema.json`: validation contract for future records.
+- `index.html`: public search interface.
+
+## Record status
+- `verified`: identity and service are supported by reliable evidence.
+- `probable`: substantial evidence exists, but an identity or service detail remains unresolved.
+- `unverified`: submitted or discovered lead; not presented as established fact.
+- `conflicted`: credible sources disagree; disagreement is disclosed.
+- `rejected`: investigated and excluded, with reason retained internally.
+
+Only `verified` records should appear by default in public search. Other statuses may be exposed only through an explicitly labelled research/lead view in a later release.
+
+## Evidence and identity rules
+1. A source must support the specific claim attached to it.
+2. A casualty register is not a complete list of veterans or survivors.
+3. Prisoner-of-war records are not a complete list of a nation's armed forces.
+4. An enlistment index is not proof of every subsequent posting, operation, rank, or award.
+5. Names are retained in the source's original form; transliterations and variants are additional fields.
+6. Two people are not merged on name similarity alone.
+7. No biographical detail, photograph, rank, unit, award, or date is inferred.
+8. Image availability, copyright status, and permission to republish are separate fields.
+9. Sensitive personal information about living people is not published.
+10. Each record has a provenance trail and a unique stable archive ID.
+
+## Source-use policy
+The catalogue points researchers to original custodians and discovery tools. It does not imply permission to scrape, bulk-download, reproduce, or republish their data. Before importing records or images, check each source's terms, copyright, privacy restrictions, API conditions, and attribution requirements. Prefer linking to the custodian's original record.
+
+## Coverage policy
+Coverage is tracked by source, country, conflict, service branch, population type, date range, and digitisation/access status. Known gaps must be documented. No source is described as comprehensive unless its custodian explicitly establishes that scope.
+
+## Long-term architecture
+GitHub Pages is the initial static presentation layer. The data format is deliberately portable. At scale, search and ingestion should move to a dedicated database and search service, while this repository retains versioned schemas, source documentation, public exports, and deployment assets.
+
+## Next research priorities
+1. Map national archives and official service-record repositories country by country.
+2. Identify structured downloadable datasets and documented APIs.
+3. Record legal/reuse conditions before ingestion.
+4. Pilot a small, well-sourced batch across different countries and both wars.
+5. Test duplicate resolution, source citations, image rights, and search quality before expanding.
