@@ -21,8 +21,8 @@
     }
   },
   "progress": {
-    "source_institutions_identified": 16,
-    "source_institutions_registered": 16,
+    "source_institutions_identified": 17,
+    "source_institutions_registered": 17,
     "source_assessments_completed": 0,
     "collections_assessed": 0,
     "source_records_processed": 0,
@@ -48,7 +48,8 @@
       "Registered Italy's Perugia State Archives military district matricular indexes, explicitly limited to regional cohorts",
       "Registered Japan's NIDS military historical document holdings and JACAR's official guidance that individual personnel files are administered by prefectures and not released online by JACAR",
       "Registered British Library India Office Records Indian Army service files, noting their officer-heavy and predominantly European-personnel coverage",
-      "Added source scope, access route, stable identifiers, rights/privacy questions and coverage limitations for each entry"
+      "Added source scope, access route, stable identifiers, rights/privacy questions and coverage limitations for each entry",
+      "Post-write verification restored the CSV header and confirmed exactly 22 source-register data rows; institution count reconciled to 17 distinct institutions/organisations"
     ],
     "not_completed": [
       "No collection has passed full access, rights, privacy and technical assessment",
