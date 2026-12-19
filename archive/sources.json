@@ -876,6 +876,141 @@
         "The service limits applications to five per month due to demand.",
         "Some information may be withheld for security, operational, medical or disciplinary reasons."
       ]
+    },
+    {
+      "id": "UK-TNA-WRNS-PERSONNEL",
+      "name": "UK National Archives — Women’s Royal Naval Service personnel",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Women’s_Royal_Naval_Service_officers",
+        "Women’s_Royal_Naval_Service_ratings",
+        "Wrens"
+      ],
+      "source_type": "official_individual_personnel_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/womens-royal-naval-service-personnel/",
+      "coverage_note": "The guide covers the Women’s Royal Naval Service, formed in 1917, disbanded in 1919 and reformed in 1939. It identifies WWI officer and rating records, registers of appointments and medal records, and explains that most later service records are held by the Ministry of Defence.",
+      "access": "public_research_guide; some WWI record series available online with fees; selected registers downloadable free; later records requested through MOD",
+      "ingestion": "search_by_full_name_rank_and_service_period; capture ADM series and distinguish WWI from WWII service",
+      "limitations": [
+        "The majority of relevant records are held by the MOD rather than being freely searchable online.",
+        "WWI officer and rating records are held in different series.",
+        "Some records require paid catalogue access.",
+        "Later service records are subject to MOD eligibility and access rules."
+      ]
+    },
+    {
+      "id": "UK-TNA-ROYAL-MARINES-OTHER-RANKS",
+      "name": "UK National Archives — Royal Marines other ranks service records",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Royal_Marines_non_commissioned_ranks",
+        "Royal_Marine_Light_Infantry",
+        "Royal_Marine_Artillery"
+      ],
+      "source_type": "official_individual_personnel_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-marines-other-ranks/",
+      "coverage_note": "The guide identifies Royal Marines other-rank service records for enlistments from 1842 to 1926 in ADM 159, campaign medal rolls, attestation and discharge forms, and other supporting records. Records for enlistments after 1926 are generally held by the MOD.",
+      "access": "public_research_guide; some online records available through paid catalogue or partner access; original records and other series may require Kew research",
+      "ingestion": "search_ADM_159_by_name; corroborate with ADM_157_attestation_forms_and_ADM_171_medal_rolls",
+      "limitations": [
+        "The ADM 159 service-record route covers enlistments only up to 1926.",
+        "Later enlistments should be referred to the MOD.",
+        "Medal rolls are not full service histories.",
+        "Some supporting records are only accessible at The National Archives or by paid copy."
+      ]
+    },
+    {
+      "id": "UK-TNA-ROYAL-MARINES-OFFICERS",
+      "name": "UK National Archives — Royal Marines officers service records",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Royal_Marines_commissioned_officers"
+      ],
+      "source_type": "official_individual_personnel_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-marines-officers/",
+      "coverage_note": "The guide directs researchers to Royal Marines officers’ service records for 1793–1925 within ADM 196, First World War medal rolls, war-graves rolls and supporting records. It also explains how to identify a marine’s division and trace an officer through Navy Lists.",
+      "access": "public_research_guide; catalogue downloads and some partner indexes may incur fees; additional material may require Kew research",
+      "ingestion": "search_ADM_196_by_name; link medal_roll_and_Navy_List_evidence_to_the_personnel_record",
+      "limitations": [
+        "No service records survive for officers appointed before 1793.",
+        "The ADM 196 route covers officers commissioned between 1793 and 1925; later records follow the MOD route.",
+        "Medal rolls and Navy Lists are corroborating sources, not substitutes for a complete service file."
+      ]
+    },
+    {
+      "id": "UK-TNA-RN-OFFICERS",
+      "name": "UK National Archives — Royal Navy officers service records, 1756–1931",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Royal_Navy_commissioned_officers",
+        "Royal_Navy_warrant_officers",
+        "Royal_Marines_officers_commissioned_1793_to_1925"
+      ],
+      "source_type": "official_individual_personnel_record_collection",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-navy-officers-service-records-1756-1931",
+      "coverage_note": "The ADM 196 collection includes commissioned officers who joined the Royal Navy up to 1917, warrant officers who joined up to 1931, and Royal Marines officers commissioned between 1793 and 1925. Records may include names, ranks, ships served on, dates of service and, in later records, birth and next-of-kin details.",
+      "access": "public_research_guide; searchable and downloadable catalogue records may require payment",
+      "ingestion": "search_ADM_196_by_name_and_service_details; reconcile multiple cards or files for the same officer",
+      "limitations": [
+        "Coverage depends on rank and date of joining, not simply the dates of wartime service.",
+        "Some officers may have multiple records.",
+        "Early records can be brief and may not include birth or family details.",
+        "Royal Naval Reserve and Royal Naval Volunteer Reserve personnel may require separate research routes."
+      ]
+    },
+    {
+      "id": "UK-TNA-ROYAL-NAVAL-DIVISION",
+      "name": "UK National Archives — Royal Naval Division personnel, 1914–1922",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "Royal_Naval_Division_officers",
+        "Royal_Naval_Division_ratings",
+        "personnel_transferred_from_other_armed_services"
+      ],
+      "source_type": "official_individual_service_record_and_unit_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-naval-division-personnel/",
+      "coverage_note": "The guide covers the Royal Naval Division, established in 1914 and transferred to Army control in 1916. It identifies individual service records in ADM 339, campaign medal index cards in WO 372 and unit war diaries in WO 95.",
+      "access": "public_research_guide; catalogue records and downloads may require payment",
+      "ingestion": "search_ADM_339_for_individual_service; connect medal_index_and_unit_diary_references",
+      "limitations": [
+        "The Royal Naval Division was a distinct formation and should not be conflated with ordinary Royal Navy ship service.",
+        "War diaries are unit records and do not independently prove every individual's service.",
+        "Some catalogue records require paid access or in-person research."
+      ]
     }
   ]
 }
