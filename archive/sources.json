@@ -1011,6 +1011,144 @@
         "War diaries are unit records and do not independently prove every individual's service.",
         "Some catalogue records require paid access or in-person research."
       ]
+    },
+    {
+      "id": "US-NARA-NAVY-MUSTER-ROLLS",
+      "name": "US National Archives — U.S. Navy muster rolls, including WWII",
+      "country_scope": [
+        "United States"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "pre-1940"
+      ],
+      "population": [
+        "United_States_Navy_enlisted_personnel",
+        "naval_vessel_and_shore_station_personnel",
+        "some_wartime_Coast_Guard_personnel"
+      ],
+      "source_type": "official_individual_name_and_unit_muster_record_collection",
+      "url": "https://www.archives.gov/research/military/navy/muster-rolls",
+      "coverage_note": "The National Archives describes Navy muster rolls from 1798 onward. Pre-1940 rolls may record names, enlistment details, age, birthplace and vessel or station. WWII-era Navy muster rolls from approximately 1940 onward are held at College Park and are available online through a commercial partner database covering 1938–1949.",
+      "access": "public_research_guide; WWII name search via Ancestry; original rolls and later periods require archival research",
+      "ingestion": "search_by_name_then_identify_vessel_or_station_and_date; preserve roll period and repository reference",
+      "limitations": [
+        "Muster rolls are organised by vessel or station and date; a name alone may not be enough to locate a record.",
+        "Not every roll contains all biographical details.",
+        "Online access to the WWII database is through a commercial partner.",
+        "Muster rolls document presence or attachment at a point in time, not necessarily a complete service history."
+      ]
+    },
+    {
+      "id": "US-NARA-MARINE-CORPS-MUSTER-ROLLS",
+      "name": "US National Archives — U.S. Marine Corps muster rolls, 1798–1980",
+      "country_scope": [
+        "United States"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "United_States_Marine_Corps_officers",
+        "United_States_Marine_Corps_enlisted_personnel"
+      ],
+      "source_type": "official_individual_name_and_unit_muster_record_collection",
+      "url": "https://www.archives.gov/research/military/marine-corps/muster-rolls",
+      "coverage_note": "The National Archives holds U.S. Marine Corps muster rolls through 1980. Monthly and quarterly rolls typically identify personnel by name and may include rank, service number, enlistment date and movements or changes in status. Digitised 1798–1958 rolls are searchable by name through Ancestry.",
+      "access": "public_research_guide; digitised 1798–1958 rolls available through commercial partner; later rolls require archival or FOIA access depending on date",
+      "ingestion": "search_by_full_name_and_date_range; capture unit_or_station, rank, service_number and exact roll date",
+      "limitations": [
+        "Muster rolls are periodic unit or station reports, not full personnel files.",
+        "Online digitised access for 1798–1958 is through a commercial partner.",
+        "1959–1980 rolls are not generally available as a public name-search database; privacy restrictions apply to later records.",
+        "A name match should be corroborated with service number, unit and date where possible."
+      ]
+    },
+    {
+      "id": "CA-LAC-WWII-PERSONNEL-ALL-SERVICES",
+      "name": "Library and Archives Canada — Second World War personnel records, all services",
+      "country_scope": [
+        "Canada",
+        "Newfoundland (wartime records within LAC coverage)"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Canadian_Army_personnel",
+        "Royal_Canadian_Navy_personnel",
+        "Royal_Canadian_Air_Force_personnel",
+        "Veterans_Guard_of_Canada"
+      ],
+      "source_type": "official_individual_personnel_file_search_and_access_guide",
+      "url": "https://www.canada.ca/en/library-archives/collection/research-help/military-history/second-world-war/personnel-records-second-world-war.html",
+      "coverage_note": "Library and Archives Canada explains access to WWII personnel files for the Canadian Army, Royal Canadian Navy and Royal Canadian Air Force, with some Newfoundland militia files. Online name searching is available for personnel who died in service between 1939 and 1947; files for those who survived are protected by privacy law and require an access-to-information request.",
+      "access": "public name search for service deaths 1939–1947; ATIP request and applicable eligibility for survivors' files",
+      "ingestion": "search_by_name_birth_details_and_branch; record death-in-service status and access route separately",
+      "limitations": [
+        "Only personnel files for people who died in service between 1939 and 1947 are available for online searching.",
+        "Survivors' files are closed online and require an ATIP request.",
+        "The collection excludes several categories, including Canadians who served in British or other foreign forces and merchant mariners.",
+        "Not every file contains every personal detail; coverage and indexing fields vary."
+      ]
+    },
+    {
+      "id": "AU-NAA-RAAF-SERVICE-RECORDS",
+      "name": "National Archives of Australia — Royal Australian Air Force service records",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Royal_Australian_Air_Force_officers",
+        "Royal_Australian_Air_Force_NCOs_and_other_ranks",
+        "Australian_Flying_Corps_predecessor_personnel"
+      ],
+      "source_type": "official_individual_personnel_record_collection",
+      "url": "https://www.naa.gov.au/explore-collection/defence-and-war-service-records/royal-australian-air-force",
+      "coverage_note": "The National Archives of Australia holds RAAF service records from the service's establishment in 1921. Digitised officer and other-rank personnel files for 1921–1948 are available free online in series A9300 and A9301; later all-rank records are held in series A12372. Records can include postings, training, promotions, next of kin, enlistment forms and sometimes photographs.",
+      "access": "free online access to digitised A9300 and A9301 records; other records searchable or requestable through RecordSearch subject to access status",
+      "ingestion": "search_RecordSearch_by_surname_and_service_number; capture series number and digitisation/access status",
+      "limitations": [
+        "Australian Flying Corps records are generally included with WWI AIF records, not the later RAAF series.",
+        "Records after 1948 use different series and access conditions.",
+        "Unit records are not a substitute for individual personnel files.",
+        "A search result or index entry must be distinguished from an inspected service file."
+      ]
+    },
+    {
+      "id": "AU-NAA-ROYAL-AUSTRALIAN-NAVY-RECORDS",
+      "name": "National Archives of Australia — Royal Australian Navy service records",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Royal_Australian_Navy_officers",
+        "Royal_Australian_Navy_petty_officers_and_ratings",
+        "Royal_Australian_Naval_Reserve_personnel"
+      ],
+      "source_type": "official_individual_personnel_record_collection",
+      "url": "https://www.naa.gov.au/explore-collection/defence-and-war-service-records/royal-australian-navy-service-records",
+      "coverage_note": "The National Archives of Australia holds RAN service cards for officers and other ranks from 1911 to 1970, including series A6769 and A6770, digitised and available through RecordSearch. The cards may contain names, service numbers, birth details, occupation, next of kin, postings and awards. Other series cover earlier naval forces and later personnel files.",
+      "access": "digitised service cards available online through RecordSearch; post-1970 records held by the Department of Defence with access rules",
+      "ingestion": "search_RecordSearch_NameSearch_for_Navy_personnel; inspect both sides and related cards; capture series and item identifiers",
+      "limitations": [
+        "Service cards are not necessarily a complete narrative service file.",
+        "Post-1970 records are held by Defence and are subject to next-of-kin and access requirements.",
+        "Some early and reserve categories are in separate series or repositories.",
+        "Medal entitlement or issue may not be fully recorded on the service card."
+      ]
     }
   ]
 }
