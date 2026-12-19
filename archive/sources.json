@@ -1669,6 +1669,134 @@
         "An index mention does not by itself prove military rank, unit or service role.",
         "The archive is continuously supplemented; a missing search result is not proof of absence."
       ]
+    },
+    {
+      "id": "EE-ESTONIAN-WAR-MUSEUM-DATABASES",
+      "name": "Estonia — Estonian War Museum historical military databases",
+      "country_scope": [
+        "Estonia"
+      ],
+      "conflicts": [
+        "Estonian War of Independence",
+        "WWII"
+      ],
+      "population": [
+        "Estonian Army and Navy officers 1918–1940",
+        "war dead buried in Estonia",
+        "Defence Forces Cemetery burials"
+      ],
+      "source_type": "museum_searchable_individual_databases",
+      "url": "https://esm.ee/en/collections/databases/",
+      "coverage_note": "The Estonian War Museum provides several research databases, including more than 11,000 Estonian Army and Navy officers and related military personnel from 1918–1940, a war-graves register and a Defence Forces Cemetery register.",
+      "access": "Public online databases; individual database access and coverage vary.",
+      "ingestion": "Search the officer and cemetery registers separately; preserve the specific database name and any underlying record reference; corroborate identity and service in archival material.",
+      "limitations": [
+        "The officer register is not a complete list of all Estonian service personnel.",
+        "The war-graves list is still being compiled and is incomplete.",
+        "A burial or monument entry is not a complete service history."
+      ]
+    },
+    {
+      "id": "EE-RA-MILITARY-SERVICE-ENQUIRIES",
+      "name": "Estonia — National Archives personal military service enquiries",
+      "country_scope": [
+        "Estonia"
+      ],
+      "conflicts": [
+        "Pre-1991 military service",
+        "WWII",
+        "German and Soviet occupations"
+      ],
+      "population": [
+        "individuals with military service records before 1991",
+        "people documented in occupation-era personal records"
+      ],
+      "source_type": "official_archival_personal_information_enquiry",
+      "url": "https://www.ra.ee/vau/index.php/en/enquiry/form/index",
+      "coverage_note": "The National Archives of Estonia accepts personal-information enquiries that can include military service before 1991 and records concerning political repression under German or Soviet occupation.",
+      "access": "Enquiry service; personal-research response fee stated by the archive is €30; archival response times and fees should be checked before applying.",
+      "ingestion": "Use the enquiry as a discovery route; request precise archival references and inspect the underlying file before asserting unit, rank or service.",
+      "limitations": [
+        "This is an archival enquiry, not an open comprehensive name-search military database.",
+        "The archive states it cannot conduct extensive research.",
+        "A response may be limited to information found in its holdings."
+      ]
+    },
+    {
+      "id": "NL-NIOD-HONOUR-ROLL-FALLEN",
+      "name": "Netherlands — NIOD Honour Roll of the Fallen",
+      "country_scope": [
+        "Netherlands",
+        "Dutch overseas territories"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Dutch people killed in armed struggle against German or Japanese occupation",
+        "resistance members killed",
+        "merchant navy crew killed"
+      ],
+      "source_type": "searchable_individual_memorial_register",
+      "url": "https://www.niod.nl/en/questions/can-the-niod-archives-be-searched-by-surname/",
+      "coverage_note": "NIOD describes the Honour Roll as containing approximately 18,000 names of Dutch people who died in armed struggle against the German or Japanese occupiers, in resistance, or as merchant navy crew. Related next-of-kin application forms are held in NIOD collection 245, although forms do not survive for every listed person.",
+      "access": "Publicly searchable Honour Roll; associated archival forms require archival consultation.",
+      "ingestion": "Search the Honour Roll, then seek the corresponding application form and independent records; classify resistance and merchant-marine service distinctly from armed forces service.",
+      "limitations": [
+        "The register concerns people who died; it is not a register of all who served.",
+        "NIOD says its personal-name coverage is incomplete.",
+        "Merchant navy crew and resistance members must not automatically be classified as regular military personnel."
+      ]
+    },
+    {
+      "id": "BE-CEGESOMA-RESISTANCE-IN-BELGIUM",
+      "name": "Belgium — Resistance in Belgium national biographical database",
+      "country_scope": [
+        "Belgium",
+        "neighbouring countries where documented"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Belgian resistance fighters",
+        "intelligence and action service members",
+        "underground press resistance applicants"
+      ],
+      "source_type": "searchable_multilingual_individual_biographical_database",
+      "url": "https://resistanceinbelgium.be/",
+      "coverage_note": "The CegeSoma/State Archives of Belgium platform provides searchable biographical data linked to archival personal files. CegeSoma reported nearly 65,000 biographical files in 2026, with a stated longer-term ambition to cover more than 200,000 people from over 350,000 files.",
+      "access": "Free public online search; original files remain with the relevant Belgian archival repositories.",
+      "ingestion": "Search name variants, aliases, birth dates, residence and resistance networks; capture file references and consult source dossiers before publishing claims.",
+      "limitations": [
+        "The database is expanding and is not yet complete.",
+        "Some data may be uncertain or based on a single source; platform notes and references must be retained.",
+        "Resistance activity and formal military service are different categories and should not be conflated."
+      ]
+    },
+    {
+      "id": "ICRC-WWI-POW-INDEX",
+      "name": "International Committee of the Red Cross — Prisoners of the First World War",
+      "country_scope": [
+        "International"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "captured servicemen",
+        "civilian internees"
+      ],
+      "source_type": "searchable_individual_index_and_digitised_documents",
+      "url": "https://grandeguerre.icrc.org/en/",
+      "coverage_note": "The ICRC historical archive provides a searchable index of approximately five million First World War prisoner and detainee records, with digitised individual index files and associated lists. The ICRC describes the wartime overall population captured and detained as around ten million servicemen and civilians.",
+      "access": "Free public search and digitised records.",
+      "ingestion": "Search spelling variants and nationality; preserve the original index-card image, list reference and detention details; seek national service records for confirmation of military identity and unit.",
+      "limitations": [
+        "The index covers captured and detained people, not all military personnel.",
+        "The ICRC warns that some lists have indexing imperfections.",
+        "A prisoner record alone does not establish a complete service history or exact military status."
+      ]
     }
   ]
 }
