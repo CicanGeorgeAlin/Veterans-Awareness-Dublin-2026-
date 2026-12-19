@@ -41,31 +41,32 @@
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Next batch: use the Perugia class-1920 index to design a reproducible name-to-service-sheet pilot, but obtain a specific candidate only from a named research target or a documented sample and request the underlying sheet from the archive; no names should be published from index-only evidence. Try the BRIOP EAD download through the National Archives' collection page/XML download link or an alternate OAI request path; if network retrieval remains blocked, stop claiming XML parsing and focus on accessible catalogue item classification. Prepare an unsent bilingual WBH request and, if useful, a separate Perugia archive enquiry asking for one sample class-1920 service sheet and digital reproduction terms.",
+  "next_task": "Next batch: pursue one concrete access path without publishing an index-only person. For Perugia, prepare a concise bilingual enquiry asking whether the archive can provide a sample class-1920 service sheet and clarify registration for remote overseas researchers, fees, scan format, citations, republication and data protection. For BRIOP, try an alternate retrieval of the XML download or a bounded classification of WWII-era catalogue items by explicit PHYSICAL/digital availability; do not claim a harvest unless XML is actually retrieved and parsed. For WBH, prepare a bilingual enquiry about overseas requests for a known personnel-file signature, digitisation, fees, privacy and publication permissions. Keep all enquiries unsent pending user approval.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-006",
+    "id": "SOURCE-ASSESSMENT-007",
     "completed": [
-      "Opened the official Perugia draft-class 1920 alphabetical index PDF (135 pages) and verified its actual fields: class, surname, given name, matriculation number, birthplace, birth date and notes",
-      "Opened the official class 1921 index PDF as a second adjacent-cohort access check",
-      "Confirmed the Perugia 1920 index is a usable WWII-relevant birth-cohort index, but is not itself an individual service sheet or proof of service in a specific unit/war",
-      "Captured the archive's explicit jurisdiction rule: district follows residence at age 20, not necessarily birthplace; archive recommends searching at least three preceding and three following birth classes if no result",
-      "Confirmed the separate service-sheet request requires name, draft class and matriculation number; category is only required through class 1900",
-      "Attempted the official BRIOP OAI-PMH set-specific ListRecords retrieval; the endpoint could not be accessed from the available web/container network path, so no XML was downloaded or parsed",
-      "Updated Perugia and BRIOP register entries and verified CSV schema and both repository writes"
+      "Reopened the official BRIOP collection page and confirmed it offers a PDF and XML inventory download link; following the XML link returned an inaccessible endpoint, so no XML was harvested or parsed",
+      "Observed explicit PHYSICAL availability labels in the BRIOP collection catalogue; catalogue entries are not evidence of online scans",
+      "Confirmed Perugia's official archive guidance for requesting underlying service sheets and verified that its remote consultation portal is described for users already admitted and registered",
+      "Found the Ministry of Culture transparency entry for Perugia's paid-reproduction authorisation procedure; item-specific fees and republication permission remain unconfirmed",
+      "Cross-checked the Polish Ministry of Defence's official archive network description and official WBH contact details",
+      "Updated the BRIOP, Perugia and WBH source-register entries; retained the 18-column CSV schema"
     ],
     "not_completed": [
-      "No Perugia individual matricular service sheet was retrieved; no person's military biography or service status published",
-      "No BRIOP EAD/XML harvest or parsing; no item counts or digitisation percentages",
-      "No official WBH response and no email sent",
+      "No BRIOP XML download or parsing; no item counts or digitisation percentages",
+      "No Perugia service sheet retrieved; no sample request or email sent; no named veteran profile published",
+      "No official WBH response; no enquiry sent",
       "No rights-cleared photographs, prototype or production website integration",
       "No live production website test"
     ],
     "sources_consulted": [
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251",
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/download/xml",
       "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
-      "https://archiviodistatoperugia.cultura.gov.it/fileadmin/risorse/rubriche_ruoli_matricolari/Rubrica_ruoli_matricolari_classe_1920.pdf",
-      "https://archiviodistatoperugia.cultura.gov.it/fileadmin/risorse/rubriche_ruoli_matricolari/Rubrica_ruoli_matricolari_classe_1921.pdf",
-      "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-objecten-en-scans-van-archieven",
-      "https://service.archief.nl/gaf/oai/!open_oai.OAIHandler?verb=ListRecords&set=2.13.251&metadataPrefix=oai_ead"
+      "https://www.archiviodistatoperugia.it/urp",
+      "https://trasparenza.cultura.gov.it/archivio16_procedimenti_0_10924_25_1.html",
+      "https://www.gov.pl/web/obrona-narodowa/archiwa",
+      "https://www.gov.pl/web/bip/wojskowe-biuro-historyczne-mazowieckie-warszawa-warszawa"
     ]
   },
   "last_updated_utc": "2026-12-19"
