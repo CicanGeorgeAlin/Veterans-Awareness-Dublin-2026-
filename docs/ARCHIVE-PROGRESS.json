@@ -41,32 +41,31 @@
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Next batch: pursue one concrete access path without publishing an index-only person. For Perugia, prepare a concise bilingual enquiry asking whether the archive can provide a sample class-1920 service sheet and clarify registration for remote overseas researchers, fees, scan format, citations, republication and data protection. For BRIOP, try an alternate retrieval of the XML download or a bounded classification of WWII-era catalogue items by explicit PHYSICAL/digital availability; do not claim a harvest unless XML is actually retrieved and parsed. For WBH, prepare a bilingual enquiry about overseas requests for a known personnel-file signature, digitisation, fees, privacy and publication permissions. Keep all enquiries unsent pending user approval.",
+  "next_task": "Next batch: use the newly documented Perugia pathway to request admission/remote consultation and a digital reproduction for a specific class-1920 index entry only after a candidate is deliberately selected; keep the request unsent until the user authorises contact or provides a target. For BRIOP, continue only with catalogue-page navigation across the remaining pages or retry XML retrieval through a genuinely different accessible route; do not estimate digitisation coverage from the visible A-H slice. For WBH, locate official access/reproduction instructions or keep its status explicitly unconfirmed. Prioritise a source with a publicly viewable individual service document if a first verified person can be established without bypassing restrictions.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-007",
+    "id": "SOURCE-ASSESSMENT-008",
     "completed": [
-      "Reopened the official BRIOP collection page and confirmed it offers a PDF and XML inventory download link; following the XML link returned an inaccessible endpoint, so no XML was harvested or parsed",
-      "Observed explicit PHYSICAL availability labels in the BRIOP collection catalogue; catalogue entries are not evidence of online scans",
-      "Confirmed Perugia's official archive guidance for requesting underlying service sheets and verified that its remote consultation portal is described for users already admitted and registered",
-      "Found the Ministry of Culture transparency entry for Perugia's paid-reproduction authorisation procedure; item-specific fees and republication permission remain unconfirmed",
-      "Cross-checked the Polish Ministry of Defence's official archive network description and official WBH contact details",
-      "Updated the BRIOP, Perugia and WBH source-register entries; retained the 18-column CSV schema"
+      "Reviewed Perugia's official study-room admission and remote request rules: remote document requests are for users already admitted and registered",
+      "Reviewed Perugia's official reproduction guidance: self-made photography of consulted documents is permitted under prescribed form/rules; digital reproductions of digitised series can be requested; colour digital files are JPEG and TIFF may be arranged",
+      "Recorded Perugia's fee-exemption categories for specified non-profit/open-access/scientific/educational uses, while retaining the requirement to confirm exact permission and administrative costs for online reuse",
+      "Opened the official BRIOP collection page and verified its description of service statements, personnel cards, professional and conscript personnel, war volunteers and resistance personnel across WWI/WWII periods",
+      "Confirmed the BRIOP page exposes PDF and XML inventory downloads; attempted the XML link and OAI-PMH Identify/ListIdentifiers routes, but endpoints remained inaccessible in this environment",
+      "Reviewed the accessible BRIOP catalogue slice and confirmed numerous alphabetical personnel-card subdivisions are explicitly marked PHYSICAL; recorded this only as a bounded visible sample, not a full collection count or percentage",
+      "Updated Perugia and BRIOP source-register records and retained the 18-column CSV structure"
     ],
     "not_completed": [
-      "No BRIOP XML download or parsing; no item counts or digitisation percentages",
-      "No Perugia service sheet retrieved; no sample request or email sent; no named veteran profile published",
-      "No official WBH response; no enquiry sent",
-      "No rights-cleared photographs, prototype or production website integration",
-      "No live production website test"
+      "No Perugia service sheet retrieved; no researcher admission or reproduction request submitted",
+      "No BRIOP XML download or parsing; no full inventory counts or digitisation percentages",
+      "No WBH response or new official remote-access procedure found",
+      "No individual veteran profile or photograph published",
+      "No production website changes or live website test"
     ],
     "sources_consulted": [
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/download/xml",
-      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "https://archiviodistatoperugia.cultura.gov.it/servizi-al-pubblico/sala-di-studio",
+      "https://archiviodistatoperugia.cultura.gov.it/servizi-al-pubblico/fotoriproduzione",
       "https://www.archiviodistatoperugia.it/urp",
-      "https://trasparenza.cultura.gov.it/archivio16_procedimenti_0_10924_25_1.html",
-      "https://www.gov.pl/web/obrona-narodowa/archiwa",
-      "https://www.gov.pl/web/bip/wojskowe-biuro-historyczne-mazowieckie-warszawa-warszawa"
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251",
+      "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-objecten-en-scans-van-archieven"
     ]
   },
   "last_updated_utc": "2026-12-19"
