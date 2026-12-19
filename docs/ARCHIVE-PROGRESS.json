@@ -21,8 +21,8 @@
     }
   },
   "progress": {
-    "source_institutions_identified": 17,
-    "source_institutions_registered": 17,
+    "source_institutions_identified": 18,
+    "source_institutions_registered": 18,
     "source_assessments_completed": 0,
     "collections_assessed": 0,
     "source_records_processed": 0,
@@ -35,39 +35,41 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 22,
-    "preliminary_source_assessments_completed": 3,
+    "source_collections_registered": 24,
+    "preliminary_source_assessments_completed": 7,
     "contextual_source_access_reviews_completed": 1,
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Continue formal assessment by checking Poland's Military Historical Bureau personal/decorations files and Italy's regional military district matricular indexes; identify official national-level equivalents and document digitisation, cohort coverage, access, rights and privacy. Then assess the Netherlands Army BRIOP and Navy series separately before any record-level pilot.",
+  "next_task": "Continue source assessments by checking whether Poland's WBH/CAW has a searchable catalogue and reproducible access at file level, then identify a broader Italian national military-personnel discovery route beyond regional state archives. For the Netherlands, inspect the Army BRIOP XML inventory and classify individual series by WWII cohort, access status and scan availability. Do not ingest records until exact item-level provenance and rights are captured.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-001",
+    "id": "SOURCE-ASSESSMENT-002",
     "completed": [
-      "Re-fetched the research-branch source register and progress ledger before assessment",
-      "Desk-assessed Netherlands Nationaal Archief BRIOP inventory 2.13.251: record types, date span, archive provenance, downloadable PDF/XML inventory, request/scan route and category/coverage caveats",
-      "Desk-assessed British Library IOR/L/MIL/14/239-72481: exact series shelfmark, 30,767-file extent, 1901-1947 span, record categories, individual catalogue entries, public-record/research access status and absence of digitised content",
-      "Reviewed NIDS Military Archives reading-room access, onsite index-card discovery, copying restrictions and publication-permission process; classified it as contextual rather than a personnel roll",
-      "Verified JACAR's official guidance: no online release of individual military records; former Army personnel enquiries route through prefectures and Navy-related enquiries through MHLW",
-      "Updated source-register assessment statuses and caveats; kept full rights/privacy/technical approval separate from preliminary desk assessment"
+      "Re-fetched the research-branch source register and progress ledger before continuing",
+      "Assessed Poland's Military Historical Bureau/Central Military Archives as a high-value personal-file, recruitment-register and casualty-list repository; verified the Polish State Archives' official discovery/access routes and documented dispersal/coverage limitations",
+      "Assessed the Perugia military district holdings in detail: online alphabetical indexes, Perugia and Spoleto cohort spans, required residence locality and matriculation identifiers, and material gaps in surviving rolls",
+      "Added a separate Novara State Archives collection with 501 matricular-roll registers, 438 conscription-list volumes, 153 folders and 400 service-sheet folders; recorded its cohort limits and incomplete survival",
+      "Added a separate Netherlands Navy collection: name-indexed/digitised historic registers, 25,000+ dossiers for a defined 1909-1920 birth cohort, dossier request route and wartime archive losses",
+      "Kept Navy and Army source families separate and did not treat either regional Italian archive as national coverage",
+      "Updated source register and progress metrics for preliminary desk assessments only; no full rights/privacy/technical approval asserted"
     ],
     "not_completed": [
       "No full collection assessment has passed all access, rights, privacy and technical criteria",
       "No individual veteran records imported or published",
       "No photographs cleared for republication",
-      "No bulk export/API or automated ingestion route confirmed for these sources",
+      "No bulk export/API or automated ingestion route confirmed",
       "No search prototype or production website integration",
       "Live public website availability remains unverified from this execution environment"
     ],
     "sources_consulted": [
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/content_and_structure",
-      "https://www.nationaalarchief.nl/onderzoeken/nieuws/nieuw-in-de-collectie-defensie-archief-vol-verrassingen",
+      "https://archiwa.gov.pl/szukaj/genealogia/",
+      "https://archiwa.gov.pl/szukaj/zasady-korzystania/",
+      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "https://archiviodistatoperugia.cultura.gov.it/servizi-al-pubblico/ricerche-per-corrispondenza",
+      "https://archiviodistatonovara.cultura.gov.it/en/patrimonio-documentario/fondi/d/translate-to-english-distretto-militare-di-novara",
+      "https://archiviodistatonovara.cultura.gov.it/en/servizi-al-pubblico/la-ricerca-in-archivio/genealogical-research",
       "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/marinepersoneel-1795-1945",
-      "https://searcharchives.bl.uk/catalog/036-000755035",
-      "https://searcharchives.bl.uk/?f%5Bparent_reference_ssi%5D%5B%5D=IOR%2FL%2FMIL%2F14&sort=date",
-      "https://www.nids.mod.go.jp/english/military_archives/",
-      "https://www.jacar.archives.go.jp/aj/www/faq/en/"
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/access_and_use"
     ]
   }
 }
