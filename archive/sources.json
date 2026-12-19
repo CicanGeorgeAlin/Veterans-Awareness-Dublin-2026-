@@ -727,6 +727,155 @@
         "Unit war diaries are unit-level records; most mention only officers by name and cannot independently prove an individual's service.",
         "Commonwealth national forces' personnel records should be researched through their respective national archives."
       ]
+    },
+    {
+      "id": "UK-TNA-RAF-PERSONNEL",
+      "name": "UK National Archives — Royal Air Force personnel service records",
+      "country_scope": [
+        "United Kingdom",
+        "British Empire and associated RAF personnel within the guide's stated scope"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Royal_Flying_Corps_predecessor_personnel",
+        "Royal_Naval_Air_Service_predecessor_personnel",
+        "RAF_airmen",
+        "RAF_officers",
+        "selected_WRAF_personnel"
+      ],
+      "source_type": "official_individual_personnel_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-air-force-personnel/",
+      "coverage_note": "The guide explains how to locate RAF personnel records, predominantly pre-1939, including AIR 79 service records for airmen, AIR 78 service-number indexes, AIR 85 records transferred from the MOD and records for predecessor services RFC and RNAS. It also explains how to use missing-person files in AIR 81.",
+      "access": "public_research_guide; some digitised indexes and records accessible through paid partner services; transferred records are being catalogued and access varies",
+      "ingestion": "search_by_name_service_number_and_birth_year; record AIR series reference and distinguish index-only evidence from full service files",
+      "limitations": [
+        "AIR 78 is an incomplete index and may show only initials and service numbers.",
+        "Post-1939 transferred records are still being catalogued; absence from the online catalogue is not proof no record exists.",
+        "Some records are accessible through paid partner services.",
+        "Operations Record Books are unit-level and may not name every individual.",
+        "Women’s Royal Air Force personnel require the separate WRAF research pathway."
+      ]
+    },
+    {
+      "id": "UK-TNA-RN-WWI-RATINGS",
+      "name": "UK National Archives — Royal Navy First World War ratings and Lives at Sea",
+      "country_scope": [
+        "United Kingdom",
+        "Ireland",
+        "British Empire and Commonwealth personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWI"
+      ],
+      "population": [
+        "Royal_Navy_ratings",
+        "Able_Seamen",
+        "Ordinary_Seamen",
+        "Petty_Officers",
+        "Quartermasters"
+      ],
+      "source_type": "official_individual_service_record_index_and_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-navy-ratings-of-the-first-world-war/",
+      "coverage_note": "The National Archives guide directs researchers to the free First World War Lives at Sea database and to Royal Navy ratings' service record series ADM 188, ADM 362 and ADM 363. Entries may include birth details, ships served on and dates, medals, wounds and service history.",
+      "access": "free_online_name_search_for_Lives_at_Sea; some catalogue downloads and associated records have fees; reading-room access for other records",
+      "ingestion": "search_by_name_service_number_or_birth_details; cross-check ship and service number against original record series",
+      "limitations": [
+        "The Lives at Sea database is a work in progress and its coverage should not be assumed complete.",
+        "The guide covers ratings, not all commissioned officers or every naval branch.",
+        "Medal rolls usually provide limited biographical detail and are not full service histories.",
+        "Some downloadable catalogue records or partner-hosted images may require payment."
+      ]
+    },
+    {
+      "id": "UK-TNA-RN-POST1918-RATINGS",
+      "name": "UK National Archives — Royal Navy ratings enlisted after the First World War",
+      "country_scope": [
+        "United Kingdom",
+        "Ireland",
+        "British Empire and Commonwealth personnel represented in the records"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Royal_Navy_ratings_enlisted_1919_to_1928",
+        "ratings_with_service_continuing_into_WWII"
+      ],
+      "source_type": "official_individual_personnel_record_research_guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-navy-ratings-after-1918/",
+      "coverage_note": "The guide explains that Royal Navy ratings who enlisted in or before 1928 may have records in ADM 188, including some whose service continued into the Second World War. Ratings who enlisted from 1929 onwards should generally be researched through the Ministry of Defence.",
+      "access": "public_research_guide; catalogue records may require payment; later records requested through MOD",
+      "ingestion": "search_ADM_188_by_name_or_official_number; redirect post-1928 enlistments to MOD pathway",
+      "limitations": [
+        "The guide applies to ratings and does not cover every officer or naval branch.",
+        "The ADM 188 route is limited by enlistment date, not simply the dates of wartime service.",
+        "Medal rolls are not a substitute for individual service records.",
+        "Records for later enlistments are generally held by the MOD and are subject to access rules."
+      ]
+    },
+    {
+      "id": "UK-TNA-RAF-ORBS",
+      "name": "UK National Archives — RAF Operations Record Books, 1911–1963",
+      "country_scope": [
+        "United Kingdom",
+        "Allied and Dominion air-force squadrons under British command represented in the collection"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Royal_Flying_Corps_units",
+        "Royal_Naval_Air_Service_units",
+        "RAF_squadrons",
+        "Allied_and_Dominion_squadrons_under_British_command"
+      ],
+      "source_type": "digitised_unit_operational_record_collection",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/royal-air-force-operations-record-books-1911-1963/",
+      "coverage_note": "RAF Operations Record Books in series AIR 27 document unit activity and operations. Some entries include crew names, ranks, passenger names and sortie details. The series includes records for some Allied and Dominion squadrons under British command.",
+      "access": "public_research_guide; selected AIR 27 records viewable online through paid access; other material requires catalogue or reading-room research",
+      "ingestion": "search_by_squadron_and_date; extract named individuals only when explicitly present and link to a separate personnel source",
+      "limitations": [
+        "These are unit operational records, not a complete RAF personnel register.",
+        "Only part of AIR 27 is available to view online.",
+        "Some entries list operations without naming all crew or personnel.",
+        "A unit record alone does not establish a complete service history or identity without corroboration."
+      ]
+    },
+    {
+      "id": "UK-MOD-DECEASED-SERVICE-RECORDS",
+      "name": "UK Ministry of Defence — deceased serviceperson record requests",
+      "country_scope": [
+        "United Kingdom",
+        "British forces personnel including eligible overseas and foreign nationals"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Royal_Navy_personnel",
+        "Royal_Marines_personnel",
+        "British_Army_personnel",
+        "RAF_personnel",
+        "Polish_forces_under_British_command_in_WWII"
+      ],
+      "source_type": "official_personnel_record_request_service",
+      "url": "https://www.gov.uk/get-copy-military-records-of-service/apply-for-the-records-of-a-deceased-serviceperson",
+      "coverage_note": "The GOV.UK service explains which deceased Royal Navy, Royal Marines, Army and RAF records are held by the MOD versus The National Archives, what identifying information is needed, eligibility and restrictions, and how to request a record. It also includes Polish forces under British command in WWII.",
+      "access": "official_request_service; MOD requests currently free; eligibility and documentary evidence rules apply; National Archives requests may incur fees",
+      "ingestion": "manual_request_tracking; record eligibility basis, application date, service branch, identifying details and response reference",
+      "limitations": [
+        "The route depends on branch, rank and service dates; some records are held by The National Archives instead.",
+        "Without a death certificate, disclosure may be limited unless the person died in service or was born more than 116 years ago.",
+        "Processing may take up to a year according to GOV.UK.",
+        "The service limits applications to five per month due to demand.",
+        "Some information may be withheld for security, operational, medical or disciplinary reasons."
+      ]
     }
   ]
 }
