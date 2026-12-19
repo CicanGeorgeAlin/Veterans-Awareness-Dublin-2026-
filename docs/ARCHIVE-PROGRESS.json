@@ -35,38 +35,39 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 22
+    "source_collections_registered": 22,
+    "preliminary_source_assessments_completed": 3,
+    "contextual_source_access_reviews_completed": 1,
+    "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Begin formal source assessments, prioritising the Netherlands Nationaal Archief BRIOP and military registers, British Library Indian Army service files, and Japan's prefectural access pathway; verify exact access conditions, rights, personal-data restrictions, machine-readable coverage and stable identifiers before any record ingestion. Continue expanding Poland and Italy beyond the initial institutional/regional leads.",
+  "next_task": "Continue formal assessment by checking Poland's Military Historical Bureau personal/decorations files and Italy's regional military district matricular indexes; identify official national-level equivalents and document digitisation, cohort coverage, access, rights and privacy. Then assess the Netherlands Army BRIOP and Navy series separately before any record-level pilot.",
   "last_batch": {
-    "id": "SOURCE-DISCOVERY-003",
+    "id": "SOURCE-ASSESSMENT-001",
     "completed": [
-      "Re-fetched and reconciled the research branch progress ledger and source register before work",
-      "Registered Netherlands National Archives military personnel and BRIOP-related holdings, distinguishing service files and POW records from casualty-only datasets",
-      "Registered Poland's Military Historical Bureau/Central Military Archives personal and decorations files",
-      "Registered Italy's Perugia State Archives military district matricular indexes, explicitly limited to regional cohorts",
-      "Registered Japan's NIDS military historical document holdings and JACAR's official guidance that individual personnel files are administered by prefectures and not released online by JACAR",
-      "Registered British Library India Office Records Indian Army service files, noting their officer-heavy and predominantly European-personnel coverage",
-      "Added source scope, access route, stable identifiers, rights/privacy questions and coverage limitations for each entry",
-      "Post-write verification restored the CSV header and confirmed exactly 22 source-register data rows; institution count reconciled to 17 distinct institutions/organisations"
+      "Re-fetched the research-branch source register and progress ledger before assessment",
+      "Desk-assessed Netherlands Nationaal Archief BRIOP inventory 2.13.251: record types, date span, archive provenance, downloadable PDF/XML inventory, request/scan route and category/coverage caveats",
+      "Desk-assessed British Library IOR/L/MIL/14/239-72481: exact series shelfmark, 30,767-file extent, 1901-1947 span, record categories, individual catalogue entries, public-record/research access status and absence of digitised content",
+      "Reviewed NIDS Military Archives reading-room access, onsite index-card discovery, copying restrictions and publication-permission process; classified it as contextual rather than a personnel roll",
+      "Verified JACAR's official guidance: no online release of individual military records; former Army personnel enquiries route through prefectures and Navy-related enquiries through MHLW",
+      "Updated source-register assessment statuses and caveats; kept full rights/privacy/technical approval separate from preliminary desk assessment"
     ],
     "not_completed": [
-      "No collection has passed full access, rights, privacy and technical assessment",
+      "No full collection assessment has passed all access, rights, privacy and technical criteria",
       "No individual veteran records imported or published",
       "No photographs cleared for republication",
+      "No bulk export/API or automated ingestion route confirmed for these sources",
       "No search prototype or production website integration",
       "Live public website availability remains unverified from this execution environment"
     ],
     "sources_consulted": [
-      "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-en-marinepersoneel",
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/content_and_structure",
       "https://www.nationaalarchief.nl/onderzoeken/nieuws/nieuw-in-de-collectie-defensie-archief-vol-verrassingen",
-      "https://www.gov.pl/web/obrona-narodowa/archiwa",
-      "https://katyn.ipn.gov.pl/kat/przedmioty-i-relikwie/pamiec-przedmiotow/12312,Wojskowe-Biuro-Historyczne-Centralne-Archiwum-Wojskowe-charakterystyka-zbiorow.html",
-      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/marinepersoneel-1795-1945",
+      "https://searcharchives.bl.uk/catalog/036-000755035",
+      "https://searcharchives.bl.uk/?f%5Bparent_reference_ssi%5D%5B%5D=IOR%2FL%2FMIL%2F14&sort=date",
       "https://www.nids.mod.go.jp/english/military_archives/",
-      "https://www.jacar.archives.go.jp/aj/www/faq/en/",
-      "https://searcharchives.bl.uk/catalog/036-000755035"
+      "https://www.jacar.archives.go.jp/aj/www/faq/en/"
     ]
   }
 }
