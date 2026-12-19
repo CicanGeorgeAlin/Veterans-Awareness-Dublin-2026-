@@ -299,11 +299,15 @@
       ],
       "source_type": "national_military_archive_and_research_service",
       "url": "https://amnr.defense.ro/",
-      "coverage_note": "Official Romanian military archive. Provides a process for requests certifying military status for people incorporated into the Romanian Army and those who participated in the two world wars.",
-      "access": "research_requests_and_reading_room",
-      "ingestion": "manual_research_and_formal_requests",
+      "coverage_note": "Official Romanian military archive and formal service-status verification route. The Central Archive Depot (Pitești) accepts requests to attest whether a person fulfilled military obligations in the interwar period or participated in operations on the fronts of the two world wars. Historical holdings include unit and formation records, operational journals, historical registers, photographs and military publications. Open holdings may be consulted on microfilm in Bucharest or paper format in Pitești, subject to approval and access rules.",
+      "access": "formal_requests_by_post_or_email_for_military_status_certificates; approved_reading_room_research_in_Bucharest_or_Pitesti; service fees may apply",
+      "ingestion": "manual_research_and_formal_requests; cite the exact certificate, file, archive, fonds and reference when a person is verified",
       "limitations": [
-        "Online searchable person-level coverage is not established by this catalogue entry; research may require a formal request."
+        "Not a complete public online name-search database for all Romanian veterans.",
+        "Service-status certification is a request-based archival service; existence of a record must be confirmed by the archive.",
+        "Operational journals and unit histories document formations and events, not necessarily every individual serving in them.",
+        "Some archival material is only available in reading rooms, on microfilm or in paper form; access is subject to approval and applicable law.",
+        "Do not infer individual participation from a unit diary alone without linking the person to the unit and relevant period."
       ]
     },
     {
@@ -610,6 +614,33 @@
         "The India Army Lists described here cover defined historical periods and are not a complete register of all Indian soldiers in both world wars.",
         "Officer lists and administrative publications underrepresent other ranks.",
         "For British Indian Army personal service records, the British Library and other repositories may be more relevant."
+      ]
+    },
+    {
+      "id": "RO-AMNR-RIJO1",
+      "name": "Romania — RIJO-1 historical registers and operational journals (selected online holdings)",
+      "country_scope": [
+        "Romania"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "romanian_army_units",
+        "army_command_records",
+        "operational_journals",
+        "historical_registers"
+      ],
+      "source_type": "digitised_primary_unit_and_operational_records",
+      "url": "https://amnr.defense.ro/pages/pagina-pdf-rijo1a",
+      "coverage_note": "The Romanian National Military Archives publishes selected material from Collection 1, Historical Registers and Operational Journals of the Royal Army (RIJO-1). The visible selections include WWI operational journals and battle histories as well as WWII army and battalion records. The complete collection is available for research in the archive reading room.",
+      "access": "selected_documents_online; full_collection_reading_room_access",
+      "ingestion": "manual_document_review; use unit and date as corroborating evidence, not as standalone proof of an individual's service",
+      "limitations": [
+        "This is a selection of unit-level and operational documents, not a personnel roll.",
+        "An operational journal may establish a unit's activities and dates but does not prove that a named person served in that unit.",
+        "Only selected items are available online; the full collection requires archive research."
       ]
     }
   ]
