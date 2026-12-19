@@ -21,8 +21,8 @@
     }
   },
   "progress": {
-    "source_institutions_identified": 11,
-    "source_institutions_registered": 11,
+    "source_institutions_identified": 16,
+    "source_institutions_registered": 16,
     "source_assessments_completed": 0,
     "collections_assessed": 0,
     "source_records_processed": 0,
@@ -35,35 +35,37 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 16
+    "source_collections_registered": 22
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Continue identifying official sources in Poland, the Netherlands, Italy, Japan, India and other major participating states; then begin formal access, rights and coverage assessments for priority collections.",
+  "next_task": "Begin formal source assessments, prioritising the Netherlands Nationaal Archief BRIOP and military registers, British Library Indian Army service files, and Japan's prefectural access pathway; verify exact access conditions, rights, personal-data restrictions, machine-readable coverage and stable identifiers before any record ingestion. Continue expanding Poland and Italy beyond the initial institutional/regional leads.",
   "last_batch": {
-    "id": "SOURCE-DISCOVERY-002",
+    "id": "SOURCE-DISCOVERY-003",
     "completed": [
-      "Rechecked the source register and progress ledger on the isolated research branch",
-      "Added France's Ministry of the Armed Forces Mémoire des Hommes portal and its WWI/WWII nominal databases",
-      "Added Ireland's Military Archives WWII Unit Journals and Emergency Period records as contextual/unit-level sources, not complete veteran rolls",
-      "Added Belgium's Royal Military Museum historical archives and personal-file holdings with explicit birth-cohort limitations",
-      "Recorded access, rights, privacy and coverage questions still requiring formal assessment",
-      "Post-write verification confirmed 16 source-register data rows; progress ledger corrected to match"
+      "Re-fetched and reconciled the research branch progress ledger and source register before work",
+      "Registered Netherlands National Archives military personnel and BRIOP-related holdings, distinguishing service files and POW records from casualty-only datasets",
+      "Registered Poland's Military Historical Bureau/Central Military Archives personal and decorations files",
+      "Registered Italy's Perugia State Archives military district matricular indexes, explicitly limited to regional cohorts",
+      "Registered Japan's NIDS military historical document holdings and JACAR's official guidance that individual personnel files are administered by prefectures and not released online by JACAR",
+      "Registered British Library India Office Records Indian Army service files, noting their officer-heavy and predominantly European-personnel coverage",
+      "Added source scope, access route, stable identifiers, rights/privacy questions and coverage limitations for each entry"
     ],
     "not_completed": [
-      "No collection has yet passed a complete rights, privacy and technical-access assessment",
+      "No collection has passed full access, rights, privacy and technical assessment",
       "No individual veteran records imported or published",
       "No photographs cleared for republication",
       "No search prototype or production website integration",
       "Live public website availability remains unverified from this execution environment"
     ],
     "sources_consulted": [
-      "https://www.memoiredeshommes.defense.gouv.fr/",
-      "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale",
-      "https://www.militaryarchives.ie/en/about-us",
-      "https://www.militaryarchives.ie/en/online-collections",
-      "https://www.militaryarchives.ie/en/reading-room-collections",
-      "https://www.militaryarchives.ie/en/academic-research",
-      "https://klm-mra.be/en/archives"
+      "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-en-marinepersoneel",
+      "https://www.nationaalarchief.nl/onderzoeken/nieuws/nieuw-in-de-collectie-defensie-archief-vol-verrassingen",
+      "https://www.gov.pl/web/obrona-narodowa/archiwa",
+      "https://katyn.ipn.gov.pl/kat/przedmioty-i-relikwie/pamiec-przedmiotow/12312,Wojskowe-Biuro-Historyczne-Centralne-Archiwum-Wojskowe-charakterystyka-zbiorow.html",
+      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "https://www.nids.mod.go.jp/english/military_archives/",
+      "https://www.jacar.archives.go.jp/aj/www/faq/en/",
+      "https://searcharchives.bl.uk/catalog/036-000755035"
     ]
   }
 }
