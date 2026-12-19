@@ -41,34 +41,31 @@
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Next batch: attempt a real OAI-PMH GetRecord/ListRecords retrieval for BRIOP set 2.13.251 and parse the EAD inventory if the endpoint is reachable; otherwise preserve the documented access route and request an alternate official download path. For Perugia, inspect the Antenati/State Archives digital rollout and identify one actually viewable draft-class index and linked service-sheet workflow, documenting exact image availability. Prepare (but do not send) a concise Polish/English WBH enquiry using the official contact details; only send if the user explicitly authorises it.",
+  "next_task": "Next batch: use the Perugia class-1920 index to design a reproducible name-to-service-sheet pilot, but obtain a specific candidate only from a named research target or a documented sample and request the underlying sheet from the archive; no names should be published from index-only evidence. Try the BRIOP EAD download through the National Archives' collection page/XML download link or an alternate OAI request path; if network retrieval remains blocked, stop claiming XML parsing and focus on accessible catalogue item classification. Prepare an unsent bilingual WBH request and, if useful, a separate Perugia archive enquiry asking for one sample class-1920 service sheet and digital reproduction terms.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-005",
+    "id": "SOURCE-ASSESSMENT-006",
     "completed": [
-      "Selected the State Archives of Perugia as the best current Italian pilot candidate: official online alphabetical matricular-roll rubrics cover draft classes 1848-1925, while underlying rolls extend 1848-1952 and NCO cards 1906-1949",
-      "Recorded Perugia's distinction between online indexes and individual service sheets; archive requires name, draft class and matriculation number, with category for classes through 1900, and warns of material gaps",
-      "Recorded the archive's statement that military rolls and conscription lists were digitised in 2024-2026 and will be uploaded progressively; did not claim those individual scans are already online",
-      "Found the Dutch National Archives' official open-data documentation: archival inventories are available as EAD/XML via OAI-PMH and CC0, while scans are a separate data stream linked only where present in the EAD",
-      "Recorded the BRIOP OAI-PMH harvest route and reinforced that inventory metadata does not prove a record scan exists; actual BRIOP XML retrieval/parsing remains incomplete",
-      "Verified the official WBH contact record and prepared the exact access questions needed for a future enquiry; no email was sent",
-      "Updated the source register and progress ledger on the research branch; checked all CSV rows retain the 18-column schema"
+      "Opened the official Perugia draft-class 1920 alphabetical index PDF (135 pages) and verified its actual fields: class, surname, given name, matriculation number, birthplace, birth date and notes",
+      "Opened the official class 1921 index PDF as a second adjacent-cohort access check",
+      "Confirmed the Perugia 1920 index is a usable WWII-relevant birth-cohort index, but is not itself an individual service sheet or proof of service in a specific unit/war",
+      "Captured the archive's explicit jurisdiction rule: district follows residence at age 20, not necessarily birthplace; archive recommends searching at least three preceding and three following birth classes if no result",
+      "Confirmed the separate service-sheet request requires name, draft class and matriculation number; category is only required through class 1900",
+      "Attempted the official BRIOP OAI-PMH set-specific ListRecords retrieval; the endpoint could not be accessed from the available web/container network path, so no XML was downloaded or parsed",
+      "Updated Perugia and BRIOP register entries and verified CSV schema and both repository writes"
     ],
     "not_completed": [
-      "BRIOP EAD/XML was not successfully retrieved or parsed; no series-level counts or scan-availability percentages calculated",
-      "No official WBH answer received about overseas access, remote copies or publication permissions; no enquiry sent",
-      "Perugia pilot not yet tested against a sample name or actual individual service-sheet image; upload status by class remains to be checked",
-      "No full collection assessment completed; no individual veteran records imported or published",
-      "No photographs cleared for republication; no search prototype or production website integration",
+      "No Perugia individual matricular service sheet was retrieved; no person's military biography or service status published",
+      "No BRIOP EAD/XML harvest or parsing; no item counts or digitisation percentages",
+      "No official WBH response and no email sent",
+      "No rights-cleared photographs, prototype or production website integration",
       "No live production website test"
     ],
     "sources_consulted": [
       "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/guida-alle-ricerche/fonti-dei-distretti-militari",
-      "https://archiviodistatoperugia.cultura.gov.it/patrimonio-archivistico/risorse-digitali",
-      "https://archiviodistatoperugia.cultura.gov.it/servizi-al-pubblico/ricerche-per-corrispondenza",
+      "https://archiviodistatoperugia.cultura.gov.it/fileadmin/risorse/rubriche_ruoli_matricolari/Rubrica_ruoli_matricolari_classe_1920.pdf",
+      "https://archiviodistatoperugia.cultura.gov.it/fileadmin/risorse/rubriche_ruoli_matricolari/Rubrica_ruoli_matricolari_classe_1921.pdf",
       "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-objecten-en-scans-van-archieven",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/content_and_structure",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/invnr/%40F.%20~F.2~790-810",
-      "https://www.gov.pl/web/bip/wojskowe-biuro-historyczne-mazowieckie-warszawa-warszawa"
+      "https://service.archief.nl/gaf/oai/!open_oai.OAIHandler?verb=ListRecords&set=2.13.251&metadataPrefix=oai_ead"
     ]
   },
   "last_updated_utc": "2026-12-19"
