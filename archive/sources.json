@@ -501,6 +501,116 @@
         "WWII medal and casualty card series cover specific populations, not every person who served.",
         "Some online partner records require payment; unit diaries document formations rather than proving an individual's service by themselves."
       ]
+    },
+    {
+      "id": "PL-SZUKAJ-W-ARCHIWACH",
+      "name": "Poland — Search the Archives (Szukaj w Archiwach)",
+      "country_scope": [
+        "Poland"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "military_related_archival_material",
+        "photographs",
+        "documents",
+        "maps",
+        "civil_records",
+        "genealogical_material"
+      ],
+      "source_type": "national_archival_discovery_portal",
+      "url": "https://www.szukajwarchiwach.gov.pl/en/",
+      "coverage_note": "The Polish state-archive portal searches descriptions and digitised copies from state and participating institutional archives. It includes textual records, photographs, films, maps and genealogical materials, with broad historical date coverage.",
+      "access": "free_online_catalogue_and_digitised_material_where_available",
+      "ingestion": "catalogue_search_and_manual_record_linking",
+      "limitations": [
+        "This is a discovery portal for archival holdings, not a unified index of Polish WWI or WWII veterans.",
+        "Search results may describe a file or collection rather than an individual service record.",
+        "Digitisation and metadata quality vary by archive and collection."
+      ]
+    },
+    {
+      "id": "JP-JACAR-MILITARY-RESEARCH",
+      "name": "Japan Center for Asian Historical Records (JACAR) — Military family research guidance",
+      "country_scope": [
+        "Japan"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "imperial_japanese_army_personnel",
+        "imperial_japanese_navy_personnel",
+        "military_civilian_employees",
+        "former_military_personnel"
+      ],
+      "source_type": "national_historical_document_portal_and_official_research_guidance",
+      "url": "https://www.jacar.archives.go.jp/aj/www/faq/en/",
+      "coverage_note": "JACAR provides online historical government and military-related documents, but its official FAQ explains that individual Japanese military histories from enlistment to discharge are managed by the prefectures where the person was registered at the end of the Pacific War.",
+      "access": "public_historical_document_portal; individual service verification via prefectural authorities",
+      "ingestion": "historical_context_search_and_prefectural_record_requests",
+      "limitations": [
+        "JACAR does not publish individual Japanese military personnel records online.",
+        "Individual record requests must be directed to the relevant prefectural authority; the correct prefecture is important.",
+        "JACAR historical documents are not themselves a complete personnel register."
+      ]
+    },
+    {
+      "id": "ZA-SANDF-PERSONNEL-RECORDS",
+      "name": "South Africa — SANDF Documentation Centre personnel records (via Australian War Memorial guide)",
+      "country_scope": [
+        "South Africa"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Union_Defence_Force_personnel",
+        "South_African_Army",
+        "South_African_Navy",
+        "South_African_Air_Force"
+      ],
+      "source_type": "official_service_record_request_pathway",
+      "url": "https://www.awm.gov.au/research/guide/service-records-overseas",
+      "coverage_note": "The Australian War Memorial's official overseas service-record guide directs First and Second World War South African personnel enquiries to the South African Defence Force Documentation Service Directorate in Pretoria and notes that permission from the person or eldest living relative is required.",
+      "access": "written_request_and_permission_requirements",
+      "ingestion": "manual_research_and_formal_requests",
+      "limitations": [
+        "Not an open online name-search database.",
+        "Access requires permission from the person concerned or the eldest living relative, according to the guide.",
+        "Requests are made to the South African military documentation authority; the archive's response and record availability must be confirmed."
+      ]
+    },
+    {
+      "id": "IN-NATIONAL-ARCHIVES-INDIA",
+      "name": "India — National Archives of India public records and historical military lists",
+      "country_scope": [
+        "India",
+        "British India"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "military_officers",
+        "colonial_administration_and_military_appointments",
+        "India_Army_List_entries",
+        "military_awards_and_pensions_context"
+      ],
+      "source_type": "national_archive_catalogue_and_published_historical_lists",
+      "url": "https://www.nationalarchives.nic.in/en/collection-glance",
+      "coverage_note": "The National Archives of India describes its public-record holdings and lists historical India Army Lists, India Office Lists and other published sources that can identify military officers, ranks, postings, appointments, awards and pensions.",
+      "access": "public_catalogue_and_research_room; digitisation varies",
+      "ingestion": "manual_catalogue_and_publication_research",
+      "limitations": [
+        "The India Army Lists described here cover defined historical periods and are not a complete register of all Indian soldiers in both world wars.",
+        "Officer lists and administrative publications underrepresent other ranks.",
+        "For British Indian Army personal service records, the British Library and other repositories may be more relevant."
+      ]
     }
   ]
 }
