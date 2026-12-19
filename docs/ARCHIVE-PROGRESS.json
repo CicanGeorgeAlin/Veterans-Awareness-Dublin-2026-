@@ -1,0 +1,57 @@
+{
+  "project": "Veteran Awareness Dublin 2026 — Global Veterans Archive",
+  "strategy_version": "1.0",
+  "status": "foundation",
+  "production_site_changes": false,
+  "production_homepage_preservation": "locked",
+  "second_commemorative_book_preservation": "locked",
+  "baseline": {
+    "repository": "CicanGeorgeAlin/Veterans-Awareness-Dublin-2026-",
+    "default_branch": "main",
+    "baseline_commit": "5cccad86df89002e43ab0ed7fc01cef96e8b5f33",
+    "index_path": "index.html",
+    "index_bytes_at_baseline": 50506,
+    "second_book_cover": "cican-george-alin-wwii.png",
+    "second_book_section": "Coming Soon — War Memorial Gardens, Dublin",
+    "latest_observed_pages_workflow": {
+      "run_id": 42026029664,
+      "run_number": 52,
+      "conclusion": "success",
+      "completed_at": "2026-11-05T12:19:26Z"
+    }
+  },
+  "progress": {
+    "source_institutions_identified": 0,
+    "source_institutions_registered": 0,
+    "source_assessments_completed": 0,
+    "collections_assessed": 0,
+    "source_records_processed": 0,
+    "unique_people_published": 0,
+    "primary_source_verified_people": 0,
+    "corroborated_people": 0,
+    "identity_review_queue": 0,
+    "rights_cleared_photographs": 0,
+    "countries_with_assessed_sources": 0,
+    "countries_with_published_records": 0,
+    "broken_source_links": 0,
+    "unresolved_duplicate_candidates": 0
+  },
+  "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
+  "next_task": "Build and assess the official international source register, starting with major national archives, military personnel collections, war memorial commissions, libraries and museum catalogues.",
+  "last_batch": {
+    "id": "FOUNDATION-001",
+    "completed": [
+      "Repository and homepage structure inspected",
+      "Second commemorative book cover and Coming Soon section confirmed in main branch",
+      "Current Pages deployment workflow and latest successful run recorded",
+      "Global archive strategy documented"
+    ],
+    "not_completed": [
+      "Live public HTTP availability could not be independently confirmed from this execution environment",
+      "Global source inventory",
+      "Veteran record ingestion",
+      "Search prototype",
+      "Production website integration"
+    ]
+  }
+}
