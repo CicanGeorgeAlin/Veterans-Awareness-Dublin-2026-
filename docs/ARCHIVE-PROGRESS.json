@@ -21,8 +21,8 @@
     }
   },
   "progress": {
-    "source_institutions_identified": 19,
-    "source_institutions_registered": 19,
+    "source_institutions_identified": 20,
+    "source_institutions_registered": 20,
     "source_assessments_completed": 0,
     "collections_assessed": 0,
     "source_records_processed": 0,
@@ -35,27 +35,28 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 25,
-    "preliminary_source_assessments_completed": 8,
+    "source_collections_registered": 26,
+    "preliminary_source_assessments_completed": 9,
     "contextual_source_access_reviews_completed": 1,
     "full_collection_assessments_completed": 0
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Continue the Netherlands BRIOP series-level review: use the XML inventory as a structured catalogue, identify which WWII-era series are name-indexed, physical-only, scan-orderable or already digitised, and distinguish Army personnel, POW, resistance, volunteers and casualty-related files. Then confirm Poland WBH search-letter coverage and the exact non-resident/overseas dossier request procedure directly from official WBH guidance. For Italy, map the provincial State Archives network and select a pilot province with online WWII-relevant matricular indexes; do not infer national completeness.",
+  "next_task": "Continue Italy pilot selection using Antenati: choose a province with indexed WWII-era conscription/matricular records and document the exact draft-class span, image availability and index coverage; compare with Caserta's 1870-1935 military-roll indexes as a potential pilot. For the Netherlands, obtain the BRIOP XML download and parse the full inventory into a machine-readable series table with availability flags and dates. For Poland, send/prepare a narrowly scoped official WBH enquiry asking how overseas researchers may request personal/decorations files identified by the online database and what reproduction/publication conditions apply; do not infer an answer without official confirmation.",
   "last_batch": {
-    "id": "SOURCE-ASSESSMENT-003",
+    "id": "SOURCE-ASSESSMENT-004",
     "completed": [
-      "Verified the BRIOP inventory has official PDF and XML download options and that the archive access page states the collection is fully open, reproductions are not restricted by copyright, and public items can be reserved online",
-      "Checked item-level BRIOP search results and confirmed at least some inventory entries are marked PHYSICAL; an XML inventory download must not be mistaken for digitised personnel-card images",
-      "Confirmed the BRIOP inventory version date 2025-10-31 and its CC0 metadata notice; third-party and item-specific image rights remain a separate check",
-      "Expanded Poland WBH/CAW assessment: found official WBH personal-database search endpoint and a specialist description of the online search tabs; distinguished archival-signature discovery from access to the dossier itself and recorded incomplete index coverage as an unverified third-party observation",
-      "Identified Italy's Central State Archives military holdings and registered a separate national-level source; official ACS guidance directs many individual matricular sheets to provincial State Archives and documents restrictions on correspondence research for selected military series",
-      "Recorded WWII Italian Army POW index processing/digitisation and WWI internment/repatriation lists of approximately 400,000 names, explicitly distinguishing these from a complete veteran roll",
-      "Updated source register and ledger; verified CSV schema and repository writes"
+      "Reviewed official BRIOP inventory content and structure: personnel cards, service statements, personnel and POW cards, registration/control lists, alphabetical indexes, volunteer and resistance material",
+      "Confirmed individual BRIOP inventory entries explicitly carry availability values; examples include PHYSICAL, proving catalogue/XML access is not equivalent to digitised record access",
+      "Updated BRIOP source-register entry to require item-by-item classification of record category, availability flag and scan status; did not claim XML was downloaded or parsed",
+      "Refined Poland WBH/CAW entry to separate official search/signature discovery from dossier access; noted general Polish State Archives public-access rules do not establish WBH-specific overseas request procedures",
+      "Confirmed official Polish State Archives genealogy guidance identifies WBH/CAW personal files, conscription registers, underground organisation records, wounded and fallen lists",
+      "Added the official Italian Antenati national portal as a distinct source collection, documenting free access to digitised conscription lists and matricular rolls, conditional name indexing and province-specific coverage",
+      "Updated ledger and verified repository writes and CSV schema"
     ],
     "not_completed": [
-      "No full collection assessment has passed access, rights, privacy and technical criteria",
-      "No XML inventory file downloaded or parsed in this execution; availability is verified from the official catalogue page, not the XML payload contents",
+      "BRIOP XML file has not been downloaded or parsed; item-level examples were inspected through the official inventory pages",
+      "No full WBH overseas dossier request procedure confirmed directly with the military archive",
+      "No full assessment of Antenati province coverage or per-image reuse rights",
       "No individual veteran records imported or published",
       "No photographs cleared for republication",
       "No search prototype or production website integration",
@@ -64,14 +65,13 @@
     "sources_consulted": [
       "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/content_and_structure",
       "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/access_and_use",
-      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/beschrijving/filedesc",
+      "https://www.nationaalarchief.nl/onderzoeken/archief/2.13.251/invnr/@F.%20~F.2~790-810",
+      "https://archiwa.gov.pl/szukaj/genealogia/",
+      "https://archiwa.gov.pl/en/search-in-archives/our-services/",
       "https://wbh.wp.mil.pl/pl/skany/detale_wyszukiwarka_bazy_personalne/86879/",
-      "https://dx.doi.org/10.32089/wbh.phw.2024.2(288).0008",
-      "https://www.kimonibyli.pl/centralne-archiwum-wojskowe-wyszukiwarka/",
-      "https://acs.cultura.gov.it/faq-domande-frequenti/",
-      "https://acs.cultura.gov.it/documentazione-esclusa-dalle-ricerche-per-corrispondenza/",
-      "https://acs.cultura.gov.it/wp-content/uploads/2024/06/Sezione-Archivi-Militari_agg-24_06_2024.pdf",
-      "https://www.esercito.difesa.it/organizzazione/uffici-relazioni-con-il-pubblico/83337.html"
+      "https://icar.cultura.gov.it/sistemi-e-portali/antenati",
+      "https://archivi-italiani.cultura.gov.it/it/web/guest/-/portale-archivi-della-moda-del-novecento",
+      "https://ascaserta.cultura.gov.it/en/public-services/correspondence-services"
     ]
   }
 }
