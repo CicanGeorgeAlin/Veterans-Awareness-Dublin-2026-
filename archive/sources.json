@@ -1268,6 +1268,183 @@
         "Commercial reuse may require written permission from the owner of the originals.",
         "The date range extends beyond WWII and does not mean every item is a wartime service record."
       ]
+    },
+    {
+      "id": "IT-MOD-WWII-FALLEN-MISSING-DATABASE",
+      "name": "Italy — Ministry of Defence database of WWII fallen and missing personnel",
+      "country_scope": [
+        "Italy",
+        "Italian military personnel abroad"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Italian Army personnel",
+        "Italian Navy personnel",
+        "Italian Air Force personnel",
+        "Italian military personnel fallen or missing in WWII"
+      ],
+      "source_type": "official_individual_name_searchable_casualty_database",
+      "url": "https://www.difesa.it/il-ministro/ufficio-per-la-tutela-della-cultura-e-della-memoria-della-difesa/banca-dati-dei-caduti-e-dispersi-2-guerra-mondiale.html",
+      "coverage_note": "The Italian Ministry of Defence provides a searchable database for WWII fallen and missing personnel using surname, given name, birth year and birthplace. The Ministry also provides a formal request route for information and supporting documentation held by its memory and defence archives.",
+      "access": "public name-search interface; additional archival information requested through the Ministry using its prescribed signed form and identity document",
+      "ingestion": "search exact name plus birth year and birthplace; capture database result and submit formal request for corroborating archival documents",
+      "limitations": [
+        "The database concerns fallen and missing personnel, not all who served.",
+        "Search matches must be corroborated with original documentation.",
+        "A database entry is not itself a complete service record.",
+        "The Ministry requires a formal request and identity document for additional archival information."
+      ]
+    },
+    {
+      "id": "IT-AS-MILAN-MILITARY-DISTRICT-ROLLS",
+      "name": "Italy — State Archives of Milan military district conscription and matriculation rolls",
+      "country_scope": [
+        "Italy",
+        "Milan",
+        "Lodi",
+        "Monza"
+      ],
+      "conflicts": [
+        "19th-century conflicts",
+        "WWI",
+        "interwar period"
+      ],
+      "population": [
+        "Italian Army conscripts",
+        "Italian Army enlisted soldiers and non-commissioned officers from Milan, Lodi and Monza districts"
+      ],
+      "source_type": "official_individual_military_registers_and_digitised_name_indexes",
+      "url": "https://archiviodistatomilano.cultura.gov.it/guida-alle-ricerche/fonti-dei-distretti-militari",
+      "coverage_note": "The State Archives of Milan describe conscription and military district sources including matriculation sheets for Milan, Lodi and Monza for 1876–1925 and matriculation rolls covering various district-specific periods. In 2025 the Archives announced that 154 indexes for these districts had been digitised and published online, allowing researchers to identify a soldier's matriculation number before consulting the corresponding original roll or sheet.",
+      "access": "online digitised indexes through the Milan Digital Archive; original matriculation rolls and sheets consulted in the archive reading room",
+      "ingestion": "search district index by name and birth cohort; capture matriculation number, district, series and item reference; inspect original record before publishing",
+      "limitations": [
+        "Coverage is geographically limited to Milan, Lodi and Monza districts.",
+        "The online index is a finding aid; the corresponding original roll or sheet may require in-person consultation.",
+        "Some years and registers are missing or held by other institutions.",
+        "A conscription or matriculation entry does not prove participation in a specific battle."
+      ]
+    },
+    {
+      "id": "DK-RIGSARKIVET-ARMY-MUSTER-ROLLS",
+      "name": "Denmark — National Archives Army personnel muster books and service cards",
+      "country_scope": [
+        "Denmark"
+      ],
+      "conflicts": [
+        "18th-century conflicts",
+        "19th-century conflicts",
+        "WWI",
+        "interwar period",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Danish Army conscripts",
+        "Danish Army enlisted personnel",
+        "Danish Army non-commissioned officers"
+      ],
+      "source_type": "official_individual_military_personnel_registers",
+      "url": "https://www.rigsarkivet.dk/vejledning/haerens-og-flaadens-mandskabslister/haerens-mandsskabslister-kom-godt-i-gang/",
+      "coverage_note": "The Danish National Archives guide describes Army stambøger and stamkort extending from the 1700s to 1999. Records may provide age at entry, birthplace, occupation, marital status, Army role and length of service. Research generally requires a person's name, approximate service years and military unit. Later service cards are subject to a 75-year availability restriction and permission requirements.",
+      "access": "some scanned registers online through the National Archives catalogue; other volumes require reading-room consultation; access to later service cards requires permission",
+      "ingestion": "identify regiment or unit and service period; search the catalogue and capture archive creator, series and volume references",
+      "limitations": [
+        "Many registers are organised by regiment or unit, so a name alone may not locate a person.",
+        "Not all volumes are digitised.",
+        "Service cards from around 1920 onward may contain private information and require access permission.",
+        "The guide is Army-focused; Navy personnel have separate records."
+      ]
+    },
+    {
+      "id": "NO-NASJONALARKIVET-MILITARY-ROLLS",
+      "name": "Norway — National Archives military rolls and individual service sheets",
+      "country_scope": [
+        "Norway"
+      ],
+      "conflicts": [
+        "17th-century conflicts",
+        "18th-century conflicts",
+        "19th-century conflicts",
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "Norwegian Army conscripts",
+        "Norwegian Army enlisted personnel",
+        "Norwegian military personnel by unit"
+      ],
+      "source_type": "official_individual_and_unit_military_rolls",
+      "url": "https://www.nasjonalarkivet.no/innbyggere-nearingsliv/innbyggere-og-naeringsliv-skjema/militaer-personell-og-helsemappe/id-porten-skjema-militaer-personal-og-helsemappe/militaere-ruller-og-rulleblad/",
+      "coverage_note": "The Norwegian National Archives explains that military rolls list personnel in a unit, often with number, name and rank, while individual service sheets can contain service period and decorations. For people born before 1900, individual sheets are rare and unit knowledge is usually needed; for those born 1900–about 1948, individual sheets exist in some cases. Later cohorts have defined personnel-folder coverage and access conditions.",
+      "access": "research through the National Archives and its digital archive; access to personal and health folders may require identity verification or permission",
+      "ingestion": "identify birth year and military unit; search unit rolls and individual sheets separately; record the exact archive series and access decision",
+      "limitations": [
+        "Coverage and surviving detail vary significantly by birth cohort.",
+        "For older soldiers, the researcher often needs to know the unit first.",
+        "Some personnel folders are restricted and not open for general public access.",
+        "A unit roll may establish assignment but not necessarily combat participation."
+      ]
+    },
+    {
+      "id": "NO-KRIGSSEILERREGISTERET-WWII",
+      "name": "Norway — Krigsseilerregisteret, WWII seafarers and naval service",
+      "country_scope": [
+        "Norway",
+        "Foreign nationals serving on Norwegian merchant ships"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Norwegian merchant seafarers in neutral shipping",
+        "Nortraship personnel",
+        "Norwegian Home Fleet seafarers",
+        "Norwegian seafarers in Allied and neutral merchant fleets",
+        "Norwegian seafarers in Allied navies",
+        "foreign seafarers serving with Nortraship and the Home Fleet"
+      ],
+      "source_type": "individual_name_searchable_wartime_seafarer_register",
+      "url": "https://www.nasjonalarkivet.no/veiledere/krigsseilere/",
+      "coverage_note": "The Norwegian National Archives identifies the Krigsseilerregisteret as the principal starting point for WWII war-sailor research. It includes Norwegian women and men who sailed in neutral shipping, Nortraship, the Home Fleet, Allied and neutral merchant ships, and Allied navies, as well as foreign seafarers in Nortraship and the Home Fleet. Individual pages can contain wartime register numbers and research leads.",
+      "access": "public searchable register; if information is absent, the National Archives advises further archival research using at least the person's name and birth date or year",
+      "ingestion": "search name and birth details; preserve the register's individual page and wartime London or New York number; seek archival confirmation for missing details",
+      "limitations": [
+        "This is a seafarer register, not a complete register of all Norwegian armed forces personnel.",
+        "Merchant shipping service must be classified separately from formal naval service.",
+        "The register may not contain every document or detail; archival follow-up may be required."
+      ]
+    },
+    {
+      "id": "SE-CENTRAL-SOLDIER-REGISTER",
+      "name": "Sweden — Centrala Soldatregistret, searchable historical soldier register",
+      "country_scope": [
+        "Sweden"
+      ],
+      "conflicts": [
+        "17th-century conflicts",
+        "18th-century conflicts",
+        "19th-century conflicts",
+        "early 20th-century service"
+      ],
+      "population": [
+        "Swedish allotted soldiers",
+        "Swedish cavalrymen",
+        "Swedish boatsmen in historical allotment system"
+      ],
+      "source_type": "national_name_searchable_historical_soldier_database",
+      "url": "https://www.soldatreg.se/in-english/search-for-soldiers/",
+      "coverage_note": "Centrala Soldatregistret provides free public name searching for approximately 500,000 allotted soldiers from across Sweden. The register is assembled by local non-profit registers and consolidated nationally. It is particularly useful for identifying historical soldiers and finding their regiment, company and soldier number, with archival roll research needed for fuller evidence.",
+      "access": "free public name-search database",
+      "ingestion": "search soldier name and parish or region; capture local register, regiment, company, soldier number and any cited source; verify against original military rolls where available",
+      "limitations": [
+        "Coverage concerns the historical allotted-soldier system and is not a complete register of all Swedish armed forces personnel.",
+        "The database is compiled by local non-profit registers, so source depth and coverage may vary.",
+        "Entries should be corroborated against original military rolls before treating service details as fully verified."
+      ]
     }
   ]
 }
