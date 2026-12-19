@@ -415,6 +415,92 @@
         "A substantial volume of military records was destroyed during the war; many individual files are missing.",
         "Collections are distributed across archive departments and may require a formal enquiry."
       ]
+    },
+    {
+      "id": "BE-ROYAL-MILITARY-MUSEUM-ARCHIVES",
+      "name": "Belgium — Royal Military Museum Archives",
+      "country_scope": [
+        "Belgium"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "Belgian_armed_forces_personnel",
+        "officers",
+        "non_commissioned_officers",
+        "other_ranks",
+        "military_families"
+      ],
+      "source_type": "national_military_archive_and_personal_file_catalogue",
+      "url": "https://militarymuseum.be/en/archives",
+      "coverage_note": "The museum holds historical Ministry of Defence archives up to the outbreak of WWII and personal military files for defined birth cohorts. Its guide explains that later files are split between the Belgian Armed Forces documentation centre and the State Archives.",
+      "access": "online_catalogue_and_reading_room; some records require institutional enquiry",
+      "ingestion": "manual_research_and_catalogue_linking",
+      "limitations": [
+        "The personal-file holdings are limited by rank and birth-year ranges; they are not a complete list of all Belgian veterans.",
+        "Archives after the outbreak of WWII are held elsewhere.",
+        "Some inventories and collections are accessible only in the reading room."
+      ]
+    },
+    {
+      "id": "NL-NIOD-WWII-RESEARCH",
+      "name": "Netherlands — NIOD guide to individual soldiers and WWII records",
+      "country_scope": [
+        "Netherlands",
+        "Dutch East Indies"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Dutch_armed_forces_personnel",
+        "Royal_Netherlands_East_Indies_Army_KNIL",
+        "war_dead",
+        "merchant_navy",
+        "resistance_context"
+      ],
+      "source_type": "national_war_documentation_research_guide",
+      "url": "https://www.niod.nl/en/questions/does-niod-have-material-on-military-operations-and-individual-soldiers/",
+      "coverage_note": "NIOD explains where Dutch WWII individual military records are held, identifies the Honour Roll of the Fallen and directs researchers to Ministry of Defence personnel archives and KNIL service-record holdings at the National Archives and SAIP.",
+      "access": "public_research_guidance; personal files held by other institutions",
+      "ingestion": "manual_research_and_referral",
+      "limitations": [
+        "NIOD itself has very limited information about individual soldiers.",
+        "The Honour Roll concerns those who died in the war and is not a complete veteran register.",
+        "Individual service records must be sought from the relevant personnel archive or KNIL record holder."
+      ]
+    },
+    {
+      "id": "UK-TNA-INDIAN-ARMY",
+      "name": "UK National Archives — Indian Army personnel research guide",
+      "country_scope": [
+        "India",
+        "British India",
+        "Indian Army"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "British_Indian_Army_officers",
+        "British_Indian_Army_other_ranks",
+        "Indian_Army_casualties",
+        "decorated_personnel",
+        "unit_records"
+      ],
+      "source_type": "national_archive_research_guide_and_record_series_gateway",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/indian-army-personnel/",
+      "coverage_note": "Guide to Indian Army personnel and unit records during British rule. Identifies WWI unit war diaries and WWII casualty, medal and honours card series, and points to British Library holdings for many individual service and pension records.",
+      "access": "mixed_online_catalogue; some records require paid partner access or archive enquiries",
+      "ingestion": "manual_research_and_record_series_linking",
+      "limitations": [
+        "The vast majority of relevant records are held by the British Library, not The National Archives.",
+        "WWII medal and casualty card series cover specific populations, not every person who served.",
+        "Some online partner records require payment; unit diaries document formations rather than proving an individual's service by themselves."
+      ]
     }
   ]
 }
