@@ -2,7 +2,7 @@
   "dataset": "Veteran Awareness Dublin 2026 — Global Veterans Archive",
   "catalogue_version": "1.0.0",
   "last_researched": "2026-12-19",
-  "note": "Initial curated discovery catalogue. Source inclusion is not a claim of completeness or permission to bulk-copy. Check current access, privacy, API and reuse terms before ingestion.",
+  "note": "Curated discovery catalogue. Source inclusion is not a claim of completeness or permission to bulk-copy. Check current access, privacy, API and reuse terms before ingestion. Collection scope, population, digitisation and access limitations are recorded per source.",
   "sources": [
     {
       "id": "ICRC-WWI-POW",
@@ -330,6 +330,90 @@
       "limitations": [
         "The WWI 'Morts pour la France' database is a death-record collection, not all French veterans.",
         "Coverage differs by collection."
+      ]
+    },
+    {
+      "id": "NZ-ARCHIVES-WWII",
+      "name": "Archives New Zealand — World War II research guide",
+      "country_scope": [
+        "New Zealand"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "army",
+        "navy",
+        "air_force",
+        "home_guard",
+        "nurses",
+        "prisoners_of_war",
+        "internees",
+        "conscientious_objectors",
+        "service_personnel"
+      ],
+      "source_type": "national_archive_research_guide_and_collection_gateway",
+      "url": "https://www.archives.govt.nz/research-guidance/research-guides/war-records/world-war-two",
+      "coverage_note": "Research gateway covering New Zealand WWII personnel files, war graves, POWs, decorations, pensions, unit diaries, photographs and other record groups. Most personnel files are held by NZDF rather than Archives New Zealand.",
+      "access": "public_guide_mixed_record_access",
+      "ingestion": "manual_research_and_linking",
+      "limitations": [
+        "Not a single complete searchable register of all New Zealand WWII veterans.",
+        "Personnel files are split between institutions; access and privacy conditions vary."
+      ]
+    },
+    {
+      "id": "NZ-NZDF-SERVICE-RECORDS",
+      "name": "New Zealand Defence Force — Personnel Archives and Medals",
+      "country_scope": [
+        "New Zealand"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "new_zealand_military_personnel_serving_after_1920",
+        "interwar_and_second_world_war_service_personnel"
+      ],
+      "source_type": "official_personnel_archive_and_record_request_service",
+      "url": "https://www.nzdf.mil.nz/medals-and-service-records/service-records/",
+      "coverage_note": "NZDF states it holds approximately 1.5 million service records relating to about 420,000 personnel who served in New Zealand's Military Forces after the First World War. Records are not currently digitised; enquiries and access requests are required.",
+      "access": "request_based_and_privacy_controlled",
+      "ingestion": "manual_research_and_formal_requests",
+      "limitations": [
+        "Not an open online person-level search database.",
+        "Most pre-1921 records are held by Archives New Zealand.",
+        "Copyright and privacy restrictions apply; permission may be needed for publication."
+      ]
+    },
+    {
+      "id": "DE-BUNDESARCHIV-MILITARY",
+      "name": "German Federal Archives (Bundesarchiv) — Personal documents of military provenance",
+      "country_scope": [
+        "Germany",
+        "German armed forces",
+        "foreign nationals who served in German armed forces"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII"
+      ],
+      "population": [
+        "imperial_german_army",
+        "imperial_navy",
+        "wehrmacht",
+        "military_personnel",
+        "missing_and_fallen_personnel"
+      ],
+      "source_type": "national_military_archive_and_personal_record_research",
+      "url": "https://www.bundesarchiv.de/en/research-our-records/research-archive-material/research-on-persons-and-ancestors/personal-documents-of-military-provenance/",
+      "coverage_note": "Official guide to personal military documents, including former armed forces personnel, medical records, missing/fallen personnel and war-grave-related material.",
+      "access": "catalogue_and_research_requests",
+      "ingestion": "manual_research_and_formal_requests",
+      "limitations": [
+        "A substantial volume of military records was destroyed during the war; many individual files are missing.",
+        "Collections are distributed across archive departments and may require a formal enquiry."
       ]
     }
   ]
