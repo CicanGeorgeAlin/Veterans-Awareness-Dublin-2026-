@@ -1149,6 +1149,125 @@
         "Some early and reserve categories are in separate series or repositories.",
         "Medal entitlement or issue may not be fully recorded on the service card."
       ]
+    },
+    {
+      "id": "FR-SHD-CAPM-INDIVIDUAL-MILITARY-FILES",
+      "name": "France — Service historique de la Défense, Centre des archives du personnel militaire",
+      "country_scope": [
+        "France",
+        "Former French colonies and protectorates",
+        "Foreign nationals enlisted in French forces"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "post-1945"
+      ],
+      "population": [
+        "French Army conscripts and career personnel",
+        "Colonial and protectorate troops",
+        "Foreign volunteers enlisted in French forces"
+      ],
+      "source_type": "official_individual_military_personnel_archives",
+      "url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2025-02/20250224_NP_SHD-CAPM_brochure-conservation-et-consultation-des-archives.pdf",
+      "coverage_note": "The SHD CAPM describes individual military archives including French military conscription registers through 1946, individual control sheets for 1947–1983, and service-state records from 1984 onward. It also holds individual files and identification indexes for personnel from former colonies and protectorates and foreign nationals enlisted in French forces, covering 1866–1977. Access transfers depend on record age and record category.",
+      "access": "research request to SHD-CAPM; some older conscription registers are transferred to departmental archives; consultation conditions vary by series and privacy rules",
+      "ingestion": "identify nationality, place of conscription or enlistment, birth cohort and service category; request the relevant register or individual file; capture archive series and reference",
+      "limitations": [
+        "This is an archival holdings and access guide, not a complete public name-search database.",
+        "Records are split between CAPM and departmental archives according to date and category.",
+        "Not all individuals have a surviving personal file; completeness varies by service and historical period.",
+        "Access restrictions and transfer rules must be checked for each record."
+      ]
+    },
+    {
+      "id": "FR-SHD-NAVY-OFFICER-PERSONNEL-1794-1885",
+      "name": "France — SHD individual naval personnel files, 1794–1885",
+      "country_scope": [
+        "France"
+      ],
+      "conflicts": [
+        "French Revolutionary Wars",
+        "Napoleonic Wars",
+        "19th-century naval conflicts"
+      ],
+      "population": [
+        "French Navy commissioned officers"
+      ],
+      "source_type": "official_individual_personnel_file_inventory",
+      "url": "https://www.servicehistorique.sga.defense.gouv.fr/ark/42166",
+      "coverage_note": "The Service historique de la Défense inventory describes the MV CC7 ALPHA collection of individual naval personnel files, mostly opened between the late 18th and mid-19th centuries, covering 1794–1885. The files are arranged alphabetically and are freely communicable and reproducible according to the catalogue entry.",
+      "access": "open archival inventory; freely communicable and reproducible according to the collection entry",
+      "ingestion": "search the alphabetical inventory by officer name; capture collection code MV CC7 ALPHA and individual file reference",
+      "limitations": [
+        "This collection concerns principally commissioned naval officers, not all sailors or ratings.",
+        "Coverage ends in 1885; later naval personnel are in separate series.",
+        "An inventory entry is not itself a digitised complete personnel file."
+      ]
+    },
+    {
+      "id": "DE-BUNDESARCHIV-MILITARY-PERSONNEL-RECORDS",
+      "name": "Germany — Bundesarchiv personal documents of military provenance",
+      "country_scope": [
+        "Germany",
+        "German Empire",
+        "Prussia",
+        "Nazi Germany",
+        "East Germany"
+      ],
+      "conflicts": [
+        "19th-century conflicts",
+        "WWI",
+        "WWII",
+        "Cold War"
+      ],
+      "population": [
+        "Prussian Army personnel",
+        "Imperial German Navy personnel",
+        "Reichswehr and Wehrmacht personnel",
+        "German Navy personnel",
+        "Luftwaffe personnel",
+        "National People's Army personnel"
+      ],
+      "source_type": "official_individual_military_personnel_records_and_research_service",
+      "url": "https://www.bundesarchiv.de/en/research-our-records/research-archive-material/research-on-persons-and-ancestors/personal-documents-of-military-provenance/",
+      "coverage_note": "The German Federal Archives hold personal military records for former members of the Army, Reichswehr, Kriegsmarine and Luftwaffe, including prisoner-of-war information, medical records, missing and fallen personnel information, and dog-tag and casualty lists. Relevant holdings include PERS 6, PERS 7, PERS 8, PERS 9 and PERS 17. Individual research requests are submitted to the responsible department.",
+      "access": "individual research request to Bundesarchiv; some records and finding aids are digitised; access depends on survival, privacy and archival restrictions",
+      "ingestion": "submit person-related research request with full name, birth date/place, rank, unit and service branch; retain the archive response and exact fonds/file references",
+      "limitations": [
+        "A large proportion of German military records from before 1945 were destroyed during the war.",
+        "The holdings are not a complete register of all Wehrmacht personnel.",
+        "Some central Army, Luftwaffe and Waffen-SS records are missing or fragmentary.",
+        "A negative search result cannot establish that a person did not serve."
+      ]
+    },
+    {
+      "id": "PL-IPN-POLISH-FORCES-IN-WEST-ARCHIVE",
+      "name": "Poland — Institute of National Remembrance collection on Polish Armed Forces in the West, 1939–2016",
+      "country_scope": [
+        "Poland",
+        "Polish Armed Forces in exile",
+        "Polish forces serving with Allied commands"
+      ],
+      "conflicts": [
+        "WWII",
+        "post-1945 commemorative records"
+      ],
+      "population": [
+        "Polish Armed Forces in the West",
+        "Polish military personnel documented in exile-era and postwar collections"
+      ],
+      "source_type": "official_archival_collection_inventory_and_digitised_copies",
+      "url": "https://inwentarz.ipn.gov.pl/node/2546256?language_content_entity=pl",
+      "coverage_note": "The IPN archival inventory describes a collection of archival materials concerning the Polish Armed Forces in the West from 1939–2016. The collection includes digital copies obtained under an agreement with the Pontifical Institute of Ecclesiastical Studies in Rome; original materials remain held by that institute. The inventory is a route into archival evidence, not a complete public name-search roster.",
+      "access": "inventory available online; access and reuse governed by IPN rules and the agreement identifying the original holding institution",
+      "ingestion": "search the IPN archival inventory for named individuals and unit or formation references; cite both IPN copy provenance and the original holding institution",
+      "limitations": [
+        "The collection is not a comprehensive personnel register.",
+        "Original records are held by the Pontifical Institute of Ecclesiastical Studies in Rome, not IPN.",
+        "Commercial reuse may require written permission from the owner of the originals.",
+        "The date range extends beyond WWII and does not mean every item is a wartime service record."
+      ]
     }
   ]
 }
