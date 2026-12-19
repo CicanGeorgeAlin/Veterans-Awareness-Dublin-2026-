@@ -21,8 +21,8 @@
     }
   },
   "progress": {
-    "source_institutions_identified": 8,
-    "source_institutions_registered": 8,
+    "source_institutions_identified": 11,
+    "source_institutions_registered": 11,
     "source_assessments_completed": 0,
     "collections_assessed": 0,
     "source_records_processed": 0,
@@ -35,37 +35,34 @@
     "countries_with_published_records": 0,
     "broken_source_links": 0,
     "unresolved_duplicate_candidates": 0,
-    "source_collections_registered": 12
+    "source_collections_registered": 15
   },
   "progress_note": "These are initial project-tracking values, not a claim that no records exist elsewhere. No global denominator exists for all WWI/WWII servicemembers; never report the percentage of all veterans found. Report measurable source and collection coverage separately.",
-  "next_task": "Continue global official source discovery beyond the first eight institutions; then assess access, rights, APIs and coverage collection by collection before importing any personal records.",
+  "next_task": "Continue identifying official sources in Poland, the Netherlands, Italy, Japan, India and other major participating states; then begin formal access, rights and coverage assessments for priority collections.",
   "last_batch": {
-    "id": "SOURCE-DISCOVERY-001",
+    "id": "SOURCE-DISCOVERY-002",
     "completed": [
-      "Rechecked the isolated archive-foundation branch and progress ledger",
-      "Registered 12 official source collections across eight institutions and six national jurisdictions plus a global Commonwealth-linked collection",
-      "Recorded collection-specific scope, access route, known scale where officially stated, privacy and coverage caveats",
-      "Identified critical distinctions between service rolls, personnel files, medal indexes and casualty-only databases"
+      "Rechecked the source register and progress ledger on the isolated research branch",
+      "Added France's Ministry of the Armed Forces Mémoire des Hommes portal and its WWI/WWII nominal databases",
+      "Added Ireland's Military Archives WWII Unit Journals and Emergency Period records as contextual/unit-level sources, not complete veteran rolls",
+      "Added Belgium's Royal Military Museum historical archives and personal-file holdings with explicit birth-cohort limitations",
+      "Recorded access, rights, privacy and coverage questions still requiring formal assessment"
     ],
     "not_completed": [
-      "No collection has yet passed a full terms, privacy, licensing and technical-access assessment",
-      "No veteran/person records have been imported or published",
-      "No images have been rights-cleared",
-      "No search prototype or production website integration has been created",
+      "No collection has yet passed a complete rights, privacy and technical-access assessment",
+      "No individual veteran records imported or published",
+      "No photographs cleared for republication",
+      "No search prototype or production website integration",
       "Live public website availability remains unverified from this execution environment"
     ],
     "sources_consulted": [
-      "https://www.archives.gov/research/genealogy/electronic-records",
-      "https://www.archives.gov/research/military/veterans/aad.html",
-      "https://www.archives.gov/research/military/genealogy",
-      "https://www.naa.gov.au/explore-collection/defence-and-war-service-records/researching-war-service",
-      "https://www.canada.ca/en/library-archives/collection/research-help/military-history/second-world-war.html",
-      "https://natlib.govt.nz/researchers/guides/world-war-ii",
-      "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-medal-index-cards-1914-1920/",
-      "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-of-the-first-world-war/",
-      "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-in-service-after-1918/",
-      "https://www.cwgc.org/find-records/find-war-dead/",
-      "https://www.bundesarchiv.de/meldungen/"
+      "https://www.memoiredeshommes.defense.gouv.fr/",
+      "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale",
+      "https://www.militaryarchives.ie/en/about-us",
+      "https://www.militaryarchives.ie/en/online-collections",
+      "https://www.militaryarchives.ie/en/reading-room-collections",
+      "https://www.militaryarchives.ie/en/academic-research",
+      "https://klm-mra.be/en/archives"
     ]
   }
 }
