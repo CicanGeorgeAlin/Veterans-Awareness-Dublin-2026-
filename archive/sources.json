@@ -642,6 +642,60 @@
         "An operational journal may establish a unit's activities and dates but does not prove that a named person served in that unit.",
         "Only selected items are available online; the full collection requires archive research."
       ]
+    },
+    {
+      "id": "IE-MA-FAMILY-RESEARCH",
+      "name": "Ireland — Military Archives family research and Defence Forces personnel records",
+      "country_scope": [
+        "Ireland"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Irish_Defence_Forces_permanent_personnel",
+        "selected_reserve_personnel",
+        "Local_Defence_Force_members",
+        "selected_World_War_II_personnel"
+      ],
+      "source_type": "official_military_archive_and_personnel_record_request_service",
+      "url": "https://www.militaryarchives.ie/family-research",
+      "coverage_note": "The Irish Military Archives advises that it may hold personnel records for people who served in the Defence Forces from 1922 onwards. Deceased soldiers' records are available to next of kin, or to people with written permission from next of kin. For WWII, the Archives invites enquiries about permanent-force personnel and some reserve units; it holds basic details for many Local Defence Force members. It does not hold Irish military service records from before 1922.",
+      "access": "request_based_and_privacy_controlled; next_of_kin_or_written_permission_required_for_deceased_personnel_files",
+      "ingestion": "manual_research_and_formal_requests; record the archive response and exact file reference",
+      "limitations": [
+        "Not an open public name-search database of all Irish veterans.",
+        "The Archives states it does not hold records of military service before 1922; Irish people who served in the British Army during WWI should be researched through the relevant British repositories.",
+        "For WWII, coverage includes permanent forces and some reserve units; the Local Security Force was administered by An Garda Síochána.",
+        "The Archives notes that old Irish Volunteers, IRA, Cumann na mBan and Fianna Éireann members do not have individual service records in its holdings.",
+        "Access to deceased personnel files is restricted to next of kin or those with written next-of-kin permission."
+      ]
+    },
+    {
+      "id": "IE-MA-UNIT-JOURNALS-1939-1946",
+      "name": "Ireland — Military Archives online Unit Journals, 1939–1946",
+      "country_scope": [
+        "Ireland"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Irish_Defence_Forces_units",
+        "unit_operations",
+        "wartime_organisation_and_activity"
+      ],
+      "source_type": "searchable_digitised_unit_and_operational_records",
+      "url": "https://www.militaryarchives.ie/en/search",
+      "coverage_note": "The Military Archives online search identifies Unit Journals 1939 to 1946 among its searchable online collections. These records can help establish unit activity, organisation and chronology during the Emergency period and may provide context for separately documented individual service.",
+      "access": "public_online_search_for_catalogued_and_digitised_material; collection coverage varies",
+      "ingestion": "manual_document_review_and_source_linking; use unit journals as corroboration only",
+      "limitations": [
+        "Unit journals are not individual personnel registers.",
+        "A unit journal alone does not prove that a named person served with that unit.",
+        "Only collections currently searchable or digitised through the portal can be discovered online; other records may require reading-room research.",
+        "Ireland's wartime Emergency period is not equivalent to combat service in the Allied or Axis armed forces."
+      ]
     }
   ]
 }
