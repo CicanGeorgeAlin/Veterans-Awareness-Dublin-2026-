@@ -1797,6 +1797,31 @@
         "The ICRC warns that some lists have indexing imperfections.",
         "A prisoner record alone does not establish a complete service history or exact military status."
       ]
+    },
+    {
+      "id": "AU-NAA-WWII-SERVICE-RECORDS",
+      "name": "National Archives of Australia — Second World War individual service records",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Australian Army",
+        "Royal Australian Navy",
+        "Royal Australian Air Force"
+      ],
+      "source_type": "official_individual_personnel_files_and_digitised_service_cards",
+      "url": "https://www.naa.gov.au/explore-collection/defence-and-war-service-records/digitising-second-world-war-service-records",
+      "coverage_note": "NAA reports more than one million WWII service records and approximately 1,058,000 digitised by 30 June 2024, with 99% available online. Series include Army B883/B884, RAN A6769/A6770 and RAAF A9300/A9301. Individual service files must be inspected for the claims recorded.",
+      "access": "free online access to digitised records through RecordSearch; remaining records available on request",
+      "ingestion": "manual_recordsearch_research_and_individual_file_inspection",
+      "limitations": [
+        "A search result or NAA story is not a substitute for inspecting the linked individual service file.",
+        "Coverage is Australian service records, not all Australians who served with Allied forces.",
+        "Do not infer a complete service history from a nominal roll or index."
+      ]
     }
   ]
 }

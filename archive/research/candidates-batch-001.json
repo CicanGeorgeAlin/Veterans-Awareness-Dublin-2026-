@@ -1,0 +1,111 @@
+{
+  "dataset": "CICAN Global Veterans Archive — internal research candidates",
+  "batch": "BATCH-001",
+  "generated_at": "2026-12-20",
+  "note": "Internal leads only. These entries are not public archive records. The National Archives of Australia published profiles that cite specific digitised service files, but the individual RecordSearch item pages could not be independently opened in this research session. Inspect the original files before promoting either candidate to archive/records.json.",
+  "candidates": [
+    {
+      "candidate_id": "CAND-WWII-AU-0001",
+      "display_name": "Margaret Spencer",
+      "name_original": "Margaret Joan Henry (later Margaret Spencer)",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Women's Army Service (AWAS)"
+      ],
+      "status": "probable_pending_primary_file_inspection",
+      "facts_supported_by_official_archive_story": {
+        "birth": "1912",
+        "birth_place": "Hobart, Tasmania, Australia",
+        "enlisted": "1942",
+        "rank_progression": [
+          "temporary Captain",
+          "temporary Major",
+          "Lieutenant Colonel"
+        ],
+        "service_summary": "Served in the Australian Women's Army Service; led the 4th AWAS Training Battalion and later commanded a group of 350 AWAS personnel sent to New Guinea in 1945."
+      },
+      "source_references": [
+        {
+          "source_id": "AU-NAA-WWII-SERVICE-RECORDS",
+          "url": "https://www.naa.gov.au/blog/margaret-spencer-little-colonel",
+          "record_reference": "NAA RecordSearch item key 6503300 (linked service record)",
+          "supports": [
+            "name and birth identity",
+            "AWAS enlistment and service",
+            "rank progression",
+            "New Guinea command appointment",
+            "transfer to reserve after the war"
+          ],
+          "source_quality": "reputable_secondary"
+        },
+        {
+          "source_id": "AU-NAA-WWII-SERVICE-RECORDS",
+          "url": "https://recordsearch.naa.gov.au/SearchNRetrieve/Guest.aspx?Key=6503300&Location=SNRItemDetailMain",
+          "record_reference": "Item key 6503300",
+          "supports": [
+            "original individual service file — direct inspection still required"
+          ],
+          "source_quality": "primary"
+        }
+      ],
+      "hold_reason": "The NAA story explicitly says its account is drawn from the digitised service record and links that item, but the primary item page was inaccessible to the research tool. Do not publish until the original file is inspected and exact name, dates and rank entries are checked.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-WWII-AU-0002",
+      "display_name": "William Charles Douglas Veale",
+      "name_original": "William Charles Douglas Veale",
+      "conflict": "WWI",
+      "additional_conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Royal Australian Engineers",
+        "Australian Army"
+      ],
+      "status": "probable_pending_primary_file_inspection",
+      "facts_supported_by_official_archive_story": {
+        "birth": "1895",
+        "birth_place": "Bendigo, Victoria, Australia",
+        "service_summary": "The National Archives of Australia describes Veale as a veteran of both world wars. Its published account states he joined the Royal Australian Engineers in 1916, served again in full-time WWII service, and was appointed temporary Brigadier in charge of Sparrow Force in 1942."
+      },
+      "source_references": [
+        {
+          "source_id": "AU-NAA-WWII-SERVICE-RECORDS",
+          "url": "https://www.naa.gov.au/blog/engineer-war-william-veale",
+          "record_reference": "NAA RecordSearch WWI item key 8397742; WWII item key 6134838 (linked service records)",
+          "supports": [
+            "identity and birth details",
+            "WWI enlistment and Royal Australian Engineers service",
+            "WWII full-time service and appointment with Sparrow Force"
+          ],
+          "source_quality": "reputable_secondary"
+        },
+        {
+          "source_id": "AU-NAA-WWII-SERVICE-RECORDS",
+          "url": "https://recordsearch.naa.gov.au/SearchNRetrieve/Guest.aspx?Key=8397742&Location=SNRItemDetailMain",
+          "record_reference": "WWI item key 8397742",
+          "supports": [
+            "original WWI individual service file — direct inspection still required"
+          ],
+          "source_quality": "primary"
+        },
+        {
+          "source_id": "AU-NAA-WWII-SERVICE-RECORDS",
+          "url": "https://recordsearch.naa.gov.au/SearchNRetrieve/Guest.aspx?Key=6134838&Location=SNRItemDetailMain",
+          "record_reference": "WWII item key 6134838",
+          "supports": [
+            "original WWII individual service file — direct inspection still required"
+          ],
+          "source_quality": "primary"
+        }
+      ],
+      "hold_reason": "The NAA official story cites two linked individual service files, but those primary item pages were inaccessible in this session. Keep as an internal lead until both files are inspected; do not merge the two conflict periods into a single public record until the schema and UI can represent both accurately.",
+      "image_status": "not_assessed"
+    }
+  ]
+}
