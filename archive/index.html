@@ -127,6 +127,55 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 .hero-copy{max-width:620px}.hero-copy p{max-width:570px}.hero{min-height:unset}
 .closing{padding:68px 0}.source-card{padding:21px}.footer-links a{text-decoration:none}
 @media(max-width:680px){.section{padding:43px 0}.triad{padding:10px 0}.triad-grid{gap:8px}.triad-card{min-height:64px;padding:10px 12px}.remembrance-card{min-height:0;padding:20px}.family-panel{grid-template-columns:1fr;padding:22px;gap:12px}.family-emblem{font-size:38px}.family-panel h3{font-size:24px}.closing{padding:48px 0}}
+
+/* V13 — family-first visual refinement */
+:root{--shadow:0 24px 70px rgba(49,31,34,.12)}
+header{backdrop-filter:saturate(140%) blur(14px);background:rgba(255,254,250,.94)}
+.nav{min-height:78px}.brand{gap:13px}.brand-flower{filter:drop-shadow(0 5px 12px rgba(181,47,59,.18))}
+.hero{background:linear-gradient(118deg,#fffefa 0%,#f8f0e9 55%,#eee3e6 100%)}
+.hero:before{background:radial-gradient(ellipse at 78% 42%,rgba(181,47,59,.14),transparent 40%),linear-gradient(90deg,rgba(255,254,250,.98),rgba(255,254,250,.74) 52%,rgba(255,254,250,.34))}
+.hero-layout{min-height:610px;gap:34px}.hero-copy{max-width:620px;padding:58px 0}
+.hero-copy .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(181,47,59,.2);border-radius:999px;background:rgba(255,255,255,.72);color:var(--red-dark)}
+.hero-copy h1{letter-spacing:-.045em;text-wrap:balance}.hero-copy>p{max-width:570px;font-size:clamp(16px,1.35vw,19px);line-height:1.8;color:#514a50}
+.hero-art{filter:drop-shadow(0 18px 34px rgba(80,35,42,.12))}.hero-poppy{filter:drop-shadow(0 15px 20px rgba(100,30,40,.14))}.hero-stamp{box-shadow:0 12px 30px rgba(50,30,35,.12)}
+.button{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.button:hover,.nav-cta:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(80,30,40,.16)}
+.triad{padding:18px 0;background:#fffefa;border-bottom:1px solid var(--line)}
+.triad-card{min-height:92px;border-radius:13px;transition:transform .18s ease,box-shadow .18s ease}
+.triad-card:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(45,30,35,.08)}
+.numbers{padding:25px 0;background:#25242a;color:#fff}.number strong{font-variant-numeric:tabular-nums}.number span{color:#d8d1d6}
+.section{padding-top:88px;padding-bottom:88px}.section-head{align-items:end;margin-bottom:32px}
+.section-head h2{letter-spacing:-.035em;text-wrap:balance}.section-intro{max-width:510px;line-height:1.85}
+.search-layout{gap:22px}.search-intro{border-radius:18px;box-shadow:0 18px 42px rgba(30,20,30,.12)}
+.search-panel{border-radius:18px;box-shadow:0 18px 42px rgba(49,31,34,.09)}
+.search-main input:focus,.source-toolbar input:focus,.subject-filter select:focus,.filters select:focus{border-color:var(--red);box-shadow:0 0 0 4px rgba(181,47,59,.11);outline:none}
+.search-main button{transition:transform .18s ease,background .18s ease}.search-main button:hover{background:var(--red-dark);transform:translateY(-1px)}
+.summary{padding:10px 12px;border-left:3px solid var(--red);border-radius:0 8px 8px 0;background:#f7efed;color:#51464c}
+.empty{grid-column:1/-1;padding:25px 26px;border:1px solid #e8d9d5;border-left:4px solid var(--red);border-radius:13px;background:linear-gradient(110deg,#fffefa,#f8f0ed);color:#514950;line-height:1.8}
+.empty strong{display:block;margin-bottom:5px;color:var(--red-dark);font:400 23px/1.3 Georgia,serif}
+.profile,.source-card,.pillar{border-radius:15px;box-shadow:0 8px 25px rgba(40,25,30,.045);transition:transform .18s ease,box-shadow .18s ease}
+.profile:hover,.source-card:hover,.pillar:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(40,25,30,.10)}
+.profile h3,.source-card h3,.pillar h3{letter-spacing:-.015em}
+.source-toolbar input,.source-toolbar select{border-radius:10px;min-height:50px}
+.scope-note{border-radius:12px;padding:17px 19px;background:#f1ece7;border:1px solid var(--line);line-height:1.75}
+.family-panel{position:relative;overflow:hidden;padding:38px;border-radius:20px;box-shadow:0 16px 42px rgba(55,35,50,.07)}
+.family-panel:after{content:"";position:absolute;right:-42px;top:-62px;width:190px;height:190px;border:1px solid rgba(118,81,143,.18);border-radius:50%;box-shadow:0 0 0 22px rgba(118,81,143,.035),0 0 0 44px rgba(118,81,143,.025);pointer-events:none}
+.family-emblem{font-size:72px}.family-status{padding:9px 13px}
+.closing{padding:88px 0}footer{border-top:4px solid var(--red)}
+@media(max-width:900px){.hero-layout{min-height:560px;gap:18px}.section{padding-top:70px;padding-bottom:70px}}
+@media(max-width:680px){
+.nav{min-height:68px}.hero-layout{min-height:0;grid-template-columns:1fr;gap:0;padding-top:24px;padding-bottom:30px}
+.hero-copy{padding:25px 0 10px}.hero-copy h1{font-size:clamp(43px,12vw,60px);line-height:1.02}
+.hero-copy>p{font-size:16px;line-height:1.72}.hero-art{min-height:265px;margin:0 auto;width:min(100%,360px)}
+.hero-stamp{right:0;bottom:5px}.triad{padding:12px 0}.triad-grid{gap:9px}.triad-card{min-height:76px;padding:12px}
+.numbers{padding:20px 0}.section{padding-top:56px;padding-bottom:56px}.section-head{gap:12px;margin-bottom:24px}
+.section-head h2{font-size:clamp(34px,9vw,44px)}.search-intro,.search-panel{padding:21px}
+.search-main{grid-template-columns:1fr}.search-main button{min-height:52px}.filters{grid-template-columns:1fr}
+.family-panel{grid-template-columns:1fr;padding:24px;gap:12px}.family-emblem{text-align:left;font-size:48px}
+.family-panel:after{width:125px;height:125px;right:-38px;top:-35px}.closing{padding:62px 0}
+}
+@media(prefers-reduced-motion:reduce){.button,.triad-card,.profile,.source-card,.pillar{transition:none}}
+
 </style>
 </head>
 <body>
@@ -202,8 +251,8 @@ function renderPeople(){
   const animal=subjectOf(p)==="animal";
   const image=p.image&&p.image.rights_status==="cleared"&&p.image.path?'<img loading="lazy" src="'+esc(p.image.path)+'" alt="'+esc(p.image.alt||("Archival image of "+(p.display_name||p.name_original)))+'">':"";
   return '<article class="profile" data-subject="'+(animal?"animal":"human")+'">'+image+'<span class="profile-kind">'+(animal?"Documented service animal":"Human service member")+'</span><div><span class="tag">'+esc(p.conflict||"Conflict not specified")+'</span><span class="tag">'+esc(p.record_status||"Status unconfirmed")+'</span></div><h3>'+esc(p.display_name||p.name_original||"Name not supplied")+'</h3><p>'+esc((p.country_associations||[]).join(" · "))+'</p><p>'+esc(p.service_summary||"No public summary supplied.")+'</p><p><strong>Archive ID:</strong> '+esc(p.archive_id||"Not assigned")+'</p><button class="detail-button" type="button" data-record-index="'+people.indexOf(p)+'">Explore this record ↗</button></article>';
- }).join(""):'<div class="empty">No matching profile is currently published. This does not mean the person or animal did not serve. Try spelling variations or search the original national collections below. We publish only records supported by traceable evidence.</div>';
- $("searchSummary").textContent=found.length+" matching record(s) · "+verified.length+" verified record(s) published.";
+ }).join(""):(people.length===0?'<div class="empty"><strong>Every name matters. Our individual-record catalogue is still being built.</strong>No individual profiles have been published yet. The 66 registered research collections are starting points for verification—not 66 lists of people. Your loved one may still appear in an original national archive. Explore the research collections below while we continue careful, evidence-led work.</div>':'<div class="empty"><strong>No matching profile found.</strong>This does not mean the person or animal did not serve. Try spelling variations or search the original national collections below. We publish only records supported by traceable evidence.</div>');
+ $("searchSummary").textContent=people.length===0?"Individual profiles are not yet published · "+sources.length+" research collections registered (not individual veteran counts).":found.length+" matching record(s) · "+verified.length+" verified record(s) published.";
 }
 function showRecord(index){const p=people[index];if(!p)return;const fields=[["Name",p.display_name||p.name_original],["Name variants",(p.name_variants||[]).join(" · ")],["Conflict",p.conflict],["Countries",(p.country_associations||[]).join(" · ")],["Record status",p.record_status],["Service number",p.service_number],["Rank",p.rank],["Unit or formation",p.unit_or_formation],["Service summary",p.service_summary],["Archive ID",p.archive_id]];$("dialogTitle").textContent=p.display_name||p.name_original||"Unnamed record";$("dialogBody").innerHTML='<div class="detail-list">'+fields.filter(x=>x[1]).map(([k,v])=>'<div class="detail-item"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("")+'</div><div class="dialog-note">Only information present in the published archive record is displayed. Missing details have not been inferred. Consult original collections before drawing conclusions.</div>';const d=$("profileDialog");if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","")}
 function renderSources(){
