@@ -1,169 +1,328 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808"><meta name="robots" content="index,follow">
-<title>Search the Global Veterans Archive | CICAN</title>
-<meta name="description" content="Explore verified WWI and WWII veteran profiles and a curated directory of national and international military archives. Evidence-first research by CICAN.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="CICAN GEORGE ALIN">
+<title>Global Veterans Archive | Remembering Those Who Served</title>
+<meta name="description" content="A commemorative global archive researching the people who served in the First and Second World Wars. Discover verified records and explore original national archives.">
 <link rel="canonical" href="https://cicangeorgealin.github.io/Veterans-Awareness-Dublin-2026-/archive/">
 <style>
-:root{color-scheme:dark;--bg:#080808;--panel:#111;--line:#2b2b2b;--muted:#a3a3a3;--white:#f5f4f0;--gold:#d8c49a}
-*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{width:min(1200px,calc(100% - 40px));margin:auto}
-header{height:70px;border-bottom:1px solid #252525;display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;text-decoration:none}.back{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;color:#aaa}
-.hero{padding:90px 0 52px}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font-size:clamp(48px,8vw,100px);font-weight:500;letter-spacing:-.075em;line-height:.9;margin:20px 0;max-width:980px}.hero h1 span{color:#999}.lead{max-width:760px;color:#c1c1bc;line-height:1.75;font-size:17px}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:36px 0 0}.metric{border:1px solid var(--line);padding:18px}.metric strong{font-size:30px;font-weight:500;display:block}.metric span{font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:#999}
-.searchbox{background:#eeeae1;color:#151515;padding:clamp(20px,4vw,40px);margin:22px 0 0}.searchbox .eyebrow{color:#675b43}.searchbox h2{font-size:clamp(30px,4vw,48px);font-weight:500;letter-spacing:-.05em;margin:12px 0}.searchbox p{color:#5d5a53;line-height:1.65;font-size:13px}.searchrow{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:22px}.searchrow input{min-width:0;background:#fff;border:1px solid #aaa;color:#111;padding:17px;font-size:16px}.searchrow button{border:1px solid #111;background:#111;color:#fff;padding:0 25px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:9px}.filters select{min-width:0;background:#fff;border:1px solid #aaa;color:#111;padding:13px;font-size:13px}.search-help{font-size:11px!important;color:#666!important}
-.section{padding:64px 0;border-top:1px solid #292929}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:25px}.section h2{font-size:clamp(32px,5vw,58px);font-weight:500;letter-spacing:-.06em;margin:8px 0}.section-intro{max-width:530px;color:#aaa;font-size:13px;line-height:1.7}.status{border:1px solid #554b39;background:#17140f;padding:17px 19px;color:#d0c4ae;font-size:12px;line-height:1.7;margin:20px 0}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.profile,.source{background:#101010;border:1px solid #292929;padding:20px}.profile h3,.source h3{font-size:19px;font-weight:600;line-height:1.35;margin:0 0 10px}.profile p,.source p{font-size:12px;line-height:1.7;color:#b8b8b2;margin:7px 0}.profile img{width:100%;max-height:300px;object-fit:contain;margin:0 0 18px;background:#080808}.tag{display:inline-block;border:1px solid #555;padding:5px 8px;font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#ddd;margin:0 5px 6px 0}.source a{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;text-underline-offset:4px}.empty{padding:24px;border:1px dashed #555;color:#bbb;line-height:1.75;font-size:13px;grid-column:1/-1}.source-tools{display:grid;grid-template-columns:1fr auto;gap:8px;margin:22px 0}.source-tools input,.source-tools select{background:#111;border:1px solid #444;color:#fff;padding:14px;font-size:14px;min-width:0}.source-tools select{min-width:180px}.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.source-meta{color:#999!important;font-size:10px!important;letter-spacing:.5px}.source-note{color:#aaa;font-size:12px;line-height:1.7;margin-top:24px}
-footer{padding:35px 0 55px;border-top:1px solid #292929;color:#888;font-size:11px;line-height:1.9}.footerline{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:720px){.metrics{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-intro{margin-top:14px}.results,.source-grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.source-tools{grid-template-columns:1fr}.source-tools select{min-width:0}}
-@media(max-width:500px){.wrap{width:calc(100% - 30px)}.hero{padding:65px 0 40px}.searchrow{grid-template-columns:1fr}.searchrow button{padding:15px}.metrics{gap:7px}.metric{padding:13px}.metric strong{font-size:25px}.section{padding:48px 0}}
-
-/* Larger type, accessible controls and phone-first layouts */
-body{font-size:17px;line-height:1.65}
-.wrap{width:min(1200px,calc(100% - 48px))}
-header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.96);backdrop-filter:blur(14px);height:auto;min-height:68px}
-.brand,.back{font-size:13px;letter-spacing:1px;padding:12px 0}
-.eyebrow{font-size:12px;letter-spacing:2px;line-height:1.5}
-.lead{font-size:clamp(18px,2vw,21px);line-height:1.7}
-.metric{padding:22px}.metric strong{font-size:32px}.metric span{font-size:12px;letter-spacing:1px;line-height:1.5}
-.searchbox h2{font-size:clamp(34px,4vw,50px)}
-.searchbox p{font-size:16px;line-height:1.7}
-.searchrow input{font-size:17px;min-height:56px}
-.searchrow button{font-size:14px;min-height:56px;padding:0 25px}
-.filters select{font-size:16px;min-height:52px}
-.search-help{font-size:14px!important;line-height:1.6}
-.section{padding:76px 0}
-.section-intro{font-size:16px;line-height:1.75}
-.status{font-size:15px;line-height:1.75}
-.profile,.source{padding:24px}
-.profile h3,.source h3{font-size:23px;line-height:1.3}
-.profile p,.source p{font-size:16px;line-height:1.7}
-.tag{font-size:11px;letter-spacing:.8px;padding:6px 9px}
-.source-meta{font-size:13px!important;line-height:1.5}
-.source a{font-size:13px;line-height:1.5;padding:10px 0}
-.empty{font-size:16px;line-height:1.75}
-.source-tools input,.source-tools select{font-size:16px;min-height:54px}
-.source-note{font-size:15px;line-height:1.7}
-footer{font-size:14px;line-height:1.8}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d8c49a;outline-offset:3px}
-@media(max-width:720px){
- .wrap{width:calc(100% - 36px)}
- header{padding:8px 0}
- .nav{gap:10px;align-items:center}
- .brand{font-size:12px;letter-spacing:1px;max-width:70%;line-height:1.4}
- .back{font-size:12px;white-space:nowrap}
- .hero{padding:58px 0 34px}
- .hero h1{font-size:clamp(48px,12vw,70px);line-height:.98}
- .lead{font-size:18px}
- .metrics{grid-template-columns:1fr 1fr;gap:8px;margin-top:26px}
- .metric{padding:16px}
- .metric strong{font-size:27px}
- .metric span{font-size:11px;letter-spacing:.6px}
- .searchbox{padding:23px 18px;margin-top:20px}
- .searchbox h2{font-size:36px}
- .searchbox p{font-size:16px}
- .searchrow{grid-template-columns:1fr}
- .searchrow input{width:100%;min-height:56px;font-size:16px}
- .searchrow button{width:100%;min-height:54px}
- .filters{grid-template-columns:1fr;gap:10px}
- .filters select{width:100%;min-height:52px;font-size:16px}
- .section{padding:58px 0}
- .section-head{margin-bottom:22px}
- .section h2{font-size:clamp(34px,9vw,46px);line-height:1.05}
- .section-intro{font-size:16px}
- .status{font-size:15px;padding:17px}
- .results,.source-grid{grid-template-columns:1fr;gap:12px}
- .profile,.source{padding:20px}
- .profile h3,.source h3{font-size:22px}
- .profile p,.source p{font-size:16px}
- .tag{font-size:11px}
- .source-tools{grid-template-columns:1fr;gap:10px}
- .source-tools input,.source-tools select{width:100%;min-height:54px;font-size:16px}
- .source-note{font-size:15px}
- .footerline{display:grid;gap:18px}
+:root{
+ --navy:#101820;--navy2:#172530;--ink:#17212a;--paper:#f1eee6;--paper2:#e7e1d5;
+ --gold:#c8a96b;--gold2:#e2c98f;--red:#8c3d3d;--white:#fffdf8;--muted:#c2c8c8;
+ --line:rgba(255,255,255,.15);--shadow:0 24px 70px rgba(0,0,0,.24);
 }
-@media(max-width:380px){
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;background:var(--navy)}
+body{margin:0;color:var(--white);background:var(--navy);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+button,input,select{font:inherit}
+button,a,input,select{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
+.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.topline{background:#0b1117;border-bottom:1px solid rgba(255,255,255,.1);color:#c9c4b8;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+.topline .wrap{min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.topline strong{color:var(--gold2);font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(16,24,32,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold2);font-family:Georgia,serif;font-size:23px;flex:none}
+.brand-copy{display:grid;line-height:1.2}
+.brand-copy b{font-size:13px;letter-spacing:.15em}
+.brand-copy small{font-size:11px;color:#aab1b3;letter-spacing:.1em;margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:27px}
+.navlinks a{font-size:13px;color:#e3e1da;text-decoration:none;white-space:nowrap}
+.navlinks a:hover{color:var(--gold2)}
+.navlinks .nav-cta{padding:11px 16px;border:1px solid rgba(226,201,143,.55);color:var(--gold2)}
+.menu-toggle{display:none;background:transparent;color:var(--white);border:1px solid var(--line);border-radius:3px;padding:10px 13px;font-size:13px}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:
+ radial-gradient(ellipse at 77% 42%,rgba(200,169,107,.14),transparent 33%),
+ linear-gradient(118deg,#111c25 0%,#1a2a34 57%,#101820 100%);border-bottom:1px solid rgba(226,201,143,.3)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero-grid{min-height:640px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px;padding:88px 0 82px}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.kicker:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}
+.hero h1{max-width:760px;margin:24px 0 23px;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(54px,7vw,92px);line-height:.98;letter-spacing:-.045em}
+.hero h1 em{display:block;color:var(--gold2);font-style:normal}
+.hero-lead{max-width:650px;color:#d4d7d4;font-size:clamp(18px,1.8vw,21px);line-height:1.75;margin-bottom:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 22px;text-decoration:none;font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold2);color:#1a2024;border:1px solid var(--gold2)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.hero-art{position:relative;display:grid;place-items:center;min-height:420px}
+.medallion{position:relative;width:min(390px,85%);aspect-ratio:1;border:1px solid rgba(226,201,143,.65);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(226,201,143,.14),rgba(226,201,143,.025) 62%,transparent 63%);box-shadow:0 0 0 14px rgba(226,201,143,.025),0 0 0 15px rgba(226,201,143,.16),0 0 80px rgba(200,169,107,.12)}
+.medallion:before,.medallion:after{content:"";position:absolute;inset:25px;border:1px solid rgba(226,201,143,.32);border-radius:50%}
+.medallion:after{inset:42px;border-style:dashed;opacity:.6}
+.medallion-inner{position:relative;z-index:1;text-align:center;padding:30px}
+.medallion-star{font-family:Georgia,serif;font-size:clamp(88px,12vw,150px);line-height:1;color:var(--gold2);text-shadow:0 5px 35px rgba(226,201,143,.22)}
+.medallion-label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#e7dfce;margin-top:16px}
+.medallion-years{font-family:Georgia,serif;font-size:23px;color:var(--gold2);margin-top:10px}
+.ribbon{position:absolute;bottom:18%;left:50%;transform:translateX(-50%) rotate(-7deg);padding:10px 30px;background:var(--red);border-top:1px solid #c17a72;border-bottom:1px solid #c17a72;color:#fff;font-size:12px;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;box-shadow:var(--shadow)}
+.hero-note{position:absolute;right:0;bottom:5%;color:#9ba5a5;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.stats-band{background:var(--paper);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}
+.stat{padding:8px 26px;border-right:1px solid #d0c9bb}
+.stat:first-child{padding-left:0}.stat:last-child{border:0}
+.stat strong{display:block;font-family:Georgia,serif;font-size:35px;font-weight:400;line-height:1.15;color:#25333a}
+.stat span{display:block;margin-top:6px;color:#62635e;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.section{padding:94px 0}
+.section-light{background:var(--paper);color:var(--ink)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:36px}
+.section-kicker{color:#987b42;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+.section h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(38px,5vw,60px);line-height:1.04;letter-spacing:-.035em;margin-bottom:0}
+.section-intro{max-width:480px;color:#aeb8b8;font-size:17px;line-height:1.75;margin-bottom:0}
+.section-light .section-intro{color:#5d625f}
+.search-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:38px;align-items:start}
+.search-story{padding:32px;background:#1a2a34;border:1px solid rgba(226,201,143,.24)}
+.search-story .symbol{font-family:Georgia,serif;font-size:52px;color:var(--gold2);line-height:1;margin-bottom:20px}
+.search-story h3{font-family:Georgia,serif;font-size:30px;font-weight:400;line-height:1.15}
+.search-story p{font-size:16px;color:#c5ccca;line-height:1.75;margin-bottom:0}
+.search-panel{background:#fffdf8;color:var(--ink);padding:30px;box-shadow:var(--shadow)}
+.search-panel label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px;color:#59615e}
+.search-main{display:grid;grid-template-columns:1fr auto;gap:10px}
+.search-main input{width:100%;min-width:0;min-height:60px;border:1px solid #c8c4ba;background:#fff;padding:14px 17px;color:#1a2429;font-size:17px;border-radius:2px}
+.search-main button{min-height:60px;border:0;background:#1c3039;color:#fff;padding:0 24px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px}
+.filters select{width:100%;min-width:0;min-height:52px;background:#f5f2eb;border:1px solid #d1cbbf;color:#263139;padding:10px 12px;font-size:15px}
+.search-summary{font-size:14px;color:#5d625f;margin:16px 0 0;min-height:24px}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:22px}
+.profile{padding:23px;background:#f3f0e9;border:1px solid #d9d2c5;color:#18242a}
+.profile h3{font-family:Georgia,serif;font-size:25px;font-weight:400;line-height:1.2;margin:8px 0}
+.profile p{font-size:15px;line-height:1.65;color:#555d5d;margin:8px 0}
+.profile img{width:100%;max-height:300px;object-fit:contain;background:#e8e4db;margin-bottom:15px}
+.tag{display:inline-block;background:#e1d8c6;color:#4e4534;padding:5px 9px;margin:0 5px 5px 0;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.empty{grid-column:1/-1;padding:25px;border:1px dashed #b6ad9e;color:#555d5d;font-size:16px;line-height:1.7;background:#f7f4ed}
+.source-toolbar{display:grid;grid-template-columns:1fr 220px;gap:12px;margin:0 0 20px}
+.source-toolbar input,.source-toolbar select{width:100%;min-width:0;min-height:56px;padding:12px 15px;background:#fffdf8;color:#18242a;border:1px solid #c8c4ba;font-size:16px}
+.source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.source-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;background:#1a2a34;border:1px solid rgba(226,201,143,.2);min-width:0}
+.source-card .source-symbol{font-family:Georgia,serif;color:var(--gold2);font-size:30px;line-height:1;margin-bottom:14px}
+.source-card h3{font-family:Georgia,serif;font-size:22px;font-weight:400;line-height:1.25;margin:4px 0 10px}
+.source-card p{font-size:14px;color:#c3ccca;line-height:1.65;margin:6px 0}
+.source-card .source-meta{font-size:12px;color:#aab4b3}
+.source-card a{display:inline-flex;margin-top:auto;padding-top:16px;color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.scope-note{margin-top:22px;padding:20px 22px;border-left:3px solid var(--gold);background:rgba(255,255,255,.055);font-size:15px;color:#c0c8c6;line-height:1.7}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.pillar{padding:28px;border:1px solid rgba(226,201,143,.25);background:#172630}
+.pillar-number{color:var(--gold2);font-family:Georgia,serif;font-size:28px}
+.pillar h3{font-family:Georgia,serif;font-size:24px;font-weight:400;margin:12px 0 8px}
+.pillar p{font-size:15px;color:#c2cac8;line-height:1.7;margin-bottom:0}
+.closing{position:relative;overflow:hidden;background:linear-gradient(115deg,#273944,#14232c);padding:74px 0;text-align:center;border-top:1px solid rgba(226,201,143,.35)}
+.closing .closing-star{font-family:Georgia,serif;color:var(--gold2);font-size:38px}
+.closing h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,5vw,58px);margin:10px 0}
+.closing p{max-width:670px;margin:0 auto;color:#cbd1ce;font-size:17px;line-height:1.7}
+footer{background:#0b1117;border-top:1px solid rgba(255,255,255,.12);padding:30px 0;color:#aab2b2;font-size:14px}
+.footer-inner{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-inner strong{color:#fff;font-size:13px;letter-spacing:.13em}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{text-decoration:none}
+@media(max-width:900px){
+ .wrap{width:min(100% - 44px,760px)}
+ .hero-grid{grid-template-columns:1fr .8fr;min-height:570px;gap:12px;padding:68px 0}
+ .hero-art{min-height:340px}
+ .search-layout{grid-template-columns:1fr;gap:20px}
+ .search-story{display:grid;grid-template-columns:auto 1fr;gap:0 18px;align-items:center;padding:23px}
+ .search-story .symbol{grid-row:span 2;margin:0}
+ .search-story h3{font-size:25px;margin-bottom:5px}
+ .search-story p{font-size:15px}
+ .source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ body{font-size:17px}
+ .wrap{width:calc(100% - 34px)}
+ .topline .wrap{min-height:34px;font-size:10px;letter-spacing:.08em}
+ .topline .topline-right{display:none}
+ .nav{min-height:68px;gap:12px}
+ .brand-mark{width:38px;height:38px;font-size:20px}
+ .brand-copy b{font-size:11px;letter-spacing:.11em}
+ .brand-copy small{font-size:10px}
+ .menu-toggle{display:block;flex:none}
+ .navlinks{display:none;position:absolute;left:0;right:0;top:100%;padding:12px 17px 18px;background:#101820;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.28)}
+ .navlinks.open{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+ .navlinks a{padding:13px 4px;font-size:14px}
+ .navlinks .nav-cta{grid-column:1/-1;text-align:center;margin-top:6px}
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-height:0;padding:56px 0 44px}
+ .hero-copy{position:relative;z-index:2}
+ .hero h1{font-size:clamp(49px,13vw,72px);line-height:.99;margin:19px 0}
+ .hero-lead{font-size:18px;line-height:1.65;margin-bottom:24px}
+ .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
+ .btn{width:100%;min-height:56px;font-size:13px}
+ .hero-art{min-height:270px;margin:0 auto;width:100%;max-width:390px}
+ .medallion{width:245px;max-width:75%}
+ .medallion-star{font-size:100px}
+ .medallion-label{font-size:10px}
+ .medallion-years{font-size:19px}
+ .ribbon{bottom:12%;font-size:10px;padding:8px 22px}
+ .hero-note{display:none}
+ .stats{grid-template-columns:1fr 1fr;padding:15px 0}
+ .stat{padding:14px 10px!important;border-right:0;border-bottom:1px solid #d0c9bb}
+ .stat:nth-child(odd){border-right:1px solid #d0c9bb;padding-left:0!important}
+ .stat:nth-last-child(-n+2){border-bottom:0}
+ .stat strong{font-size:29px}
+ .stat span{font-size:11px;line-height:1.45}
+ .section{padding:62px 0}
+ .section-head{display:block;margin-bottom:25px}
+ .section h2{font-size:clamp(37px,10vw,49px);line-height:1.04}
+ .section-intro{font-size:16px;margin-top:15px}
+ .search-story{grid-template-columns:1fr;padding:22px}
+ .search-story .symbol{font-size:38px;margin-bottom:8px}
+ .search-story h3{font-size:27px}
+ .search-story p{font-size:15px}
+ .search-panel{padding:20px 16px}
+ .search-main{grid-template-columns:1fr}
+ .search-main input,.search-main button{min-height:56px;width:100%;font-size:16px}
+ .filters{grid-template-columns:1fr;gap:9px}
+ .filters select{min-height:54px;font-size:16px}
+ .results{grid-template-columns:1fr;gap:12px}
+ .profile{padding:20px}
+ .profile h3{font-size:24px}
+ .profile p{font-size:15px}
+ .source-toolbar{grid-template-columns:1fr;gap:9px}
+ .source-toolbar input,.source-toolbar select{min-height:55px;font-size:16px}
+ .source-grid{grid-template-columns:1fr;gap:12px}
+ .source-card{padding:22px}
+ .source-card h3{font-size:23px}
+ .source-card p{font-size:15px}
+ .scope-note{font-size:15px;padding:17px}
+ .pillars{grid-template-columns:1fr;gap:12px}
+ .pillar{padding:23px}
+ .closing{padding:58px 0}
+ .closing p{font-size:16px}
+ .footer-inner{display:grid;gap:18px}
+ .footer-links{gap:15px}
+}
+@media(max-width:360px){
  .wrap{width:calc(100% - 28px)}
- .brand{font-size:11px;max-width:66%}
- .back{font-size:11px}
  .hero h1{font-size:47px}
- .metric{padding:13px}
- .metric strong{font-size:24px}
- .profile,.source{padding:17px}
+ .brand-copy b{font-size:10px}
+ .medallion{width:220px}
 }
-
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="../">CICAN · VETERANS AWARENESS DUBLIN 2026</a><a class="back" href="../">← Memorial home</a></div></header>
-<main class="wrap">
-<section class="hero">
-<p class="eyebrow">Global research project · 1914—1945</p>
-<h1>Global Veterans <span>Archive.</span></h1>
-<p class="lead">A worldwide research initiative to identify, document and remember the people who served in the First and Second World Wars. Search verified profiles when available, or explore the original archives and collections behind the research.</p>
-<div class="metrics"><div class="metric"><strong id="profiles">0</strong><span>Verified public profiles</span></div><div class="metric"><strong id="sources">—</strong><span>Research collections</span></div><div class="metric"><strong>2</strong><span>World wars</span></div><div class="metric"><strong>1914–1945</strong><span>Core period</span></div></div>
-<div class="searchbox" role="search"><p class="eyebrow">Individual records</p><h2>Search for a name.</h2><p>Search only the verified individual profiles currently published in this archive. Try original spellings, alternate spellings, service numbers or unit names.</p>
-<div class="searchrow"><input id="personQuery" type="search" autocomplete="off" placeholder="Veteran name, service number, unit…" aria-label="Search verified veteran profiles"><button id="personSearch" type="button">Search</button></div>
-<div class="filters"><select id="warFilter" aria-label="Filter by conflict"><option value="">All conflicts</option><option value="WWI">World War I</option><option value="WWII">World War II</option></select><select id="countryFilter" aria-label="Filter by country"><option value="">All countries</option></select><select id="statusFilter" aria-label="Filter by record status"><option value="verified">Verified profiles only</option><option value="all">All published records</option></select></div>
-<p class="search-help" id="searchSummary" aria-live="polite">Loading archive data…</p>
-</div>
+<div class="topline"><div class="wrap"><span><strong>1914—1945</strong> · A GLOBAL REMEMBRANCE PROJECT</span><span class="topline-right">IN MEMORY OF ALL WHO SERVED</span></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="../" aria-label="CICAN memorial home"><span class="brand-mark" aria-hidden="true">✦</span><span class="brand-copy"><b>GLOBAL VETERANS ARCHIVE</b><small>RESEARCH · REMEMBRANCE · RECORD</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">MENU</button>
+  <nav class="navlinks" id="primaryNav" aria-label="Main navigation">
+   <a href="#remember">The mission</a><a href="#search">Find a veteran</a><a href="#sources">Explore archives</a><a href="#standards">Our standards</a><a class="nav-cta" href="../">Memorial home ↗</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="remember">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="kicker">A tribute across generations</div>
+   <h1>We remember <em>those who served.</em></h1>
+   <p class="hero-lead">A global commemorative archive dedicated to the men and women whose lives were shaped by the First and Second World Wars. Their names deserve to be found. Their stories deserve to be preserved.</p>
+   <div class="hero-actions"><a class="btn btn-gold" href="#search">Search the archive ↓</a><a class="btn btn-ghost" href="#sources">Explore original records</a></div>
+  </div>
+  <div class="hero-art" aria-label="Commemorative emblem for the two world wars">
+   <div class="medallion"><div class="medallion-inner"><div class="medallion-star" aria-hidden="true">✦</div><div class="medallion-label">In honour of service</div><div class="medallion-years">1914 — 1945</div></div></div>
+   <div class="ribbon">Lest we forget</div><div class="hero-note">A living record of remembrance</div>
+  </div>
+ </div>
 </section>
-<section class="section" id="people"><div class="section-head"><div><p class="eyebrow">The people</p><h2>Names must be earned by evidence.</h2></div><p class="section-intro">This archive will not fill its pages with guesses. A name is published only when identity and the relevant service claim are supported by traceable records. Search results do not represent everyone who served.</p></div><div class="status" id="integrityNotice">The public individual-record dataset is being established. No unverified person is presented as a veteran.</div><div class="results" id="peopleResults"><div class="empty">Preparing the verified-record index…</div></div></section>
-<section class="section" id="sources"><div class="section-head"><div><p class="eyebrow">Original evidence</p><h2>Explore the archives.</h2></div><p class="section-intro">A curated directory of national and international research collections. Each collection has its own population, access conditions and gaps. A casualty register, POW list or memorial is not a complete roll of all who served.</p></div>
-<div class="source-tools"><input id="sourceQuery" type="search" placeholder="Filter sources by institution, country or topic…" aria-label="Filter research sources"><select id="sourceWar"><option value="">All conflicts</option><option value="WWI">World War I</option><option value="WWII">World War II</option></select></div>
-<div class="source-grid" id="sourceResults"><div class="empty">Loading source catalogue…</div></div>
-<p class="source-note">Collection inclusion means that a source has been identified for research. It does not mean every item has been assessed, digitised, indexed, or cleared for reuse. Always consult the holding institution's current terms.</p>
-<p class="source-note"><a href="romania/">Romania research guide: how to trace a WWI or WWII relative ↗</a></p>
+<section class="stats-band" aria-label="Archive overview">
+ <div class="wrap stats">
+  <div class="stat"><strong id="profiles">0</strong><span>Verified people published</span></div>
+  <div class="stat"><strong id="sources">—</strong><span>Research collections catalogued</span></div>
+  <div class="stat"><strong>2</strong><span>World wars documented</span></div>
+  <div class="stat"><strong>1914–45</strong><span>Historical period</span></div>
+ </div>
 </section>
-<section class="section"><p class="eyebrow">The archive promise</p><h2>Remember. Verify. Preserve.</h2><p class="section-intro">Service histories, wartime captivity, casualties, missing persons, resistance, civilian internment and other experiences will be classified distinctly. Conflicting evidence and uncertainty will remain visible. Images will appear only when their origin, rights and privacy conditions have been checked.</p></section>
+<section class="section section-light" id="search">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">Discover a name</div><h2>Every search begins<br>with a person.</h2></div><p class="section-intro">Look for a relative, a service member, or a name remembered in your community. Search the profiles published here, then continue into the original collections when a record is not yet available.</p></div>
+  <div class="search-layout">
+   <aside class="search-story"><div class="symbol" aria-hidden="true">✧</div><h3>Behind every name is a life.</h3><p>Soldiers, sailors, air personnel, nurses, prisoners of war, resistance members and others affected by the conflicts. We aim to document each person's story carefully, with respect for the evidence.</p></aside>
+   <div class="search-panel" role="search">
+    <label for="personQuery">Search the published people index</label>
+    <div class="search-main"><input id="personQuery" type="search" autocomplete="off" placeholder="Enter a name, service number or unit…" aria-label="Search veteran profiles"><button id="personSearch" type="button">Search</button></div>
+    <div class="filters"><select id="warFilter" aria-label="Filter by world war"><option value="">Both world wars</option><option value="WWI">First World War</option><option value="WWII">Second World War</option></select><select id="countryFilter" aria-label="Filter by country"><option value="">All countries</option></select><select id="statusFilter" aria-label="Filter by record status"><option value="verified">Verified profiles</option><option value="all">All published records</option></select></div>
+    <p class="search-summary" id="searchSummary" aria-live="polite">Preparing the people index…</p>
+   </div>
+  </div>
+  <div class="results" id="peopleResults"><div class="empty">Loading the published individual records…</div></div>
+ </div>
+</section>
+<section class="section" id="sources">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">Go to the evidence</div><h2>Explore the world's<br>military archives.</h2></div><p class="section-intro">The archive connects researchers with national institutions, service files, memorial registers and historical collections. Search the catalogue by country, institution or subject.</p></div>
+  <div class="source-toolbar"><input id="sourceQuery" type="search" placeholder="Search countries, institutions or records…" aria-label="Search source collections"><select id="sourceWar" aria-label="Filter collections by war"><option value="">All conflicts</option><option value="WWI">First World War</option><option value="WWII">Second World War</option></select></div>
+  <div class="source-grid" id="sourceResults"><div class="empty">Loading the research collections…</div></div>
+  <div class="scope-note">A collection listed here is a research lead, not proof that every person who served is included or digitised. Some sources cover only casualties, prisoners, particular services or specific national populations. Always check the institution's catalogue and access conditions.</div>
+ </div>
+</section>
+<section class="section" id="standards" style="background:#111c25;border-top:1px solid rgba(226,201,143,.2)">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">The archive promise</div><h2>Remembrance must<br>be built on truth.</h2></div><p class="section-intro">We will not invent a name, a rank, a unit or a service story to make the archive look larger. Every published detail must be traceable to evidence, and uncertainty must remain visible.</p></div>
+  <div class="pillars">
+   <article class="pillar"><div class="pillar-number">01</div><h3>Evidence first</h3><p>Prefer original service files, official registers and institutional records. Record exactly what each source confirms—and what it does not.</p></article>
+   <article class="pillar"><div class="pillar-number">02</div><h3>Every life distinct</h3><p>Do not merge people because their names look alike. Distinguish service, captivity, missing status, casualties and civilian wartime experiences.</p></article>
+   <article class="pillar"><div class="pillar-number">03</div><h3>Respect and provenance</h3><p>Preserve source links, image origins, rights information and corrections. Publish photographs only when reuse and privacy conditions are checked.</p></article>
+  </div>
+ </div>
+</section>
+<section class="closing"><div class="wrap"><div class="closing-star" aria-hidden="true">✦</div><h2>For those who served.<br>For those who remember.</h2><p>A growing work of historical research and remembrance, created to help future generations find, understand and honour the people behind the records.</p></div></section>
 </main>
-<footer><div class="wrap footerline"><div><strong>CICAN GEORGE ALIN</strong><br>Founder · Veteran Awareness Dublin 2026 · Dublin, Ireland</div><div><a href="../">Memorial home</a> · <a href="romania/">Romania guide</a> · <a href="mailto:cican.george@gmail.com">Contact</a><br>Coloring for World Peace 🕊️</div></div></footer>
+<footer><div class="wrap footer-inner"><div><strong>CICAN GEORGE ALIN</strong><br>Founder · Global Veterans Archive · Dublin, Ireland<br>Veteran Awareness Dublin 2026</div><div class="footer-links"><a href="../">Memorial home</a><a href="romania/">Romania research guide</a><a href="mailto:cican.george@gmail.com">Contact</a></div><div>Coloring for World Peace 🕊️</div></div></footer>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let people=[],sources=[];
-function sourceUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
 function renderPeople(){
  const q=$("personQuery").value.trim().toLocaleLowerCase(),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value;
  const found=people.filter(p=>(status==="all"||p.record_status==="verified")&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||[p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,...(p.name_variants||[])].filter(Boolean).join(" ").toLocaleLowerCase().includes(q)));
- $("profiles").textContent=people.filter(p=>p.record_status==="verified").length;
+ const verified=people.filter(p=>p.record_status==="verified").length;
+ $("profiles").textContent=verified;
  $("peopleResults").innerHTML=found.length?found.map(p=>{
- const img=p.image&&p.image.rights_status==="cleared"&&p.image.path?'<img loading="lazy" src="'+esc(p.image.path)+'" alt="'+esc(p.image.alt||("Archival image of "+p.display_name))+'">':"";
- return '<article class="profile">'+img+'<span class="tag">'+esc(p.conflict||"Conflict not specified")+'</span><span class="tag">'+esc(p.record_status||"Status unconfirmed")+'</span><h3>'+esc(p.display_name||p.name_original)+'</h3><p>'+esc((p.country_associations||[]).join(" · "))+'</p><p>'+esc(p.service_summary||"No public summary supplied.")+'</p><p class="source-meta">Archive ID: '+esc(p.archive_id||"Not assigned")+'</p></article>'
- }).join(""):'<div class="empty">No matching verified profile is currently published. This does not mean the person did not serve. Search the original national archives below, including spelling variants and service numbers. The public dataset is currently being built from individual records, not invented entries.</div>';
- $("searchSummary").textContent=found.length+" matching profile(s) shown · "+people.filter(p=>p.record_status==="verified").length+" verified profile(s) published in total.";
+  const image=p.image&&p.image.rights_status==="cleared"&&p.image.path?'<img loading="lazy" src="'+esc(p.image.path)+'" alt="'+esc(p.image.alt||("Archival image of "+(p.display_name||p.name_original)))+'">':"";
+  return '<article class="profile">'+image+'<span class="tag">'+esc(p.conflict||"Conflict not specified")+'</span><span class="tag">'+esc(p.record_status||"Status unconfirmed")+'</span><h3>'+esc(p.display_name||p.name_original||"Name not supplied")+'</h3><p>'+esc((p.country_associations||[]).join(" · "))+'</p><p>'+esc(p.service_summary||"No public summary supplied.")+'</p><p><strong>Archive ID:</strong> '+esc(p.archive_id||"Not assigned")+'</p></article>';
+ }).join(""):'<div class="empty">No matching profile is currently published. This does not mean the person did not serve. Try spelling variations or search the original national collections below. We publish only records supported by traceable evidence.</div>';
+ $("searchSummary").textContent=found.length+" matching profile(s) · "+verified+" verified profile(s) published.";
 }
 function renderSources(){
  $("sources").textContent=sources.length;
  const q=$("sourceQuery").value.trim().toLocaleLowerCase(),war=$("sourceWar").value;
- const list=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||[s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note].join(" ").toLocaleLowerCase().includes(q)));
- $("sourceResults").innerHTML=list.length?list.map(s=>{
- const countries=(s.country_scope||[]).join(", "),conflicts=(s.conflicts||[]).join(" · ");
- return '<article class="source"><span class="tag">'+esc(conflicts||"Historical collection")+'</span><h3>'+esc(s.name)+'</h3><p class="source-meta">'+esc(countries)+' · '+esc(s.id)+'</p><p><strong>What it covers:</strong> '+esc(s.coverage_note||"See the holding institution's catalogue for scope.")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check institution")+'</p><p><strong>Limitations:</strong> '+esc((s.limitations||[]).join(" "))+'</p><a href="'+esc(sourceUrl(s.url))+'" target="_blank" rel="noopener noreferrer">Visit original institution ↗</a></article>'
- }).join(""):'<div class="empty">No source matches those filters. Try a broader search.</div>';
+ const found=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||[s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note].join(" ").toLocaleLowerCase().includes(q)));
+ $("sourceResults").innerHTML=found.length?found.map(s=>{
+  const countries=(s.country_scope||[]).join(", "),conflicts=(s.conflicts||[]).join(" · ");
+  return '<article class="source-card"><div class="source-symbol" aria-hidden="true">✧</div><span class="tag">'+esc(conflicts||"Historical collection")+'</span><h3>'+esc(s.name||"Research collection")+'</h3><p class="source-meta">'+esc(countries)+" · "+esc(s.id||"")+'</p><p><strong>Collection scope:</strong> '+esc(s.coverage_note||"Consult the institution's catalogue for details.")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check the holding institution.")+'</p><a href="'+esc(safeUrl(s.url))+'" target="_blank" rel="noopener noreferrer">Visit original archive ↗</a></article>';
+ }).join(""):'<div class="empty">No matching collection found. Try a broader search.</div>';
 }
 async function init(){
  try{
   const [pr,sr]=await Promise.all([fetch("records.json"),fetch("sources.json")]);
-  if(!pr.ok||!sr.ok)throw Error("One or more archive data files could not be loaded.");
-  const pd=await pr.json(),sd=await sr.json();
+  if(!pr.ok||!sr.ok)throw Error("Archive data could not be loaded.");
+  const [pd,sd]=await Promise.all([pr.json(),sr.json()]);
   people=Array.isArray(pd.records)?pd.records:[];sources=Array.isArray(sd.sources)?sd.sources:[];
   const countries=[...new Set(people.flatMap(p=>p.country_associations||[]))].sort();
   $("countryFilter").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("");
   renderPeople();renderSources();
-  $("integrityNotice").textContent=people.filter(p=>p.record_status==="verified").length+" verified individual profiles are currently published. "+sources.length+" research collections are catalogued for ongoing assessment. The source catalogue is not a count of veterans.";
  }catch(error){
-  $("peopleResults").innerHTML='<div class="empty">The archive data could not be loaded. Please try again later. No results are being fabricated.</div>';
-  $("sourceResults").innerHTML='<div class="empty">The source directory could not be loaded. Please try again later.</div>';
-  $("searchSummary").textContent="Archive data unavailable.";
-  console.error(error);
+  $("peopleResults").innerHTML='<div class="empty">The people index is temporarily unavailable. Please try again later. No records are being fabricated.</div>';
+  $("sourceResults").innerHTML='<div class="empty">The source catalogue is temporarily unavailable. Please try again later.</div>';
+  $("searchSummary").textContent="Archive data unavailable.";console.error(error);
  }
 }
 $("personSearch").addEventListener("click",renderPeople);
 $("personQuery").addEventListener("keydown",e=>{if(e.key==="Enter")renderPeople()});
 ["warFilter","countryFilter","statusFilter"].forEach(id=>$(id).addEventListener("change",renderPeople));
 $("sourceQuery").addEventListener("input",renderSources);$("sourceWar").addEventListener("change",renderSources);
+$("menuToggle").addEventListener("click",()=>{const nav=$("primaryNav"),open=nav.classList.toggle("open");$("menuToggle").setAttribute("aria-expanded",String(open));$("menuToggle").textContent=open?"CLOSE":"MENU"});
+$("primaryNav").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{$("primaryNav").classList.remove("open");$("menuToggle").setAttribute("aria-expanded","false");$("menuToggle").textContent="MENU"}));
 init();
 </script>
-</body></html>
+</body>
+</html>
