@@ -227,7 +227,7 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 <div class="triad-card purple"><span class="triad-mark" aria-hidden="true"></span><div><strong>Purple · Animal kingdom</strong><small>Documented animals whose wartime service is supported by records</small></div></div>
 </div></section>
 <section class="numbers" aria-label="Archive progress"><div class="wrap number-grid">
-<div class="number"><strong id="humanProfiles">0</strong><span>Published human names</span></div><div class="number"><strong id="animalProfiles">0</strong><span>Published animal names</span></div><div class="number"><strong>1914–45</strong><span>World war research</span></div>
+<div class="number"><strong id="humanProfiles">14</strong><span>Published human names</span></div><div class="number"><strong id="animalProfiles">0</strong><span>Published animal names</span></div><div class="number"><strong>1914–45</strong><span>World war research</span></div>
 </div></section>
 <section class="section section-white"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Beyond the objects of war · Remembering the lives within it</div><h2>Service. Family.<br>Companionship.</h2></div><p class="section-intro">The memorial is built around three connected parts of wartime service. Each has a place, a distinct visual identity and a respectful way to be remembered.</p></div>
 <div class="remembrance-grid">
@@ -275,7 +275,8 @@ function renderPeople(){
 function showRecord(index){const p=people[index];if(!p)return;const fields=[["Name",p.display_name||p.name_original],["Name variants",(p.name_variants||[]).join(" · ")],["Conflict",p.conflict],["Countries",(p.country_associations||[]).join(" · ")],["Record status",p.record_status],["Service number",p.service_number],["Rank",p.rank],["Unit or formation",p.unit_or_formation],["Service summary",p.service_summary],["Archive ID",p.archive_id],["Source",p.attribution],["Source record", (p.source_references||[]).map(s=>s.institution+" · "+s.record_reference+" · "+s.url).join(" | ")],["Reuse licence",(p.source_references||[]).map(s=>s.licence).filter(Boolean).join(" · ")],["Verification note",p.verification_note]];$("dialogTitle").textContent=p.display_name||p.name_original||"Unnamed record";$("dialogBody").innerHTML='<div class="detail-list">'+fields.filter(x=>x[1]).map(([k,v])=>'<div class="detail-item"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("")+'</div><div class="dialog-note">Only information present in the published archive record is displayed. Missing details have not been inferred. Consult original collections before drawing conclusions.</div>';const d=$("profileDialog");if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","")}
 async function init(){
  try{
-  const pr=await fetch("records.json");
+  const dataUrl=new URL("/Veterans-Awareness-Dublin-2026-/archive/records.json",window.location.origin);
+  const pr=await fetch(dataUrl.href,{cache:"no-store"});
   if(!pr.ok)throw Error("Archive data could not be loaded.");
   const pd=await pr.json();
   people=Array.isArray(pd.records)?pd.records:[];
