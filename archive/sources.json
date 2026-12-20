@@ -1822,6 +1822,33 @@
         "Coverage is Australian service records, not all Australians who served with Allied forces.",
         "Do not infer a complete service history from a nominal roll or index."
       ]
+    },
+    {
+      "id": "AU-DVA-WWII-NOMINAL-ROLL",
+      "name": "Australian Department of Veterans' Affairs — World War Two Nominal Roll",
+      "country_scope": [
+        "Australia"
+      ],
+      "conflicts": [
+        "WWII"
+      ],
+      "population": [
+        "Australian Army",
+        "Royal Australian Navy",
+        "Royal Australian Air Force",
+        "Merchant Navy"
+      ],
+      "source_type": "official_searchable_individual_nominal_roll",
+      "url": "https://nominal-rolls.dva.gov.au/ww2/",
+      "coverage_note": "The roll commemorates approximately one million people who served in Australia's defence forces and Merchant Navy from 3 September 1939 to 2 September 1945; includes approximately 845,000 Australian Army entries. Searchable individual service snapshots are derived from original service records.",
+      "access": "public_search",
+      "ingestion": "manual_research_and_record_level_verification",
+      "limitations": [
+        "Not the full underlying service dossier; use as an index/snapshot and verify against NAA/Defence service records.",
+        "Excludes Australians who served in other Allied forces and certain auxiliary organisations.",
+        "Some people have multiple service periods or service numbers; avoid merging without identity resolution.",
+        "Individuals could request exclusion from the public roll."
+      ]
     }
   ]
 }
