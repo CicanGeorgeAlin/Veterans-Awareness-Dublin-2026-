@@ -275,7 +275,8 @@ function renderPeople(){
 function showRecord(index){const p=people[index];if(!p)return;const fields=[["Name",p.display_name||p.name_original],["Name variants",(p.name_variants||[]).join(" · ")],["Conflict",p.conflict],["Countries",(p.country_associations||[]).join(" · ")],["Record status",p.record_status],["Service number",p.service_number],["Rank",p.rank],["Unit or formation",p.unit_or_formation],["Service summary",p.service_summary],["Archive ID",p.archive_id],["Source",p.attribution],["Source record", (p.source_references||[]).map(s=>s.institution+" · "+s.record_reference+" · "+s.url).join(" | ")],["Reuse licence",(p.source_references||[]).map(s=>s.licence).filter(Boolean).join(" · ")],["Verification note",p.verification_note]];$("dialogTitle").textContent=p.display_name||p.name_original||"Unnamed record";$("dialogBody").innerHTML='<div class="detail-list">'+fields.filter(x=>x[1]).map(([k,v])=>'<div class="detail-item"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("")+'</div><div class="dialog-note">Only information present in the published archive record is displayed. Missing details have not been inferred. Consult original collections before drawing conclusions.</div>';const d=$("profileDialog");if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","")}
 async function init(){
  try{
-  const dataUrl=new URL("/Veterans-Awareness-Dublin-2026-/archive/records.json",window.location.origin);\n  const pr=await fetch(dataUrl.href,{cache:"no-store"});
+  const dataUrl=new URL("/Veterans-Awareness-Dublin-2026-/archive/records.json",window.location.origin);
+  const pr=await fetch(dataUrl.href,{cache:"no-store"});
   if(!pr.ok)throw Error("Archive data could not be loaded.");
   const pd=await pr.json();
   people=Array.isArray(pd.records)?pd.records:[];
