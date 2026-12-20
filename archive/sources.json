@@ -1,7 +1,7 @@
 {
   "dataset": "Veteran Awareness Dublin 2026 — Global Veterans Archive",
   "catalogue_version": "1.0.0",
-  "last_researched": "2026-12-19",
+  "last_researched": "2026-12-20",
   "note": "Curated discovery catalogue. Source inclusion is not a claim of completeness or permission to bulk-copy. Check current access, privacy, API and reuse terms before ingestion. Collection scope, population, digitisation and access limitations are recorded per source.",
   "sources": [
     {
@@ -1849,6 +1849,37 @@
         "Some people have multiple service periods or service numbers; avoid merging without identity resolution.",
         "Individuals could request exclusion from the public roll."
       ]
+    },
+    {
+      "id": "US-VA-BIRLS",
+      "name": "US Department of Veterans Affairs — Beneficiary Identification Records Locator Subsystem (BIRLS) Death File",
+      "country_scope": [
+        "United States",
+        "Philippine Commonwealth-era service populations represented in VA records"
+      ],
+      "conflicts": [
+        "WWI",
+        "WWII",
+        "other conflicts"
+      ],
+      "population": [
+        "deceased veterans with VA-benefit or related claims-file index entries",
+        "some associated non-US veteran populations"
+      ],
+      "source_type": "large_public_searchable_and_downloadable_deceased_veteran_index",
+      "url": "https://www.birls.org/",
+      "coverage_note": "Public index of more than 19.5 million deceased people represented in VA benefits records. Reclaim The Records reports an original VA extract plus a September 2025 update covering deaths in 2020–2023. It includes multiple service branches and some non-US nationals.",
+      "access": "public_search_and_download",
+      "ingestion": "bulk_download_then_schema_review_deduplication_and_record_level_verification",
+      "limitations": [
+        "Not a complete register of everyone who served; inclusion generally reflects VA benefits or related claims-file contact.",
+        "Contains some non-veterans and associated government or civilian populations; service status must be checked.",
+        "The public data does not include Army service numbers or serial numbers.",
+        "Branch-of-service data is unavailable for records added in the 2020–2023 update.",
+        "An index entry is not itself a military service file or proof of a specific conflict, unit, rank, or operational history.",
+        "Underlying VA claims files may require a separate request and current access policy must be checked."
+      ],
+      "reuse_note": "Internet Archive item identifies the downloadable dataset as Public Domain Mark 1.0. Preserve dataset provenance and review source-specific terms and privacy implications before republishing individual-level data."
     }
   ]
 }
