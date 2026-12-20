@@ -1,0 +1,53 @@
+{
+  "dataset": "CICAN Global Veterans Archive — internal research candidates",
+  "batch": "BATCH-005",
+  "generated_at": "2026-12-20",
+  "country_focus": "United States",
+  "conflict_focus": "WWII",
+  "source_id": "NARA-AAD",
+  "note": "One individually described sample record transcribed from the FamilySearch interface for the NARA WWII Army Enlistment Records. The national database contains approximately nine million enlistment entries, but no bulk extraction was performed in this batch. The sample is not a representative sample and is not a complete service record.",
+  "candidates": [
+    {
+      "candidate_id": "CAND-WWII-US-0001",
+      "display_name": "John R Smith",
+      "name_original": "John R Smith",
+      "conflict": "WWII",
+      "country_associations": [
+        "United States"
+      ],
+      "service_branch": [
+        "United States Army"
+      ],
+      "service_number": "14020163",
+      "birth": {
+        "year": 1920,
+        "country": "Georgia, United States"
+      },
+      "enlistment": {
+        "date": "1940-09-10",
+        "place": "Fort McPherson, Atlanta, Georgia, United States"
+      },
+      "rank": "Private",
+      "unit_or_formation": "Field Artillery",
+      "component": "Regular Army",
+      "status": "official_index_sample_record_primary_card_pending",
+      "source_references": [
+        {
+          "source_id": "NARA-AAD",
+          "url": "https://www.familysearch.org/en/search/collection/2028680/records",
+          "record_reference": "FamilySearch sample record in United States WWII Army Enlistment Records, citing NARA NAID 1263923",
+          "source_quality": "official_nara_dataset_transcribed_by_familysearch"
+        },
+        {
+          "source_id": "NARA-AAD",
+          "url": "https://www.archives.gov/research/military/ww2/electronic-records.html",
+          "record_reference": "NARA WWII Army Enlistment Records, NAID 604357",
+          "source_quality": "primary_collection_description"
+        }
+      ],
+      "status_note": "The FamilySearch collection page publishes this as an example record; the individual card image was not inspected.",
+      "hold_reason": "The sample index entry provides a name, Army serial number, enlistment date and place, rank, branch, component and birthplace. Because the displayed name is common and the original punch-card image was not inspected, retain as an internal lead only; do not merge with any other John R Smith or publish as a verified profile.",
+      "image_status": "not_assessed"
+    }
+  ]
+}
