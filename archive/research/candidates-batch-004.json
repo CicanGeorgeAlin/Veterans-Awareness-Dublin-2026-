@@ -1,0 +1,406 @@
+{
+  "dataset": "CICAN Global Veterans Archive — internal research candidates",
+  "batch": "BATCH-004",
+  "generated_at": "2026-12-20",
+  "country_focus": "New Zealand",
+  "conflict_focus": "WWI",
+  "source_id": "NZ-ONLINE-CENOTAPH",
+  "note": "Fourteen named New Zealand Army WWI profiles identified in Auckland Museum Online Cenotaph. All are internal candidates, not public profiles. Service number and Army branch are recorded by the museum. Primary Archives New Zealand personnel files have not yet been individually inspected.",
+  "candidates": [
+    {
+      "candidate_id": "CAND-WWI-NZ-0001",
+      "display_name": "Arthur Wilson",
+      "name_original": "ARTHUR WILSON",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "26730",
+      "death": {
+        "date": "1892-02-28"
+      },
+      "rank": "Private",
+      "unit_or_formation": "3rd New Zealand (Rifles) Brigade",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C78109",
+          "record_reference": "Auckland Museum Online Cenotaph record C78109",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0002",
+      "display_name": "William Davis",
+      "name_original": "WILLIAM DAVIS",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "48178",
+      "rank": "Private",
+      "unit_or_formation": "25th Reinforcements, Wellington Infantry Regiment, B Company",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C90632",
+          "record_reference": "Auckland Museum Online Cenotaph record C90632",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0003",
+      "display_name": "Alexander Mitchell",
+      "name_original": "ALEXANDER MITCHELL",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "23/209",
+      "birth": {
+        "date": "1891-11-10",
+        "place": "Glasgow, Scotland (profile notes Scotland?)"
+      },
+      "death": {
+        "date": "1918-01-04"
+      },
+      "rank": "Rifleman",
+      "unit_or_formation": "New Zealand Rifle Brigade, 1st Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10827",
+          "record_reference": "Auckland Museum Online Cenotaph record C10827",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0004",
+      "display_name": "Herbert James West",
+      "name_original": "HERBERT JAMES WEST",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "14893",
+      "death": {
+        "date": "1917-10-04"
+      },
+      "rank": "Corporal",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C16659",
+          "record_reference": "Auckland Museum Online Cenotaph record C16659",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0005",
+      "display_name": "Harold Woodburn Wilson",
+      "name_original": "HAROLD WOODBURN WILSON",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "1/310",
+      "death": {
+        "date": "1918-10-03"
+      },
+      "rank": "Sergeant",
+      "unit_or_formation": "New Zealand Rifle Brigade, 4th Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C13546",
+          "record_reference": "Auckland Museum Online Cenotaph record C13546",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0006",
+      "display_name": "William James",
+      "name_original": "WILLIAM JAMES",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "26/453",
+      "death": {
+        "date": "1916-09-22"
+      },
+      "rank": "Lance Corporal",
+      "unit_or_formation": "New Zealand Rifle Brigade, 4th Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C7634",
+          "record_reference": "Auckland Museum Online Cenotaph record C7634",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0007",
+      "display_name": "Ernest Martin",
+      "name_original": "ERNEST MARTIN",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "22505",
+      "death": {
+        "date": "1917-06-06"
+      },
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 2nd Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10426",
+          "record_reference": "Auckland Museum Online Cenotaph record C10426",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0008",
+      "display_name": "Frederick Joseph Wheeler",
+      "name_original": "FREDERICK JOSEPH WHEELER",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "12/3504",
+      "death": {
+        "date": "1916-07-05"
+      },
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C16696",
+          "record_reference": "Auckland Museum Online Cenotaph record C16696",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0009",
+      "display_name": "Martin Ellis",
+      "name_original": "MARTIN ELLIS",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "52178",
+      "rank": "Private",
+      "unit_or_formation": "29th Reinforcements, Auckland Infantry Regiment, A Company",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C98141",
+          "record_reference": "Auckland Museum Online Cenotaph record C98141",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0010",
+      "display_name": "Alfred Hardy Walton",
+      "name_original": "ALFRED HARDY WALTON",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "39569",
+      "death": {
+        "date": "1918-11-15"
+      },
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C17708",
+          "record_reference": "Auckland Museum Online Cenotaph record C17708",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0011",
+      "display_name": "William Henry Martin",
+      "name_original": "WILLIAM HENRY MARTIN",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "25/996",
+      "death": {
+        "date": "1916-05-31"
+      },
+      "rank": "Rifleman",
+      "unit_or_formation": "New Zealand Rifle Brigade",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10453",
+          "record_reference": "Auckland Museum Online Cenotaph record C10453",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0012",
+      "display_name": "George Aaron McDonald",
+      "name_original": "GEORGE AARON MCDONALD",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "33577",
+      "rank": "Private",
+      "unit_or_formation": "NZEF 21st Reinforcements, E Company",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C83951",
+          "record_reference": "Auckland Museum Online Cenotaph record C83951",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0013",
+      "display_name": "James Irwin",
+      "name_original": "JAMES IRWIN",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "47892",
+      "rank": "Private",
+      "unit_or_formation": "26th Reinforcements, E Company, New Zealand Expeditionary Force",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C7531",
+          "record_reference": "Auckland Museum Online Cenotaph record C7531",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWI-NZ-0014",
+      "display_name": "William Roy Kelly",
+      "name_original": "WILLIAM ROY KELLY",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Army"
+      ],
+      "service_number": "59661",
+      "rank": "Private",
+      "unit_or_formation": "30th Reinforcements, F Company, New Zealand Expeditionary Force",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C100450",
+          "record_reference": "Auckland Museum Online Cenotaph record C100450",
+          "source_quality": "museum_record_and_nominal_roll_index"
+        }
+      ],
+      "status": "museum_profile_candidate_primary_personnel_file_pending",
+      "hold_reason": "Auckland Museum Online Cenotaph identifies this individual as WWI Army personnel and provides a service number. Archives New Zealand holds digitised WWI personnel files for known New Zealand servicemen; inspect the original file and reconcile any conflicting biographical details before public publication.",
+      "image_status": "not_assessed"
+    }
+  ]
+}
