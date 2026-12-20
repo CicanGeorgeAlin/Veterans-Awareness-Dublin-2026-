@@ -153,6 +153,42 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 .hero-copy{max-width:620px}.hero-copy p{max-width:570px}.hero{min-height:unset}
 .closing{padding:68px 0}.source-card{padding:21px}.footer-links a{text-decoration:none}
 @media(max-width:680px){.section{padding:43px 0}.triad{padding:10px 0}.triad-grid{gap:8px}.triad-card{min-height:64px;padding:10px 12px}.remembrance-card{min-height:0;padding:20px}.family-panel{grid-template-columns:1fr;padding:22px;gap:12px}.family-emblem{font-size:38px}.family-panel h3{font-size:24px}.closing{padding:48px 0}}
+
+/* Final visual balance — centred remembrance emblem and balanced archive metrics */
+.hero-layout{grid-template-columns:minmax(0,1.08fr) minmax(360px,.92fr);gap:24px}
+.hero-art{min-height:430px;min-width:0;align-self:center}
+.flower-halo{width:min(400px,88%);box-shadow:0 0 0 13px rgba(181,47,59,.035),0 0 0 14px #f0dfdf,0 0 0 28px rgba(118,81,143,.035)}
+.hero-poppy{width:min(330px,70%)}
+.hero-stamp{right:1%;bottom:8%;width:116px;height:116px;font-size:15px}
+.hero-caption{left:1%;bottom:7%;max-width:145px;font-size:9px;letter-spacing:.14em}
+.number-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.number:nth-child(3){border-right:0}
+@media(max-width:900px){
+ .hero-layout{grid-template-columns:minmax(0,1fr) minmax(290px,.85fr);gap:14px}
+ .hero-art{min-height:365px}
+ .flower-halo{width:min(330px,88%)}
+ .hero-poppy{width:min(260px,70%)}
+ .hero-stamp{width:100px;height:100px;font-size:13px;right:0}
+}
+@media(max-width:680px){
+ .hero-layout{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .hero-art{min-height:290px;width:100%;max-width:360px;margin:2px auto 0}
+ .flower-halo{width:226px}
+ .hero-poppy{width:178px}
+ .hero-stamp{width:88px;height:88px;right:3%;bottom:4%;font-size:12px;border-width:4px}
+ .hero-stamp small{font-size:7px;letter-spacing:.1em}
+ .hero-caption{left:3%;bottom:5%;max-width:110px;font-size:8px;letter-spacing:.1em}
+ .number-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .number:nth-child(3){border-right:0}
+}
+@media(max-width:360px){
+ .hero-art{min-height:265px}
+ .flower-halo{width:205px}
+ .hero-poppy{width:160px}
+ .hero-stamp{width:80px;height:80px;right:1%;font-size:11px}
+ .hero-caption{font-size:7px}
+}
+
 </style>
 </head>
 <body>
