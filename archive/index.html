@@ -201,6 +201,8 @@ header{backdrop-filter:saturate(140%) blur(14px);background:rgba(255,254,250,.94
 @media(max-width:900px){.pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.preservation-grid,.preservation-principles,.pathway-grid{grid-template-columns:1fr}.preservation-tool,.preservation-results{padding:20px}.result-top h3{font-size:22px}.dialog-actions{gap:6px}.print-record{font-size:12px;padding:8px}}
 @media print{body.printing>*{display:none!important}body.printing #profileDialog{display:block!important;position:static!important;inset:auto!important;width:100%!important;max-width:none!important;border:0!important;box-shadow:none!important;padding:0!important}body.printing #profileDialog::backdrop{display:none!important}body.printing .dialog-close,body.printing .print-record{display:none!important}}
+
+.research-match-block{margin-bottom:18px;padding:14px;border:1px solid #e6d9d4;border-radius:12px;background:#fff9f6}.research-match-block>strong{display:block;color:#81232e;font-size:13px}.research-no-match{margin:0 0 18px;padding:17px;border-left:3px solid #81232e;border-radius:0 10px 10px 0;background:#f8efed;color:#51464c;font-size:13px;line-height:1.7}.research-no-match strong{display:block;margin-bottom:5px;color:#81232e}.research-no-match p{margin:0}.research-subheading{margin:20px 0 5px;color:#40383d;font:400 18px Georgia,serif}
 </style>
 </head>
 <body>
@@ -311,14 +313,17 @@ function renderSources(){
 function renderResearch(){
  const term=$("researchSurname").value.trim(),country=$("researchCountry").value;
  const found=sources.filter(s=>!country||(s.country_scope||[]).includes(country));
- $("researchCount").textContent=String(found.length);
+ const matchingPeople=term?people.filter(p=>normalizeName(nameSearchText(p)).includes(normalizeName(term))):[];
+ $("researchCount").textContent=String(found.length)+" collections";
  $("researchHeading").textContent=country?country+" research collections":"Registered research collections";
- $("researchNote").textContent=term?"Research clue: “"+term+"”. The archive has not matched this surname to a person. Review the collection scope and access conditions before drawing conclusions.":"A name or spelling variation is a research clue, not proof of identity, family relationship or military service.";
- $("researchResults").innerHTML=found.length?found.slice(0,12).map(s=>'<article class="research-result"><span class="tag">'+esc((s.conflicts||[]).join(" · ")||"Historical collection")+'</span><h4>'+esc(s.name||"Research collection")+'</h4><p><strong>Scope:</strong> '+esc(s.coverage_note||"Consult the institution catalogue.")+'</p><p><strong>Population:</strong> '+esc((s.population||[]).join(" · ")||"See collection description")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check the holding institution.")+'</p></article>').join(""):'<p class="tool-note">No registered collection currently lists this country scope. This is a research gap, not evidence that no people from this country served.</p>';
+ $("researchNote").textContent=term?"Surname lookup: “"+term+"”. "+matchingPeople.length+" matching published individual record(s) in the CICAN catalogue. The collection list below is filtered by country scope only; it does not search the internal databases of external archives.":"A name or spelling variation is a research clue. Published CICAN records can be searched here; external archival databases must be searched at their holding institutions.";
+ const matchesHtml=term?(matchingPeople.length?'<div class="research-match-block"><strong>Matching CICAN archive records ('+matchingPeople.length+')</strong>'+matchingPeople.slice(0,10).map(p=>'<article class="research-result"><span class="tag">'+esc(p.record_status||"Status unconfirmed")+'</span><h4>'+esc(p.display_name||p.name_original||"Name not supplied")+'</h4><p>'+esc((p.country_associations||[]).join(" · "))+' · '+esc(p.conflict||"Conflict not specified")+'</p><p><strong>Archive ID:</strong> '+esc(p.archive_id||"Not assigned")+'</p></article>').join("")+'</div>':'<div class="research-no-match"><strong>No published CICAN individual record matches this spelling yet.</strong><p>This is not evidence that the person did not serve. The 66 registered collections below are research starting points, not surname-search results. Search the relevant institution catalogue separately.</p></div>'):"";
+ const collectionHtml=found.length?'<h4 class="research-subheading">Research collections ('+found.length+')</h4>'+found.slice(0,12).map(s=>'<article class="research-result"><span class="tag">'+esc((s.conflicts||[]).join(" · ")||"Historical collection")+'</span><h4>'+esc(s.name||"Research collection")+'</h4><p><strong>Scope:</strong> '+esc(s.coverage_note||"Consult the institution catalogue.")+'</p><p><strong>Population:</strong> '+esc((s.population||[]).join(" · ")||"See collection description")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check the holding institution.")+'</p></article>').join(""):'<p class="tool-note">No registered collection currently lists this country scope. This is a research gap, not evidence that no people from this country served.</p>';
+ $("researchResults").innerHTML=matchesHtml+collectionHtml;
 }
 async function init(){
  try{
-  const [pr,sr]=await Promise.all([fetch("records.json"),fetch("sources.json")]);
+  const cacheBust="v="+Date.now();const [pr,sr]=await Promise.all([fetch("records.json?"+cacheBust,{cache:"no-store"}),fetch("sources.json?"+cacheBust,{cache:"no-store"})]);
   if(!pr.ok||!sr.ok)throw Error("Archive data could not be loaded.");
   const [pd,sd]=await Promise.all([pr.json(),sr.json()]);
   people=Array.isArray(pd.records)?pd.records:[];sources=Array.isArray(sd.sources)?sd.sources:[];
