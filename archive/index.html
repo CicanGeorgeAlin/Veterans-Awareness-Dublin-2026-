@@ -196,6 +196,7 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
  .hero-caption{font-size:7px}
 }
 
+.alphabet-wrap{margin-top:18px;padding:15px;border:1px solid var(--line);border-radius:12px;background:#fffefa}.alphabet-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;color:#5e5860;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.alphabet-grid{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}.alphabet-grid button{min-width:0;min-height:39px;border:1px solid #ded6d0;border-radius:8px;background:#faf8f4;color:#493b40;font-weight:850;cursor:pointer}.alphabet-grid button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.alphabet-grid button:disabled{opacity:.3;cursor:not-allowed}.alphabet-grid button.all-letter{grid-column:span 2;font-size:11px}@media(max-width:520px){.alphabet-grid{grid-template-columns:repeat(7,minmax(0,1fr))}.alphabet-grid button.all-letter{grid-column:span 2}}
 </style>
 </head>
 <body>
@@ -240,6 +241,7 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 <div class="search-panel"><label for="personQuery">Name, service number, unit or archive ID</label><div class="search-main"><input id="personQuery" type="search" placeholder="Enter a name or reference…" autocomplete="off"><button id="personSearch" type="button">Search</button></div>
 <div class="subject-filter"><label for="subjectFilter">Record category</label><select id="subjectFilter"><option value="all">Humans and service animals</option><option value="human">Human service members</option><option value="animal">Service animals</option></select></div>
 <div class="filters"><select id="warFilter" aria-label="Filter by conflict"><option value="">All conflicts</option><option value="WWI">First World War</option><option value="WWII">Second World War</option></select><select id="countryFilter" aria-label="Filter by country"><option value="">All countries</option></select><select id="statusFilter" aria-label="Filter by record status"><option value="all">All published records</option><option value="verified">Verified records only</option></select></div>
+<div class="alphabet-wrap"><div class="alphabet-heading"><span>Browse surnames A–Z</span><span id="alphabetHint">Choose a letter</span></div><div class="alphabet-grid" id="surnameAlphabet" aria-label="Filter surnames by first letter"><button class="all-letter" type="button" data-letter="" aria-pressed="true">ALL NAMES</button><button type="button" data-letter="A" aria-pressed="false" disabled>A</button><button type="button" data-letter="B" aria-pressed="false" disabled>B</button><button type="button" data-letter="C" aria-pressed="false" disabled>C</button><button type="button" data-letter="D" aria-pressed="false" disabled>D</button><button type="button" data-letter="E" aria-pressed="false" disabled>E</button><button type="button" data-letter="F" aria-pressed="false" disabled>F</button><button type="button" data-letter="G" aria-pressed="false" disabled>G</button><button type="button" data-letter="H" aria-pressed="false" disabled>H</button><button type="button" data-letter="I" aria-pressed="false" disabled>I</button><button type="button" data-letter="J" aria-pressed="false" disabled>J</button><button type="button" data-letter="K" aria-pressed="false" disabled>K</button><button type="button" data-letter="L" aria-pressed="false" disabled>L</button><button type="button" data-letter="M" aria-pressed="false" disabled>M</button><button type="button" data-letter="N" aria-pressed="false" disabled>N</button><button type="button" data-letter="O" aria-pressed="false" disabled>O</button><button type="button" data-letter="P" aria-pressed="false" disabled>P</button><button type="button" data-letter="Q" aria-pressed="false" disabled>Q</button><button type="button" data-letter="R" aria-pressed="false" disabled>R</button><button type="button" data-letter="S" aria-pressed="false" disabled>S</button><button type="button" data-letter="T" aria-pressed="false" disabled>T</button><button type="button" data-letter="U" aria-pressed="false" disabled>U</button><button type="button" data-letter="V" aria-pressed="false" disabled>V</button><button type="button" data-letter="W" aria-pressed="false" disabled>W</button><button type="button" data-letter="X" aria-pressed="false" disabled>X</button><button type="button" data-letter="Y" aria-pressed="false" disabled>Y</button><button type="button" data-letter="Z" aria-pressed="false" disabled>Z</button></div></div>
 <p class="summary" id="searchSummary" aria-live="polite">Preparing the individual records…</p></div></div>
 <div class="results" id="peopleResults"><div class="empty">Loading the published individual records…</div></div><nav class="pagination" id="peoplePagination" aria-label="Search result pages" hidden><button type="button" id="previousPage">Previous</button><span id="pageStatus" aria-live="polite"></span><button type="button" id="nextPage">Next</button></nav>
 </div></section>
@@ -257,17 +259,21 @@ const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;
 let people=[];
 const PAGE_SIZE=20;
 let currentPage=1;
+let activeLetter="";
 function subjectOf(p){const v=[p.subject_type,p.entity_type,p.record_type,p.category,p.subject].filter(Boolean).join(" ").toLowerCase();return /animal|canine|dog|horse|equine|pigeon|mule|mascot/.test(v)?"animal":"human"}
 function normalizeSearch(value){return String(value??"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().trim()}
 function searchableRecord(p){return [p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,p.archive_id,...(p.name_variants||[]),...(p.aliases||[]),...(p.alternative_names||[])].filter(Boolean).join(" ")}
+function surnameOf(p){const explicit=p.surname||p.family_name||p.last_name;if(explicit)return String(explicit).trim();const name=String(p.display_name||p.name_original||"").trim();return name.split(/\\s+/).filter(Boolean).pop()||""}
+function updateAlphabet(){const counts={};for(const p of people){const letter=normalizeSearch(surnameOf(p)).charAt(0).toUpperCase();if(/[A-Z]/.test(letter))counts[letter]=(counts[letter]||0)+1}document.querySelectorAll("#surnameAlphabet [data-letter]").forEach(b=>{const letter=b.dataset.letter;const count=letter?counts[letter]||0:people.length;b.disabled=!!letter&&!count;b.setAttribute("aria-pressed",String(letter===activeLetter));if(letter)b.title=count+" matching surname(s)";});$("alphabetHint").textContent=activeLetter?"Showing surnames beginning with "+activeLetter:"Choose a letter to browse";}
 function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
 function renderPeople(){
  const q=normalizeSearch($("personQuery").value),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value,subject=$("subjectFilter").value;
  const verified=people.filter(p=>p.record_status==="verified");
  $("humanProfiles").textContent=people.filter(p=>subjectOf(p)==="human").length;
  $("animalProfiles").textContent=people.filter(p=>subjectOf(p)==="animal").length;
- const found=people.filter(p=>(status==="all"||p.record_status==="verified")&&(subject==="all"||subjectOf(p)===subject)&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||normalizeSearch(searchableRecord(p)).includes(q)));
+ const found=people.filter(p=>(!activeLetter||normalizeSearch(surnameOf(p)).startsWith(normalizeSearch(activeLetter)))&&(status==="all"||p.record_status==="verified")&&(subject==="all"||subjectOf(p)===subject)&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||normalizeSearch(searchableRecord(p)).includes(q)));
  const totalPages=Math.max(1,Math.ceil(found.length/PAGE_SIZE));
+ updateAlphabet();
  currentPage=Math.min(currentPage,totalPages);
  const start=(currentPage-1)*PAGE_SIZE;
  const pageRecords=found.slice(start,start+PAGE_SIZE);
@@ -292,6 +298,7 @@ async function init(){
   const pd=await pr.json();
   people=Array.isArray(pd.records)?pd.records:[];
   const countries=[...new Set(people.flatMap(p=>p.country_associations||[]))].sort();
+  updateAlphabet();
   $("countryFilter").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("");
   renderPeople();
  }catch(error){
@@ -300,6 +307,7 @@ async function init(){
  }
 }
 $("personSearch").addEventListener("click",()=>{currentPage=1;renderPeople()});
+$("surnameAlphabet").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b||b.disabled)return;activeLetter=b.dataset.letter;currentPage=1;renderPeople();$("peopleResults").scrollIntoView({behavior:"smooth",block:"start"})});
 $("previousPage").addEventListener("click",()=>{if(currentPage>1){currentPage--;renderPeople();$("search").scrollIntoView({behavior:"smooth",block:"start"})}});
 $("nextPage").addEventListener("click",()=>{currentPage++;renderPeople();$("search").scrollIntoView({behavior:"smooth",block:"start"})});
 $("peopleResults").addEventListener("click",e=>{const b=e.target.closest("[data-record-index]");if(b)showRecord(Number(b.dataset.recordIndex))});$("dialogClose").addEventListener("click",()=>$("profileDialog").close());$("profileDialog").addEventListener("click",e=>{if(e.target===$("profileDialog"))$("profileDialog").close()});
