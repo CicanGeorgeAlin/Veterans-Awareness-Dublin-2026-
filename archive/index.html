@@ -37,6 +37,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,254,250,.94);backdro
 .hero-history .aircraft{width:54%;right:-2%;top:3%;opacity:.9}
 .hero-history .ship{width:58%;right:-4%;bottom:0;opacity:.9}
 .hero-history .tank{width:40%;left:27%;bottom:0;opacity:.82}
+.hero-history .rifle{position:absolute;width:37%;left:2%;top:14%;transform:rotate(-13deg);opacity:.72}
+.hero-history .machinegun{position:absolute;width:32%;right:3%;top:17%;transform:rotate(8deg);opacity:.66}
+.hero-history .artillery{position:absolute;width:31%;left:8%;bottom:5%;transform:rotate(-5deg);opacity:.78}
+.hero-history .helmet{position:absolute;width:15%;left:43%;top:9%;opacity:.78}
+.hero-history .shell{position:absolute;width:7%;right:29%;top:8%;opacity:.68}
+.hero-history .grenade{position:absolute;width:7%;left:30%;top:12%;transform:rotate(-15deg);opacity:.68}
+.hero-history .bayonet{position:absolute;width:30%;right:4%;bottom:8%;transform:rotate(-12deg);opacity:.66}
 .hero-art{isolation:isolate}
 .hero-art:before{content:"";position:absolute;inset:7% 3%;border-radius:48%;background:radial-gradient(ellipse,rgba(255,255,255,.82),rgba(232,214,209,.34) 50%,transparent 72%);z-index:-1}
 .hero:before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;right:-110px;top:-210px;background:radial-gradient(circle,#f4e3e3 0%,rgba(244,227,227,.45) 42%,transparent 70%)}
@@ -65,6 +72,7 @@ h1,h2,h3,p{margin-top:0}.hero h1{max-width:680px;margin:22px 0 20px;font:400 cla
 footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner strong{color:white;letter-spacing:.12em}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{text-decoration:none}
 @media(max-width:900px){.wrap{width:min(100% - 42px,760px)}.hero-layout{grid-template-columns:1fr .85fr;min-height:520px;gap:12px}.hero-art{min-height:360px}.search-layout{grid-template-columns:1fr}.search-intro{padding:25px}.source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){
+.hero-history{opacity:.19}.hero-history .rifle{width:48%;left:-4%;top:17%}.hero-history .machinegun{width:42%;right:-6%;top:24%}.hero-history .artillery{width:42%;left:1%;bottom:4%}.hero-history .helmet{width:19%;left:43%;top:10%}.hero-history .shell{width:9%;right:23%;top:9%}.hero-history .grenade{width:9%;left:28%;top:12%}.hero-history .bayonet{width:38%;right:-4%;bottom:8%}
  body{font-size:16px}.wrap{width:calc(100% - 34px)}.announcement{font-size:9px;letter-spacing:.08em}.announcement .wrap{min-height:31px}.announcement .optional{display:none}
  .nav{min-height:66px;gap:10px}.brand-flower{width:38px;height:38px}.brand-name{font-size:10px;letter-spacing:.09em}.brand-sub{font-size:9px}.menu-toggle{display:block;flex:none}
  .navlinks{display:none;position:absolute;left:0;right:0;top:100%;padding:12px 17px 18px;background:#fffefa;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.1)}.navlinks.open{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}.navlinks a{padding:12px 3px;font-size:13px}.navlinks .nav-cta{grid-column:1/-1;text-align:center}
