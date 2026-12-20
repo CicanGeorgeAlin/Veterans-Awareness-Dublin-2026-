@@ -86,7 +86,7 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 <div class="triad-card purple"><span class="triad-mark" aria-hidden="true"></span><div><strong>Purple · Service animals</strong><small>Military dogs and other documented animal service</small></div></div>
 </div></section>
 <section class="numbers" aria-label="Archive progress"><div class="wrap number-grid">
-<div class="number"><strong id="humanProfiles">0</strong><span>Verified human records</span></div><div class="number"><strong id="animalProfiles">0</strong><span>Verified animal records</span></div><div class="number"><strong id="sources">0</strong><span>Research collections</span></div><div class="number"><strong>1914–45</strong><span>World war research</span></div>
+<div class="number"><strong id="humanProfiles">0</strong><span>Verified human records</span></div><div class="number"><strong id="animalProfiles">0</strong><span>Verified animal records</span></div><div class="number"><strong id="sourceCount">0</strong><span>Research collections</span></div><div class="number"><strong>1914–45</strong><span>World war research</span></div>
 </div></section>
 <section class="section section-white"><div class="wrap"><div class="section-head"><div><div class="section-kicker">One remembrance · Three perspectives</div><h2>Service. Family.<br>Companionship.</h2></div><p class="section-intro">The memorial is built around three connected parts of wartime service. Each has a place, a distinct visual identity and a respectful way to be remembered.</p></div>
 <div class="remembrance-grid">
@@ -133,7 +133,7 @@ function renderPeople(){
  $("searchSummary").textContent=found.length+" matching record(s) · "+verified.length+" verified record(s) published.";
 }
 function renderSources(){
- $("sources").textContent=sources.length;
+ $("sourceCount").textContent=sources.length;
  const q=$("sourceQuery").value.trim().toLocaleLowerCase(),war=$("sourceWar").value;
  const found=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||[s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note].join(" ").toLocaleLowerCase().includes(q)));
  $("sourceResults").innerHTML=found.length?found.map(s=>{
