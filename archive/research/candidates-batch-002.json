@@ -1,0 +1,223 @@
+{
+  "dataset": "CICAN Global Veterans Archive — internal research candidates",
+  "batch": "BATCH-002",
+  "generated_at": "2026-12-20",
+  "country_focus": "Canada",
+  "conflict_focus": "WWI",
+  "source_id": "LAC-WWI",
+  "note": "Seven candidate entries transcribed from individual Library and Archives Canada catalogue item records. These are official catalogue/index records with digitized-file references, not yet inspected service files. Keep internal until PDFs are examined for identity and service details. No public profiles are added by this batch.",
+  "candidates": [
+    {
+      "candidate_id": "CAND-WWI-CA-0001",
+      "display_name": "Robert Turner",
+      "name_original": "TURNER, ROBERT",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada",
+        "Ireland"
+      ],
+      "birth": {
+        "date": "1891-01-27",
+        "place": "Loughgall, County Armagh",
+        "country": "Ireland"
+      },
+      "enlistment": {
+        "date": "1916-01-03",
+        "place": "Belleville, Ontario, Canada"
+      },
+      "service_number": "636177",
+      "unit_or_formation": "155th Overseas Battalion",
+      "catalogue_item_id": "281721",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 9843 - 9",
+      "digitized_file_reference": "B9843-S009",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=281721",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies the person, regimental number, birth date and birthplace, enlistment date/place, unit, archival reference and digitized service-file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. Ireland is recorded as birthplace only, not inferred nationality."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0002",
+      "display_name": "James Graham",
+      "name_original": "GRAHAM, JAMES",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada",
+        "Ireland"
+      ],
+      "birth": {
+        "date": "1872-03-05",
+        "place": "County Down",
+        "country": "Ireland"
+      },
+      "enlistment": {
+        "date": "1916-02-19",
+        "place": "Bellevue, Canada"
+      },
+      "service_number": "898111",
+      "rank": "Corporal",
+      "unit_or_formation": "Forestry Company",
+      "catalogue_item_id": "424082",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 3704 - 2",
+      "digitized_file_reference": "B3704-S002",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=424082",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, rank, regimental number, birth date and place, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. Birthplace is County Down, Ireland; do not infer nationality."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0003",
+      "display_name": "Henry Gilbert Moore",
+      "name_original": "MOORE, HENRY GILBERT",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada"
+      ],
+      "birth": {
+        "date": "1897-07-01",
+        "place": "Westmeath, Ontario",
+        "country": "Canada"
+      },
+      "enlistment": {
+        "date": "1918-07-12",
+        "place": "Montreal, Quebec, Canada"
+      },
+      "service_number": "3086822",
+      "unit_or_formation": "1st Depot Battalion, 1st Quebec Regiment",
+      "catalogue_item_id": "181929",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 6328 - 12",
+      "digitized_file_reference": "B6328-S012",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=181929",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, regimental number, birth date and place, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. Birthplace is Westmeath, Ontario, Canada."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0004",
+      "display_name": "Joseph Thompson",
+      "name_original": "THOMPSON, JOSEPH",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada",
+        "United Kingdom"
+      ],
+      "birth": {
+        "date": "1897-07-15",
+        "place": "Birmingham",
+        "country": "England"
+      },
+      "enlistment": {
+        "date": "1918-02-26",
+        "place": "Montreal, Quebec, Canada"
+      },
+      "service_number": "4030175",
+      "unit_or_formation": "1st Depot Battalion, 1st Quebec Regiment",
+      "catalogue_item_id": "264932",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 9649 - 17",
+      "digitized_file_reference": "B9649-S017",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=264932",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, regimental number, birth date and place, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. England is recorded as birthplace only."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0005",
+      "display_name": "Richard Sandford",
+      "name_original": "SANDFORD, RICHARD",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada",
+        "United Kingdom"
+      ],
+      "birth": {
+        "date": "1889-06-25",
+        "place": "London",
+        "country": "England"
+      },
+      "enlistment": {
+        "date": "1915-08-25",
+        "place": "Toronto, Ontario, Canada"
+      },
+      "service_number": "192153",
+      "unit_or_formation": "92nd Overseas Battalion",
+      "catalogue_item_id": "213049",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 8638 - 26",
+      "digitized_file_reference": "B8638-S026",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=213049",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, regimental number, birth date and place, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. England is recorded as birthplace only."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0006",
+      "display_name": "William Archibald MacLean",
+      "name_original": "MACLEAN, WILLIAM ARCHIBALD",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada"
+      ],
+      "birth": {
+        "date": "1894-04-18",
+        "place": "Crossroads, Antigonish County, Nova Scotia",
+        "country": "Canada"
+      },
+      "enlistment": {
+        "date": "1918-06-14",
+        "place": "Aldershot, Nova Scotia, Canada"
+      },
+      "service_number": "3189314",
+      "unit_or_formation": "1st Depot Battalion, Nova Scotia Regiment",
+      "catalogue_item_id": "159122",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 7055 - 22",
+      "digitized_file_reference": "B7055-S022",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=159122",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, regimental number, birth date and place, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected."
+    },
+    {
+      "candidate_id": "CAND-WWI-CA-0007",
+      "display_name": "Cyrus Austin",
+      "name_original": "AUSTIN, CYRUS",
+      "conflict": "WWI",
+      "country_associations": [
+        "Canada",
+        "United States"
+      ],
+      "birth": {
+        "date": "1880-02-28",
+        "alternate_dates": [
+          "1880-02-16"
+        ],
+        "place": "New Haven, Connecticut",
+        "country": "United States"
+      },
+      "enlistment": {
+        "date": "1917-02-15",
+        "place": "Windsor, Ontario, Canada"
+      },
+      "service_number": "931820",
+      "unit_or_formation": "No. 2 Construction Battalion",
+      "catalogue_item_id": "17640",
+      "catalogue_reference": "RG 150, Accession 1992-93/166, Box 308 - 42",
+      "digitized_file_reference": "B0308-S042",
+      "official_record_url": "https://www.bac-lac.gc.ca/eng/discover/military-heritage/first-world-war/personnel-records/Pages/item.aspx?IdNumber=17640",
+      "status": "probable_catalogue_record_primary_file_pending",
+      "evidence": [
+        "LAC catalogue identifies name, regimental number, two birth-date entries, birthplace, enlistment date and place, unit, archival reference and digitized file link."
+      ],
+      "hold_reason": "Catalogue record located; PDF service file not inspected. The catalogue shows two birth dates; retain both as a discrepancy pending file review."
+    }
+  ]
+}
