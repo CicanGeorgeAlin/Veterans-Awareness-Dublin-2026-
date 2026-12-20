@@ -1,0 +1,341 @@
+{
+  "dataset": "CICAN Global Veterans Archive — internal research candidates",
+  "batch": "BATCH-003",
+  "generated_at": "2026-12-20",
+  "country_focus": "Australia",
+  "conflict_focus": "WWII",
+  "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+  "note": "Ten Australian Army individual entries identified through the Australian Department of Veterans' Affairs World War Two Nominal Roll. These are internal research candidates, not public profiles. Official nominal-roll records are indexes/snapshots derived from service dossiers; underlying service files must be checked before promotion.",
+  "candidates": [
+    {
+      "candidate_id": "CAND-WWII-AU-0003",
+      "display_name": "Donald Andrew Brown",
+      "name_original": "DONALD ANDREW BROWN",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "NX137867 (N152555)",
+      "rank": "Sergeant",
+      "birth": {
+        "date": "1923-05-28",
+        "place": "Newcastle, NSW"
+      },
+      "enlistment": {
+        "date": "1942-09-20"
+      },
+      "unit_or_formation": "Australian & New Guinea Administrative Unit",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/veteran?c=WW2&id=244745",
+          "record_reference": "DVA search result snippet / record 244745",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0004",
+      "display_name": "Robert Kay",
+      "name_original": "ROBERT KAY",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "NX147128 (N232513)",
+      "rank": "Private",
+      "birth": {
+        "date": "1907-07-12",
+        "place": "Manly, NSW"
+      },
+      "enlistment": {
+        "date": "1943-02-03"
+      },
+      "unit_or_formation": "63 Dental Unit",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/veteran?c=WW2&id=253475",
+          "record_reference": "DVA individual service record 253475",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0005",
+      "display_name": "Albert John Cockerill",
+      "name_original": "ALBERT JOHN COCKERILL",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "N299088",
+      "rank": "Sapper",
+      "birth": {
+        "date": "1923-08-27",
+        "place": "Casino, NSW"
+      },
+      "enlistment": {
+        "date": "1942-04-15"
+      },
+      "unit_or_formation": "HQ 1 Aust A A S L Bn",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/355090/WW2",
+          "record_reference": "DVA nominal-roll certificate 355090",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0006",
+      "display_name": "David Joseph Thomas Lanham",
+      "name_original": "DAVID JOSEPH THOMAS LANHAM",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "VX21526",
+      "rank": "Sapper",
+      "birth": {
+        "date": "1920-04-21",
+        "place": "Ballarat, Victoria"
+      },
+      "enlistment": {
+        "date": "1940-06-04"
+      },
+      "unit_or_formation": "2/10 Field Company",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/433595/WW2",
+          "record_reference": "DVA nominal-roll certificate 433595",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0007",
+      "display_name": "Martin Ryan",
+      "name_original": "MARTIN RYAN",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "VX101307 (V310930)",
+      "rank": "Not stated in indexed result",
+      "birth": {
+        "date": "Not stated",
+        "place": "Not stated"
+      },
+      "enlistment": {
+        "date": "Not stated"
+      },
+      "unit_or_formation": "Not stated",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/veteran?c=WW2&id=503428",
+          "record_reference": "DVA individual service record 503428",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0008",
+      "display_name": "David Henry van Leeuwen",
+      "name_original": "DAVID HENRY VAN LEEUWEN",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "VX103307 (V310532)",
+      "rank": "Private",
+      "birth": {
+        "date": "1923-04-13",
+        "place": "Kensington, Victoria"
+      },
+      "enlistment": {
+        "date": "1941-12-22"
+      },
+      "unit_or_formation": "HQ New Guinea Force",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/505306/WW2",
+          "record_reference": "DVA nominal-roll certificate 505306",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0009",
+      "display_name": "Stanley Roy Herbert Quarrell",
+      "name_original": "STANLEY ROY HERBERT QUARRELL",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "VX61481",
+      "rank": "Sapper",
+      "birth": {
+        "date": "1918-08-25",
+        "place": "Ballarat, Victoria"
+      },
+      "enlistment": {
+        "date": "1941-08-11"
+      },
+      "unit_or_formation": "48 Aust D C R E (Works)",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/468700/WW2",
+          "record_reference": "DVA nominal-roll certificate 468700",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0010",
+      "display_name": "Norman Thomas MacDonald",
+      "name_original": "NORMAN THOMAS MACDONALD",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "V57293",
+      "rank": "Lieutenant",
+      "birth": {
+        "date": "1910-03-01",
+        "place": "Ballarat, Victoria"
+      },
+      "enlistment": {
+        "date": "Not stated in indexed result"
+      },
+      "unit_or_formation": "7 Australian Infantry Battalion",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/571989/WW2",
+          "record_reference": "DVA nominal-roll certificate 571989",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0011",
+      "display_name": "Sidney George Ries",
+      "name_original": "SIDNEY GEORGE RIES",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "NX10430",
+      "rank": "Private",
+      "birth": {
+        "date": "1899-09-09",
+        "place": "Not stated in indexed result"
+      },
+      "enlistment": {
+        "date": "1941-05-20"
+      },
+      "unit_or_formation": "2 AD Ord W/S",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/certificate/129704/WW2",
+          "record_reference": "DVA nominal-roll certificate 129704",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    },
+    {
+      "candidate_id": "CAND-WWII-AU-0012",
+      "display_name": "Charles James John Little",
+      "name_original": "CHARLES JAMES JOHN LITTLE",
+      "conflict": "WWII",
+      "country_associations": [
+        "Australia"
+      ],
+      "service_branch": [
+        "Australian Army"
+      ],
+      "service_number": "NX162484 (N150069)",
+      "rank": "Sergeant",
+      "birth": {
+        "date": "1917-05-20",
+        "place": "London, England"
+      },
+      "enlistment": {
+        "date": "1943-08-13"
+      },
+      "unit_or_formation": "93 Aust Depot Cash Office AIF",
+      "source_references": [
+        {
+          "source_id": "AU-DVA-WWII-NOMINAL-ROLL",
+          "url": "https://nominal-rolls.dva.gov.au/veteran?c=WW2&id=266105",
+          "record_reference": "DVA individual service record 266105",
+          "source_quality": "official_government_nominal_roll"
+        }
+      ],
+      "status": "official_nominal_roll_candidate_primary_service_file_pending",
+      "hold_reason": "Official Australian Department of Veterans' Affairs nominal-roll record or certificate located. Verify full details against the underlying National Archives of Australia/Defence service dossier before public profile publication; do not treat this index alone as a complete service history.",
+      "image_status": "not_assessed"
+    }
+  ]
+}
