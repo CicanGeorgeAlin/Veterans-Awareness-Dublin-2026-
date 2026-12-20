@@ -183,13 +183,15 @@ const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let people=[],sources=[];
 function subjectOf(p){const v=[p.subject_type,p.entity_type,p.record_type,p.category,p.subject].filter(Boolean).join(" ").toLowerCase();return /animal|canine|dog|horse|equine|pigeon|mule|mascot/.test(v)?"animal":"human"}
+function normalizeSearch(value){return String(value??"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().trim()}
+function searchableRecord(p){return [p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,p.archive_id,...(p.name_variants||[]),...(p.aliases||[]),...(p.alternative_names||[])].filter(Boolean).join(" ")}
 function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
 function renderPeople(){
- const q=$("personQuery").value.trim().toLocaleLowerCase(),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value,subject=$("subjectFilter").value;
+ const q=normalizeSearch($("personQuery").value),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value,subject=$("subjectFilter").value;
  const verified=people.filter(p=>p.record_status==="verified");
  $("humanProfiles").textContent=verified.filter(p=>subjectOf(p)==="human").length;
  $("animalProfiles").textContent=verified.filter(p=>subjectOf(p)==="animal").length;
- const found=people.filter(p=>(status==="all"||p.record_status==="verified")&&(subject==="all"||subjectOf(p)===subject)&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||[p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,p.archive_id,...(p.name_variants||[])].filter(Boolean).join(" ").toLocaleLowerCase().includes(q)));
+ const found=people.filter(p=>(status==="all"||p.record_status==="verified")&&(subject==="all"||subjectOf(p)===subject)&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||normalizeSearch(searchableRecord(p)).includes(q)));
  $("peopleResults").innerHTML=found.length?found.map(p=>{
   const animal=subjectOf(p)==="animal";
   const image=p.image&&p.image.rights_status==="cleared"&&p.image.path?'<img loading="lazy" src="'+esc(p.image.path)+'" alt="'+esc(p.image.alt||("Archival image of "+(p.display_name||p.name_original)))+'">':"";
@@ -200,11 +202,12 @@ function renderPeople(){
 function showRecord(index){const p=people[index];if(!p)return;const fields=[["Name",p.display_name||p.name_original],["Name variants",(p.name_variants||[]).join(" · ")],["Conflict",p.conflict],["Countries",(p.country_associations||[]).join(" · ")],["Record status",p.record_status],["Service number",p.service_number],["Rank",p.rank],["Unit or formation",p.unit_or_formation],["Service summary",p.service_summary],["Archive ID",p.archive_id]];$("dialogTitle").textContent=p.display_name||p.name_original||"Unnamed record";$("dialogBody").innerHTML='<div class="detail-list">'+fields.filter(x=>x[1]).map(([k,v])=>'<div class="detail-item"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("")+'</div><div class="dialog-note">Only information present in the published archive record is displayed. Missing details have not been inferred. Consult original collections before drawing conclusions.</div>';const d=$("profileDialog");if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","")}
 function renderSources(){
  $("sourceCount").textContent=sources.length;
- const q=$("sourceQuery").value.trim().toLocaleLowerCase(),war=$("sourceWar").value;
- const found=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||[s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note].join(" ").toLocaleLowerCase().includes(q)));
+ const q=normalizeSearch($("sourceQuery").value),war=$("sourceWar").value;
+ const found=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||normalizeSearch([s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note,s.access].join(" ")).includes(q)));
  $("sourceResults").innerHTML=found.length?found.map(s=>{
   const countries=(s.country_scope||[]).join(", "),conflicts=(s.conflicts||[]).join(" · ");
-  return '<article class="source-card"><div class="source-symbol" aria-hidden="true">✧</div><span class="tag">'+esc(conflicts||"Historical collection")+'</span><h3>'+esc(s.name||"Research collection")+'</h3><p class="source-meta">'+esc(countries)+" · "+esc(s.id||"")+'</p><p><strong>Collection scope:</strong> '+esc(s.coverage_note||"Consult the institution's catalogue for details.")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check the holding institution.")+'</p><span class="source-meta source-local-note">Source details catalogued in the CICAN archive</span></article>';
+  const url=safeUrl(s.url);const link=url!=="#"?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="Open original source: '+esc(s.name||"research collection")+'">Open original collection ↗</a>':'<span class="source-meta">Original collection link not supplied</span>';
+  return '<article class="source-card"><div class="source-symbol" aria-hidden="true">✧</div><span class="tag">'+esc(conflicts||"Historical collection")+'</span><h3>'+esc(s.name||"Research collection")+'</h3><p class="source-meta">'+esc(countries)+" · "+esc(s.id||"")+'</p><p><strong>Collection scope:</strong> '+esc(s.coverage_note||"Consult the institution's catalogue for details.")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check the holding institution.")+'</p>'+link+'</article>';
  }).join(""):'<div class="empty">No matching collection found. Try a broader search.</div>';
 }
 async function init(){
@@ -223,11 +226,14 @@ async function init(){
  }
 }
 $("personSearch").addEventListener("click",renderPeople);$("peopleResults").addEventListener("click",e=>{const b=e.target.closest("[data-record-index]");if(b)showRecord(Number(b.dataset.recordIndex))});$("dialogClose").addEventListener("click",()=>$("profileDialog").close());$("profileDialog").addEventListener("click",e=>{if(e.target===$("profileDialog"))$("profileDialog").close()});
-$("personQuery").addEventListener("keydown",e=>{if(e.key==="Enter")renderPeople()});
+$("personQuery").addEventListener("input",renderPeople);
+$("personQuery").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();renderPeople()}});
 ["warFilter","countryFilter","statusFilter","subjectFilter"].forEach(id=>$(id).addEventListener("change",renderPeople));
 $("sourceQuery").addEventListener("input",renderSources);$("sourceWar").addEventListener("change",renderSources);
 $("menuToggle").addEventListener("click",()=>{const nav=$("primaryNav"),open=nav.classList.toggle("open");$("menuToggle").setAttribute("aria-expanded",String(open));$("menuToggle").textContent=open?"CLOSE":"MENU"});
-$("primaryNav").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{$("primaryNav").classList.remove("open");$("menuToggle").setAttribute("aria-expanded","false");$("menuToggle").textContent="MENU"}));
+function closeMenu(){$("primaryNav").classList.remove("open");$("menuToggle").setAttribute("aria-expanded","false");$("menuToggle").textContent="MENU"}
+$("primaryNav").querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
 init();
 </script>
 </body>
