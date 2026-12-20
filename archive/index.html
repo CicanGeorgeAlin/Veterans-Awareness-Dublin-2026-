@@ -1,52 +1,94 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#000000">
-<title>Global Veterans Archive | Veteran Awareness Dublin 2026</title>
-<meta name="description" content="Search the evidence-first Global Veterans Archive research index for World War I and World War II veterans.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="robots" content="index,follow">
+<title>Search the Global Veterans Archive | CICAN</title>
+<meta name="description" content="Explore verified WWI and WWII veteran profiles and a curated directory of national and international military archives. Evidence-first research by CICAN.">
 <link rel="canonical" href="https://cicangeorgealin.github.io/Veterans-Awareness-Dublin-2026-/archive/">
 <style>
-:root{color-scheme:dark;--bg:#000;--panel:#101010;--line:#292929;--muted:#a2a2a2;--white:#fff}
-*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-header{padding:22px 0;border-bottom:1px solid var(--line)}.top{display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700}.back{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;opacity:.72}
-.hero{padding:clamp(70px,12vw,145px) 0 70px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(46px,9vw,100px);font-weight:500;letter-spacing:-3px;line-height:.92;max-width:950px;margin:22px 0}.lead{max-width:720px;color:#c9c9c9;line-height:1.75;font-size:17px}
-.search-panel{margin:35px 0 24px;padding:22px;border:1px solid var(--line);background:var(--panel)}.searchrow{display:flex;gap:10px}.searchrow input{flex:1;min-width:0;background:#050505;color:#fff;border:1px solid #444;padding:17px 16px;font-size:16px;border-radius:0}.searchrow button{background:#fff;color:#000;border:0;padding:0 23px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.filters{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.filters select{background:#080808;color:#fff;border:1px solid #444;padding:11px;min-width:150px}
-.notice{border-left:2px solid #aaa;padding:14px 17px;color:#c6c6c6;font-size:13px;line-height:1.65;margin:24px 0 0}.section{padding:65px 0;border-top:1px solid var(--line)}h2{font-size:clamp(30px,5vw,54px);font-weight:500;letter-spacing:-1.5px;margin:0 0 18px}.muted{color:var(--muted);line-height:1.7}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}.stat{border:1px solid var(--line);padding:18px}.stat strong{display:block;font-size:32px;font-weight:500}.stat span{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
-.results{display:grid;gap:10px;margin-top:18px}.result{padding:17px;border:1px solid var(--line);background:#090909}.result h3{margin:0 0 8px;font-size:18px;font-weight:600}.result p{margin:5px 0;color:#bcbcbc;font-size:13px;line-height:1.6}.result a{font-size:12px;text-underline-offset:3px}.empty{padding:22px;border:1px dashed #444;color:#bbb;line-height:1.7}
-.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.source{border:1px solid var(--line);padding:18px;background:#090909}.source h3{font-size:16px;line-height:1.35;margin:0 0 9px}.source p{font-size:12px;line-height:1.65;color:#bbb}.source a{font-size:11px;letter-spacing:1px;text-transform:uppercase}
-footer{padding:35px 0 55px;border-top:1px solid var(--line);color:#888;font-size:11px;line-height:1.8}
-@media(max-width:650px){.searchrow{display:grid}.searchrow button{padding:15px}.stats{grid-template-columns:1fr}.source-grid{grid-template-columns:1fr}.top{align-items:flex-start}}
+:root{color-scheme:dark;--bg:#080808;--panel:#111;--line:#2b2b2b;--muted:#a3a3a3;--white:#f5f4f0;--gold:#d8c49a}
+*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{width:min(1200px,calc(100% - 40px));margin:auto}
+header{height:70px;border-bottom:1px solid #252525;display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;text-decoration:none}.back{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;color:#aaa}
+.hero{padding:90px 0 52px}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font-size:clamp(48px,8vw,100px);font-weight:500;letter-spacing:-.075em;line-height:.9;margin:20px 0;max-width:980px}.hero h1 span{color:#999}.lead{max-width:760px;color:#c1c1bc;line-height:1.75;font-size:17px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:36px 0 0}.metric{border:1px solid var(--line);padding:18px}.metric strong{font-size:30px;font-weight:500;display:block}.metric span{font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:#999}
+.searchbox{background:#eeeae1;color:#151515;padding:clamp(20px,4vw,40px);margin:22px 0 0}.searchbox .eyebrow{color:#675b43}.searchbox h2{font-size:clamp(30px,4vw,48px);font-weight:500;letter-spacing:-.05em;margin:12px 0}.searchbox p{color:#5d5a53;line-height:1.65;font-size:13px}.searchrow{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:22px}.searchrow input{min-width:0;background:#fff;border:1px solid #aaa;color:#111;padding:17px;font-size:16px}.searchrow button{border:1px solid #111;background:#111;color:#fff;padding:0 25px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:9px}.filters select{min-width:0;background:#fff;border:1px solid #aaa;color:#111;padding:13px;font-size:13px}.search-help{font-size:11px!important;color:#666!important}
+.section{padding:64px 0;border-top:1px solid #292929}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:25px}.section h2{font-size:clamp(32px,5vw,58px);font-weight:500;letter-spacing:-.06em;margin:8px 0}.section-intro{max-width:530px;color:#aaa;font-size:13px;line-height:1.7}.status{border:1px solid #554b39;background:#17140f;padding:17px 19px;color:#d0c4ae;font-size:12px;line-height:1.7;margin:20px 0}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.profile,.source{background:#101010;border:1px solid #292929;padding:20px}.profile h3,.source h3{font-size:19px;font-weight:600;line-height:1.35;margin:0 0 10px}.profile p,.source p{font-size:12px;line-height:1.7;color:#b8b8b2;margin:7px 0}.profile img{width:100%;max-height:300px;object-fit:contain;margin:0 0 18px;background:#080808}.tag{display:inline-block;border:1px solid #555;padding:5px 8px;font-size:9px;letter-spacing:1px;text-transform:uppercase;color:#ddd;margin:0 5px 6px 0}.source a{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;text-underline-offset:4px}.empty{padding:24px;border:1px dashed #555;color:#bbb;line-height:1.75;font-size:13px;grid-column:1/-1}.source-tools{display:grid;grid-template-columns:1fr auto;gap:8px;margin:22px 0}.source-tools input,.source-tools select{background:#111;border:1px solid #444;color:#fff;padding:14px;font-size:14px;min-width:0}.source-tools select{min-width:180px}.source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.source-meta{color:#999!important;font-size:10px!important;letter-spacing:.5px}.source-note{color:#aaa;font-size:12px;line-height:1.7;margin-top:24px}
+footer{padding:35px 0 55px;border-top:1px solid #292929;color:#888;font-size:11px;line-height:1.9}.footerline{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:720px){.metrics{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-intro{margin-top:14px}.results,.source-grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.source-tools{grid-template-columns:1fr}.source-tools select{min-width:0}}
+@media(max-width:500px){.wrap{width:calc(100% - 30px)}.hero{padding:65px 0 40px}.searchrow{grid-template-columns:1fr}.searchrow button{padding:15px}.metrics{gap:7px}.metric{padding:13px}.metric strong{font-size:25px}.section{padding:48px 0}}
 </style>
 </head>
 <body>
-<header><div class="wrap top"><div class="brand">Veteran Awareness Dublin 2026</div><a class="back" href="../">← Return to memorial</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="../">CICAN · VETERANS AWARENESS DUBLIN 2026</a><a class="back" href="../">← Memorial home</a></div></header>
 <main class="wrap">
 <section class="hero">
-<p class="eyebrow">A worldwide research mission · 1914–1945</p>
-<h1>Global Veterans Archive.</h1>
-<p class="lead">A growing, evidence-first index dedicated to the people who served during the First and Second World Wars. Search names, explore original archives and follow the evidence back to its source.</p>
-<div class="search-panel" role="search">
-<div class="searchrow"><input id="q" type="search" placeholder="Search a veteran's name, service number or unit…" aria-label="Search veteran records"><button id="search" type="button">Search</button></div>
-<div class="filters"><select id="conflict" aria-label="Filter by war"><option value="">Both world wars</option><option value="WWI">World War I</option><option value="WWII">World War II</option></select><select id="country" aria-label="Filter by country"><option value="">All countries</option></select></div>
-<p class="notice">Research integrity notice: the public individual-record dataset is being built and verified. No person is invented to make the archive look populated. Until verified records are published, use the official source directory below to begin your family research.</p>
+<p class="eyebrow">Global research project · 1914—1945</p>
+<h1>Global Veterans <span>Archive.</span></h1>
+<p class="lead">A worldwide research initiative to identify, document and remember the people who served in the First and Second World Wars. Search verified profiles when available, or explore the original archives and collections behind the research.</p>
+<div class="metrics"><div class="metric"><strong id="profiles">0</strong><span>Verified public profiles</span></div><div class="metric"><strong id="sources">—</strong><span>Research collections</span></div><div class="metric"><strong>2</strong><span>World wars</span></div><div class="metric"><strong>1914–1945</strong><span>Core period</span></div></div>
+<div class="searchbox" role="search"><p class="eyebrow">Individual records</p><h2>Search for a name.</h2><p>Search only the verified individual profiles currently published in this archive. Try original spellings, alternate spellings, service numbers or unit names.</p>
+<div class="searchrow"><input id="personQuery" type="search" autocomplete="off" placeholder="Veteran name, service number, unit…" aria-label="Search verified veteran profiles"><button id="personSearch" type="button">Search</button></div>
+<div class="filters"><select id="warFilter" aria-label="Filter by conflict"><option value="">All conflicts</option><option value="WWI">World War I</option><option value="WWII">World War II</option></select><select id="countryFilter" aria-label="Filter by country"><option value="">All countries</option></select><select id="statusFilter" aria-label="Filter by record status"><option value="verified">Verified profiles only</option><option value="all">All published records</option></select></div>
+<p class="search-help" id="searchSummary" aria-live="polite">Loading archive data…</p>
 </div>
-<div class="stats"><div class="stat"><strong id="recordCount">0</strong><span>Published verified profiles</span></div><div class="stat"><strong id="sourceCount">0</strong><span>Research sources catalogued</span></div><div class="stat"><strong>2</strong><span>World wars covered</span></div></div>
 </section>
-<section class="section" id="results-section"><p class="eyebrow">Search results</p><h2>Find a name.</h2><p class="muted" id="resultSummary">The archive currently contains no published individual profiles. Search the source directory to find the original records and research collections.</p><div class="results" id="results"><div class="empty">No individual profiles have been published yet. This is intentional: every profile must be supported by traceable evidence before publication.</div></div></section>
-<section class="section"><p class="eyebrow">Research directory</p><h2>Start with the archives.</h2><p class="muted">These are initial research entry points, not a complete list of worldwide collections. Each source has a defined population and known limitations. A casualty database, prisoner register or enlistment index must never be mistaken for a complete list of veterans.</p><div class="notice"><strong>Country research guide:</strong> <a href="romania/">Romanian military records — how to trace a WWI or WWII relative ↗</a></div><div class="source-grid" id="sources"></div></section>
+<section class="section" id="people"><div class="section-head"><div><p class="eyebrow">The people</p><h2>Names must be earned by evidence.</h2></div><p class="section-intro">This archive will not fill its pages with guesses. A name is published only when identity and the relevant service claim are supported by traceable records. Search results do not represent everyone who served.</p></div><div class="status" id="integrityNotice">The public individual-record dataset is being established. No unverified person is presented as a veteran.</div><div class="results" id="peopleResults"><div class="empty">Preparing the verified-record index…</div></div></section>
+<section class="section" id="sources"><div class="section-head"><div><p class="eyebrow">Original evidence</p><h2>Explore the archives.</h2></div><p class="section-intro">A curated directory of national and international research collections. Each collection has its own population, access conditions and gaps. A casualty register, POW list or memorial is not a complete roll of all who served.</p></div>
+<div class="source-tools"><input id="sourceQuery" type="search" placeholder="Filter sources by institution, country or topic…" aria-label="Filter research sources"><select id="sourceWar"><option value="">All conflicts</option><option value="WWI">World War I</option><option value="WWII">World War II</option></select></div>
+<div class="source-grid" id="sourceResults"><div class="empty">Loading source catalogue…</div></div>
+<p class="source-note">Collection inclusion means that a source has been identified for research. It does not mean every item has been assessed, digitised, indexed, or cleared for reuse. Always consult the holding institution's current terms.</p>
+<p class="source-note"><a href="romania/">Romania research guide: how to trace a WWI or WWII relative ↗</a></p>
+</section>
+<section class="section"><p class="eyebrow">The archive promise</p><h2>Remember. Verify. Preserve.</h2><p class="section-intro">Service histories, wartime captivity, casualties, missing persons, resistance, civilian internment and other experiences will be classified distinctly. Conflicting evidence and uncertainty will remain visible. Images will appear only when their origin, rights and privacy conditions have been checked.</p></section>
 </main>
-<footer><div class="wrap">CICAN GEORGE ALIN · Dublin, Ireland<br>Veteran Awareness Dublin 2026 · Coloring for World Peace 🕊️<br>Every record must retain its source, identity evidence and image-rights status.</div></footer>
+<footer><div class="wrap footerline"><div><strong>CICAN GEORGE ALIN</strong><br>Founder · Veteran Awareness Dublin 2026 · Dublin, Ireland</div><div><a href="../">Memorial home</a> · <a href="romania/">Romania guide</a> · <a href="mailto:cican.george@gmail.com">Contact</a><br>Coloring for World Peace 🕊️</div></div></footer>
 <script>
 "use strict";
-const $=id=>document.getElementById(id);let records=[],sources=[];
-function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function renderSources(){ $("sourceCount").textContent=sources.length;const countries=[...new Set(sources.flatMap(s=>s.country_scope||[]))].sort();$("country").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option>'+esc(c)+'</option>').join("");$("sources").innerHTML=sources.map(s=>'<article class="source"><h3>'+esc(s.name)+'</h3><p><b>Coverage:</b> '+esc(s.coverage_note)+'</p><p><b>Limitations:</b> '+esc((s.limitations||[]).join(" "))+'</p><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Visit original source ↗</a></article>').join("")}
-function search(){const q=$("q").value.trim().toLocaleLowerCase(),war=$("conflict").value,country=$("country").value;const found=records.filter(r=>r.record_status==="verified"&&(!war||r.conflict===war)&&(!country||(r.country_associations||[]).includes(country))&&(!q||[r.display_name,r.name_original,r.service_number,r.rank,r.unit_or_formation,...(r.name_variants||[])].filter(Boolean).join(" ").toLocaleLowerCase().includes(q)));$("results").innerHTML=found.length?found.map(r=>'<article class="result"><h3>'+esc(r.display_name)+'</h3><p>'+esc(r.conflict)+' · '+esc((r.country_associations||[]).join(", "))+'</p><p>'+esc(r.service_summary||"No public summary supplied.")+'</p><p>Archive ID: '+esc(r.archive_id)+'</p></article>').join(""):'<div class="empty">No verified profile matches this search in the current CICAN dataset. This does not mean the person did not serve. Try the original national archives listed below, including name variants and service numbers.</div>';$("resultSummary").textContent=found.length+" verified profile(s) found in this CICAN dataset."}
-async function init(){try{const [r,s]=await Promise.all([fetch("records.json"),fetch("sources.json")]);if(!r.ok||!s.ok)throw Error("Archive data could not be loaded.");const rd=await r.json(),sd=await s.json();records=rd.records||[];sources=sd.sources||[];$("recordCount").textContent=records.filter(x=>x.record_status==="verified").length;renderSources();search()}catch(e){$("results").innerHTML='<div class="empty">The archive data could not be loaded. Please use the source links once the directory becomes available.</div>';console.error(e)}}
-$("search").addEventListener("click",search);$("q").addEventListener("keydown",e=>{if(e.key==="Enter")search()});$("conflict").addEventListener("change",search);$("country").addEventListener("change",search);init();
+const $=id=>document.getElementById(id);
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let people=[],sources=[];
+function sourceUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+function renderPeople(){
+ const q=$("personQuery").value.trim().toLocaleLowerCase(),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value;
+ const found=people.filter(p=>(status==="all"||p.record_status==="verified")&&(!war||p.conflict===war)&&(!country||(p.country_associations||[]).includes(country))&&(!q||[p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,...(p.name_variants||[])].filter(Boolean).join(" ").toLocaleLowerCase().includes(q)));
+ $("profiles").textContent=people.filter(p=>p.record_status==="verified").length;
+ $("peopleResults").innerHTML=found.length?found.map(p=>{
+ const img=p.image&&p.image.rights_status==="cleared"&&p.image.path?'<img loading="lazy" src="'+esc(p.image.path)+'" alt="'+esc(p.image.alt||("Archival image of "+p.display_name))+'">':"";
+ return '<article class="profile">'+img+'<span class="tag">'+esc(p.conflict||"Conflict not specified")+'</span><span class="tag">'+esc(p.record_status||"Status unconfirmed")+'</span><h3>'+esc(p.display_name||p.name_original)+'</h3><p>'+esc((p.country_associations||[]).join(" · "))+'</p><p>'+esc(p.service_summary||"No public summary supplied.")+'</p><p class="source-meta">Archive ID: '+esc(p.archive_id||"Not assigned")+'</p></article>'
+ }).join(""):'<div class="empty">No matching verified profile is currently published. This does not mean the person did not serve. Search the original national archives below, including spelling variants and service numbers. The public dataset is currently being built from individual records, not invented entries.</div>';
+ $("searchSummary").textContent=found.length+" matching profile(s) shown · "+people.filter(p=>p.record_status==="verified").length+" verified profile(s) published in total.";
+}
+function renderSources(){
+ $("sources").textContent=sources.length;
+ const q=$("sourceQuery").value.trim().toLocaleLowerCase(),war=$("sourceWar").value;
+ const list=sources.filter(s=>(!war||(s.conflicts||[]).includes(war))&&(!q||[s.name,s.id,...(s.country_scope||[]),...(s.population||[]),s.coverage_note].join(" ").toLocaleLowerCase().includes(q)));
+ $("sourceResults").innerHTML=list.length?list.map(s=>{
+ const countries=(s.country_scope||[]).join(", "),conflicts=(s.conflicts||[]).join(" · ");
+ return '<article class="source"><span class="tag">'+esc(conflicts||"Historical collection")+'</span><h3>'+esc(s.name)+'</h3><p class="source-meta">'+esc(countries)+' · '+esc(s.id)+'</p><p><strong>What it covers:</strong> '+esc(s.coverage_note||"See the holding institution's catalogue for scope.")+'</p><p><strong>Access:</strong> '+esc(s.access||"Check institution")+'</p><p><strong>Limitations:</strong> '+esc((s.limitations||[]).join(" "))+'</p><a href="'+esc(sourceUrl(s.url))+'" target="_blank" rel="noopener noreferrer">Visit original institution ↗</a></article>'
+ }).join(""):'<div class="empty">No source matches those filters. Try a broader search.</div>';
+}
+async function init(){
+ try{
+  const [pr,sr]=await Promise.all([fetch("records.json"),fetch("sources.json")]);
+  if(!pr.ok||!sr.ok)throw Error("One or more archive data files could not be loaded.");
+  const pd=await pr.json(),sd=await sr.json();
+  people=Array.isArray(pd.records)?pd.records:[];sources=Array.isArray(sd.sources)?sd.sources:[];
+  const countries=[...new Set(people.flatMap(p=>p.country_associations||[]))].sort();
+  $("countryFilter").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("");
+  renderPeople();renderSources();
+  $("integrityNotice").textContent=people.filter(p=>p.record_status==="verified").length+" verified individual profiles are currently published. "+sources.length+" research collections are catalogued for ongoing assessment. The source catalogue is not a count of veterans.";
+ }catch(error){
+  $("peopleResults").innerHTML='<div class="empty">The archive data could not be loaded. Please try again later. No results are being fabricated.</div>';
+  $("sourceResults").innerHTML='<div class="empty">The source directory could not be loaded. Please try again later.</div>';
+  $("searchSummary").textContent="Archive data unavailable.";
+  console.error(error);
+ }
+}
+$("personSearch").addEventListener("click",renderPeople);
+$("personQuery").addEventListener("keydown",e=>{if(e.key==="Enter")renderPeople()});
+["warFilter","countryFilter","statusFilter"].forEach(id=>$(id).addEventListener("change",renderPeople));
+$("sourceQuery").addEventListener("input",renderSources);$("sourceWar").addEventListener("change",renderSources);
+init();
 </script>
 </body></html>
