@@ -54,8 +54,7 @@ for (const file of files) {
     const prefix = letter === "OTHER" ? "OTHER" : (normalizedSurname.length >= 2 ? normalizedSurname.slice(0, 2).toUpperCase() : letter + "_");
 
     (letters[letter] ||= { count: 0, subgroups: {} }).count++;
-    (letters[letter].subgroups[prefix] ||= { count: 0, surnames: new Set() }).count++;
-    if (surname) letters[letter].subgroups[prefix].surnames.add(surname);
+    (letters[letter].subgroups[prefix] ||= { count: 0 }).count++;
 
     const shard = `surname-data-2/${prefix}.json`;
     const full = { ...record, shard };
@@ -116,7 +115,7 @@ for (const [letter, value] of Object.entries(letters).sort(([a], [b]) => a.local
   letterManifest[letter] = {
     count: value.count,
     subgroups: Object.fromEntries(Object.entries(value.subgroups).sort(([a], [b]) => a.localeCompare(b)).map(([prefix, group]) => [prefix, {
-      count: group.count, file: `surname-data-2/${prefix}.json`, surnames: [...group.surnames].sort((a,b)=>a.localeCompare(b))
+      count: group.count, file: `surname-data-2/${prefix}.json`
     }]))
   };
 }
@@ -129,7 +128,6 @@ const searchIndex = {
   token_prefix_length: 3,
   shard_count: Object.keys(tokenManifest).length,
   token_shards: tokenManifest,
-  record_lookup: Object.fromEntries(compactRecords.map(p => [p.archive_id, p.shard])),
   countries: [...new Set(compactRecords.flatMap(p => p.country_associations || []))].sort(),
   subject_counts: {
     human: compactRecords.filter(p => p.subject_type === "human").length,
@@ -140,4 +138,5 @@ const searchIndex = {
 };
 await writeFile(new URL("surname-index.json", root), JSON.stringify(surnameIndex, null, 2) + "\n");
 await writeFile(new URL("search-index.json", root), JSON.stringify(searchIndex, null, 2) + "\n");
+await writeFile(new URL("record-lookup.json", root), JSON.stringify(Object.fromEntries(compactRecords.map(p => [p.archive_id, p.shard]))) + "\n");
 console.log(`Built ${compactRecords.length} records into ${Object.keys(tokenManifest).length} search shards and ${fullGroups.size} two-letter surname shards.`);
