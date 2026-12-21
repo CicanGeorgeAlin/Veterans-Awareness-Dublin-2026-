@@ -2,19 +2,18 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://cicangeorgealin.github.io/Veterans-Awareness-Dublin-2026-/archive/schema/veteran-record.schema.json",
   "title": "CICAN Global Veterans Archive record",
-  "description": "Evidence-first profile for a person documented as having served in World War I or World War II. Unknown values must remain null or omitted.",
+  "description": "Canonical, backward-compatible historical veteran record. Preserve the source's exact name separately from the archive's display form. Unknown facts remain null or omitted; source-index entries are not represented as fully verified biographies.",
   "type": "object",
   "required": [
     "archive_id",
     "display_name",
     "conflict",
-    "record_status",
-    "sources"
+    "record_status"
   ],
   "properties": {
     "archive_id": {
       "type": "string",
-      "pattern": "^CVA-(WWI|WWII)-[A-Z0-9-]+$"
+      "pattern": "^(?:CVA|CICAN)-(?:WWI|WWII)-[A-Z0-9-]+$"
     },
     "display_name": {
       "type": "string",
@@ -223,7 +222,6 @@
     },
     "sources": {
       "type": "array",
-      "minItems": 1,
       "items": {
         "type": "object",
         "required": [
@@ -277,8 +275,10 @@
         "probable",
         "unverified",
         "conflicted",
-        "rejected"
-      ]
+        "rejected",
+        "source_index"
+      ],
+      "description": "source_index means a published institutional index entry was transcribed; it is not equivalent to independent verification of a full service file."
     },
     "verification_notes": {
       "type": [
@@ -300,6 +300,149 @@
       ]
     },
     "public_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "given_names": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Given and middle names as reliably identified; do not infer from name order."
+    },
+    "family_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Family name/surname only when identified by the source or a reliable naming convention."
+    },
+    "name_order": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "given-family",
+        "family-given",
+        "patronymic-or-other",
+        "unknown",
+        null
+      ]
+    },
+    "name_script": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Original writing system or script, e.g. Latin, Cyrillic, Arabic, Greek, Hebrew, Han."
+    },
+    "transliterations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "value",
+          "system"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "system": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "name_notes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Evidence-based notes on naming order, diacritics, transliteration or uncertainty."
+    },
+    "source_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "url"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "institution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "licence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "access_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "attribution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_note": {
       "type": [
         "string",
         "null"
