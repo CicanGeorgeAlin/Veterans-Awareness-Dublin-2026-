@@ -82,6 +82,7 @@ for (const file of files) {
       record_status: record.record_status,
       subject_type: record.subject_type || "unknown",
       service_summary: record.service_summary || "",
+      source_references: (record.source_references || record.sources || []).map(source => ({ source_id: source.source_id || "", institution: source.institution || "", title: source.title || "", record_reference: source.record_reference || "" })),
       shard
     };
     compactRecords.push(compact);
