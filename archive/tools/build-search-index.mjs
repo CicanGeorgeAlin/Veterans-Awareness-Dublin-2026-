@@ -27,7 +27,7 @@ for (const [input, expected] of normalizationFixtures) {
 const tokensFor = record => {
   const values = [record.display_name, record.name_original, record.given_names,
     record.family_name, record.surname, record.service_number, record.rank,
-    record.unit_or_formation, record.service_summary, record.archive_id,
+    record.unit_or_formation, record.service_summary, ...(record.archive_id ? [record.archive_id.split("-").at(-1)] : []),
     ...(record.name_variants || []), ...(record.aliases || []),
     ...(record.alternative_names || []),
     ...(record.transliterations || []).map(x => typeof x === "string" ? x : x.value),
