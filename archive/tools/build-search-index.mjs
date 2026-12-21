@@ -3,32 +3,27 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 const root = new URL("../", import.meta.url);
 const dataDir = new URL("../surname-data/", import.meta.url);
 const searchDir = new URL("../search-data/", import.meta.url);
-const files = (await readdir(dataDir)).filter(name => /^(?:[A-Z]|OTHER)\.json$/.test(name)).sort();
-const records = [];
+const surnameDir = new URL("../surname-data-2/", import.meta.url);
+const files = (await readdir(dataDir)).filter(name => /^[A-Z]\.json$/.test(name)).sort();
+const compactRecords = [];
+const fullGroups = new Map();
 const seen = new Set();
 const letters = {};
 const tokenShards = new Map();
 
-const normalize = value => String(value ?? "")
-  .normalize("NFKD")
-  .replace(/[\u0300-\u036f]/g, "")
-  .toLocaleLowerCase()
-  .replace(/[’']/g, " ")
-  .replace(/[-‐‑‒–—]/g, " ")
-  .replace(/[^\p{L}\p{N}]+/gu, " ")
-  .trim()
-  .replace(/\s+/g, " ");
+const normalize = value => String(value ?? "").normalize("NFKD")
+  .replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase()
+  .replace(/[’']/g, " ").replace(/[-‐‑‒–—]/g, " ")
+  .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
 
 const tokensFor = record => {
-  const values = [
-    record.display_name, record.name_original, record.given_names,
-    record.family_name, record.surname, record.service_number,
-    record.rank, record.unit_or_formation, record.service_summary,
-    record.archive_id, ...(record.name_variants || []),
-    ...(record.aliases || []), ...(record.alternative_names || []),
+  const values = [record.display_name, record.name_original, record.given_names,
+    record.family_name, record.surname, record.service_number, record.rank,
+    record.unit_or_formation, record.service_summary, record.archive_id,
+    ...(record.name_variants || []), ...(record.aliases || []),
+    ...(record.alternative_names || []),
     ...(record.transliterations || []).map(x => typeof x === "string" ? x : x.value),
-    ...(record.service_branch || []), ...(record.country_associations || [])
-  ];
+    ...(record.service_branch || []), ...(record.country_associations || [])];
   return [...new Set(values.flatMap(value => normalize(value).split(" ").filter(Boolean)))];
 };
 
@@ -42,13 +37,22 @@ for (const file of files) {
     if (!record.record_status) throw new Error(`${record.archive_id}: missing record status`);
     if (!Array.isArray(record.source_references) && !Array.isArray(record.sources)) throw new Error(`${record.archive_id}: missing source references`);
     seen.add(record.archive_id);
+
     const surname = String(record.family_name || record.surname || record.last_name || "");
-    const initial = normalize(surname).slice(0, 1).toUpperCase();
+    const normalizedSurname = normalize(surname).replace(/ /g, "");
+    const initial = normalizedSurname.slice(0, 1).toUpperCase();
     const letter = /^[A-Z]$/.test(initial) ? initial : "OTHER";
-    (letters[letter] ||= { count: 0, file: `surname-data/${letter}.json`, surnames: new Set() });
-    letters[letter].count++;
-    if (surname) letters[letter].surnames.add(surname);
-    const fullShard = file;
+    const prefix = letter === "OTHER" ? "OTHER" : (normalizedSurname.length >= 2 ? normalizedSurname.slice(0, 2).toUpperCase() : letter + "_");
+
+    (letters[letter] ||= { count: 0, subgroups: {} }).count++;
+    (letters[letter].subgroups[prefix] ||= { count: 0, surnames: new Set() }).count++;
+    if (surname) letters[letter].subgroups[prefix].surnames.add(surname);
+
+    const shard = `surname-data-2/${prefix}.json`;
+    const full = { ...record, shard };
+    if (!fullGroups.has(prefix)) fullGroups.set(prefix, []);
+    fullGroups.get(prefix).push(full);
+
     const compact = {
       archive_id: record.archive_id,
       display_name: record.display_name || record.name_original || "",
@@ -70,53 +74,60 @@ for (const file of files) {
       record_status: record.record_status,
       subject_type: record.subject_type || "human",
       service_summary: record.service_summary || "",
-      shard: fullShard
+      shard
     };
-    records.push(compact);
+    compactRecords.push(compact);
     for (const token of tokensFor(record)) {
-      const prefix = token.slice(0, Math.min(3, token.length));
-      if (!prefix) continue;
-      if (!tokenShards.has(prefix)) tokenShards.set(prefix, new Map());
-      tokenShards.get(prefix).set(record.archive_id, compact);
+      const prefixKey = token.slice(0, Math.min(3, token.length));
+      if (!prefixKey) continue;
+      if (!tokenShards.has(prefixKey)) tokenShards.set(prefixKey, new Map());
+      tokenShards.get(prefixKey).set(record.archive_id, compact);
     }
   }
 }
 
 await mkdir(searchDir, { recursive: true });
-const oldSearchFiles = (await readdir(searchDir)).filter(name => /^[a-z0-9_-]+\.json$/.test(name));
-for (const name of oldSearchFiles) {
-  const { unlink } = await import("node:fs/promises");
-  await unlink(new URL(name, searchDir));
-}
-const shardManifest = {};
+await mkdir(surnameDir, { recursive: true });
+for (const name of await readdir(searchDir)) if (/^[a-z0-9_-]+\.json$/.test(name)) await (await import("node:fs/promises")).unlink(new URL(name, searchDir));
+for (const name of await readdir(surnameDir)) if (/^[A-Z_]+\.json$/.test(name)) await (await import("node:fs/promises")).unlink(new URL(name, surnameDir));
+
+const tokenManifest = {};
 for (const [prefix, docs] of [...tokenShards].sort(([a], [b]) => a.localeCompare(b))) {
   const name = `${prefix}.json`;
   const values = [...docs.values()];
   await writeFile(new URL(name, searchDir), JSON.stringify({ prefix, count: values.length, records: values }) + "\n");
-  shardManifest[prefix] = { file: `search-data/${name}`, count: values.length };
+  tokenManifest[prefix] = { file: `search-data/${name}`, count: values.length };
+}
+for (const [prefix, records] of fullGroups) {
+  await writeFile(new URL(`${prefix}.json`, surnameDir), JSON.stringify({ prefix, count: records.length, records }, null, 2) + "\n");
 }
 
-const surnameIndex = {
-  schema_version: 2,
-  record_count: records.length,
-  generated_from: "surname-data/*.json",
-  letters: Object.fromEntries(Object.entries(letters).sort(([a], [b]) => a.localeCompare(b)).map(([letter, value]) => [letter, {
-    count: value.count, file: value.file, surnames: [...value.surnames].sort((a, b) => a.localeCompare(b))
-  }]))
-};
+const letterManifest = {};
+for (const [letter, value] of Object.entries(letters).sort(([a], [b]) => a.localeCompare(b))) {
+  letterManifest[letter] = {
+    count: value.count,
+    subgroups: Object.fromEntries(Object.entries(value.subgroups).sort(([a], [b]) => a.localeCompare(b)).map(([prefix, group]) => [prefix, {
+      count: group.count, file: `surname-data-2/${prefix}.json`, surnames: [...group.surnames].sort((a,b)=>a.localeCompare(b))
+    }]))
+  };
+}
+const surnameIndex = { schema_version: 2, record_count: compactRecords.length, generated_from: "surname-data/*.json", letters: letterManifest };
 const searchIndex = {
   schema_version: 2,
   generated_from: "surname-data/*.json",
-  record_count: records.length,
+  record_count: compactRecords.length,
   strategy: "static-token-prefix-shards",
   token_prefix_length: 3,
-  shard_count: Object.keys(shardManifest).length,
-  countries: [...new Set(records.flatMap(p => p.country_associations || []))].sort(),
-  subject_counts: { human: records.filter(p => !/animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length, animal: records.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length },
-  token_shards: shardManifest,
-  record_lookup: Object.fromEntries(records.map(p => [p.archive_id, p.shard])),
-  description: "Searchable name and service fields are split into small token-prefix shards. The browser fetches only shards relevant to the entered query. Full evidence remains in surname-data letter files."
+  shard_count: Object.keys(tokenManifest).length,
+  token_shards: tokenManifest,
+  record_lookup: Object.fromEntries(compactRecords.map(p => [p.archive_id, p.shard])),
+  countries: [...new Set(compactRecords.flatMap(p => p.country_associations || []))].sort(),
+  subject_counts: {
+    human: compactRecords.filter(p => !/animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length,
+    animal: compactRecords.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length
+  },
+  description: "Searchable name and service fields are split into token-prefix shards. The browser fetches only shards relevant to the entered query. Full evidence is split into two-letter surname shards."
 };
 await writeFile(new URL("surname-index.json", root), JSON.stringify(surnameIndex, null, 2) + "\n");
 await writeFile(new URL("search-index.json", root), JSON.stringify(searchIndex, null, 2) + "\n");
-console.log(`Built ${records.length} compact records into ${Object.keys(shardManifest).length} token-prefix shards and ${Object.keys(letters).length} surname groups.`);
+console.log(`Built ${compactRecords.length} records into ${Object.keys(tokenManifest).length} search shards and ${fullGroups.size} two-letter surname shards.`);
