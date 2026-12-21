@@ -114,6 +114,7 @@ const searchIndex = {
   countries: [...new Set(records.flatMap(p => p.country_associations || []))].sort(),
   subject_counts: { human: records.filter(p => !/animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length, animal: records.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length },
   token_shards: shardManifest,
+  record_lookup: Object.fromEntries(records.map(p => [p.archive_id, p.shard])),
   description: "Searchable name and service fields are split into small token-prefix shards. The browser fetches only shards relevant to the entered query. Full evidence remains in surname-data letter files."
 };
 await writeFile(new URL("surname-index.json", root), JSON.stringify(surnameIndex, null, 2) + "\n");
