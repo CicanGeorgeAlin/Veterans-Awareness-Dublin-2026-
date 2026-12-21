@@ -56,3 +56,14 @@ GitHub Pages is the initial static presentation layer. The data format is delibe
 3. Record legal/reuse conditions before ingestion.
 4. Pilot a small, well-sourced batch across different countries and both wars.
 5. Test duplicate resolution, source citations, image rights, and search quality before expanding.
+
+
+## Historical-name and search architecture
+
+- The browser reads a small search manifest and fetches token-prefix shards relevant to the user's query. It does not download the complete searchable collection for every search.
+- Search terms are normalised for diacritics, punctuation and case. Search shards cover names, documented variants, transliterations, service identifiers, units, branches and country associations.
+- Full evidence records are generated into two-letter surname shards. Alphabet navigation first selects a letter and then a two-letter subgroup, so large letter groups can be opened in smaller partitions.
+- The canonical schema distinguishes display name, original recorded name, given names, family name, name order, original script, transliterations and documented variants. Family names are never inferred from the last word of a person's name.
+- Original source spelling and source references are preserved. A source-index entry remains distinct from an independently verified service biography.
+- Stable archive IDs resolve directly to the correct evidence shard.
+- The deployment builder validates IDs, war designation, record status and source references, and fails on duplicate archive IDs.
