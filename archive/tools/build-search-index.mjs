@@ -16,6 +16,14 @@ const normalize = value => String(value ?? "").normalize("NFKD")
   .replace(/[’']/g, " ").replace(/[-‐‑‒–—]/g, " ")
   .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
 
+const normalizationFixtures = [
+  ["Ștefan", "Stefan"], ["ȚĂRAN", "TARAN"], ["Müller", "Muller"],
+  ["O’Connor", "O Connor"], ["Jean-Luc", "Jean Luc"], ["Иванов", "Иванов"]
+];
+for (const [input, expected] of normalizationFixtures) {
+  if (normalize(input) !== normalize(expected)) throw new Error("Name normalisation test failed: " + input);
+}
+
 const tokensFor = record => {
   const values = [record.display_name, record.name_original, record.given_names,
     record.family_name, record.surname, record.service_number, record.rank,
@@ -31,7 +39,7 @@ for (const file of files) {
   const data = JSON.parse(await readFile(new URL(file, dataDir), "utf8"));
   if (!Array.isArray(data.records)) throw new Error(`${file}: records must be an array`);
   for (const record of data.records) {
-    if (!record.archive_id || !record.display_name && !record.name_original) throw new Error(`${file}: record missing stable ID or name`);
+    if (!record.archive_id || !/^(?:CVA|CICAN)-(?:WWI|WWII)-[A-Z0-9-]+$/.test(record.archive_id) || !record.display_name && !record.name_original) throw new Error(`${file}: record missing a valid stable ID or name`);
     if (seen.has(record.archive_id)) throw new Error(`Duplicate archive ID: ${record.archive_id}`);
     if (!["WWI", "WWII"].includes(record.conflict)) throw new Error(`${record.archive_id}: invalid conflict`);
     if (!["verified", "probable", "unverified", "conflicted", "rejected", "source_index"].includes(record.record_status)) throw new Error(`${record.archive_id}: invalid record status`);
