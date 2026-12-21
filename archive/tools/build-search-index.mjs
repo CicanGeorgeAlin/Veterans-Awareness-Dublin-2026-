@@ -1,5 +1,4 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
-import { join } from "node:path";
 
 const root = new URL("../", import.meta.url);
 const dataDir = new URL("../surname-data/", import.meta.url);
@@ -17,8 +16,8 @@ for (const file of files) {
     if (seen.has(record.archive_id)) throw new Error(`Duplicate archive ID: ${record.archive_id}`);
     seen.add(record.archive_id);
     const surname = String(record.surname || record.family_name || record.last_name || (record.display_name || record.name_original).trim().split(/\s+/).pop());
-    const letter = normalize(surname).slice(0, 1);
-    if (!/^[A-Z]$/.test(letter)) throw new Error(`${record.archive_id}: unsupported surname initial "${letter}"`);
+    const initial = normalize(surname).slice(0, 1);
+    const letter = /^[A-Z]$/.test(initial) ? initial : "OTHER";
     (letters[letter] ||= { count: 0, file: `surname-data/${letter}.json`, surnames: new Set() });
     letters[letter].count++;
     letters[letter].surnames.add(surname);
