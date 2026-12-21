@@ -6,7 +6,7 @@ Part of **Veteran Awareness Dublin 2026**.
 Build an evidence-first, internationally scoped discovery index for people who served in the armed forces during the First World War (1914–1918) and Second World War (1939–1945). The archive is not limited to casualties, famous figures, one nationality, or one service branch.
 
 ## Current stage
-This directory establishes the data contract and initial source catalogue. It does **not** claim that a complete global personnel database exists yet. The public records dataset starts empty until individual records have been researched and checked.
+This directory contains a growing, evidence-led public index. The current record count and surname-shard counts are maintained in `records.json` and `surname-index.json`; do not hard-code historical totals in documentation. The archive does **not** claim to be a complete global personnel database. Public entries may include clearly labelled `source_index` summaries where an institution's published index supports the stated details, even when the original personnel file has not been independently inspected.
 
 ## Files
 - `sources.json`: curated research-source register, including coverage and known limitations.
@@ -21,7 +21,7 @@ This directory establishes the data contract and initial source catalogue. It do
 - `conflicted`: credible sources disagree; disagreement is disclosed.
 - `rejected`: investigated and excluded, with reason retained internally.
 
-Only `verified` records should appear by default in public search. Other statuses may be exposed only through an explicitly labelled research/lead view in a later release.
+Public search may include `source_index` entries when their institutional source and exact limits are disclosed on the record. The interface must display each record's status clearly. `probable`, `unverified`, `conflicted`, and `rejected` research leads must never be presented as established service facts; any future public lead view must be explicitly separated from the main results.
 
 ## Evidence and identity rules
 1. A source must support the specific claim attached to it.
