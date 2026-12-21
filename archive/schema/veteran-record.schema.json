@@ -447,6 +447,20 @@
         "string",
         "null"
       ]
+    },
+    "surname": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source-supported family name used for alphabetical grouping. Never infer it solely from the final token of a personal name."
+    },
+    "subject_type": {
+      "enum": [
+        "human",
+        "animal",
+        "unknown"
+      ]
     }
   },
   "additionalProperties": false
