@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 const root = new URL("../", import.meta.url);
 const dataDir = new URL("../surname-data/", import.meta.url);
-const files = (await readdir(dataDir)).filter(name => /^[A-Z]\.json$/.test(name)).sort();
+const files = (await readdir(dataDir)).filter(name => /^(?:[A-Z]|OTHER)\.json$/.test(name)).sort();
 const records = [];
 const seen = new Set();
 const letters = {};
@@ -42,7 +42,7 @@ const compact = records.map(p => ({
   record_status: p.record_status || "unverified",
   subject_type: p.subject_type || "human",
   service_summary: p.service_summary || "",
-  shard: normalize(p.surname).slice(0, 1) + ".json"
+  shard: (/^[A-Z]$/.test(normalize(p.surname).slice(0, 1)) ? normalize(p.surname).slice(0, 1) : "OTHER") + ".json"
 }));
 const surnameIndex = {
   schema_version: 1,
