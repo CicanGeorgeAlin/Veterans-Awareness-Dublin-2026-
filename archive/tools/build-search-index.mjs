@@ -31,7 +31,8 @@ const tokensFor = record => {
     ...(record.name_variants || []), ...(record.aliases || []),
     ...(record.alternative_names || []),
     ...(record.transliterations || []).map(x => typeof x === "string" ? x : x.value),
-    ...(record.service_branch || []), ...(record.country_associations || [])];
+    ...(record.service_branch || []), ...(record.country_associations || []),
+    ...(record.source_references || record.sources || []).flatMap(source => [source.source_id, source.institution, source.title, source.record_reference])];
   return [...new Set(values.flatMap(value => normalize(value).split(" ").filter(Boolean)))];
 };
 
