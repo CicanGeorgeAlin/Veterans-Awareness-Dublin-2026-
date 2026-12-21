@@ -12,7 +12,10 @@ This directory contains a growing, evidence-led public index. The current record
 - `sources.json`: curated research-source register, including coverage and known limitations.
 - `records.json`: legacy catalogue manifest retained for compatibility. The individual source records are held in `surname-data/*.json`.
 - `surname-index.json`: lightweight A–Z counts and surname shard map, generated during deployment.
-- `search-index.json`: compact global name-search index, generated during deployment; it contains searchable identity/service fields but not the full source evidence.
+- `search-index.json`: compact search manifest listing four-character token-prefix shards, generated during deployment.
+- `search-data/`: generated token-prefix search shards, fetched on demand for each query.
+- `surname-data-2/`: generated two-letter surname evidence shards, fetched only when a family-name group or full record is opened.
+- `record-lookup.json`: generated stable archive-ID-to-evidence-shard map, fetched only for direct record links.
 - `tools/build-search-index.mjs`: reproducibly rebuilds both indexes and fails deployment if archive IDs are duplicated or a record lacks a stable ID/name.
 - `schema/veteran-record.schema.json`: validation contract for future records.
 - `index.html`: public search interface.
@@ -23,6 +26,7 @@ This directory contains a growing, evidence-led public index. The current record
 - `unverified`: submitted or discovered lead; not presented as established fact.
 - `conflicted`: credible sources disagree; disagreement is disclosed.
 - `rejected`: investigated and excluded, with reason retained internally.
+- `source_index`: transcribed from an institution's published catalogue/index; not the same as independent verification of a complete service file.
 
 Public search may include `source_index` entries when their institutional source and exact limits are disclosed on the record. The interface must display each record's status clearly. `probable`, `unverified`, `conflicted`, and `rejected` research leads must never be presented as established service facts; any future public lead view must be explicitly separated from the main results.
 
@@ -45,7 +49,7 @@ The catalogue points researchers to original custodians and discovery tools. It 
 Coverage is tracked by source, country, conflict, service branch, population type, date range, and digitisation/access status. Known gaps must be documented. No source is described as comprehensive unless its custodian explicitly establishes that scope.
 
 ## Search architecture
-The browser loads a compact search manifest and fetches only relevant token-prefix shards for a query. Full evidence is partitioned into two-letter surname shards and fetched only when a surname group or individual record is opened. Search normalisation removes diacritics and treats common apostrophe/hyphen variants consistently; it does not merge identities. Permanent profile links use the stable archive ID in the URL fragment. The deployment workflow rebuilds both indexes from the letter shards before publishing, and duplicate archive IDs stop the build.
+The browser loads a compact search manifest and fetches only relevant token-prefix shards for a query. Full evidence is partitioned into two-letter surname shards and fetched only when a surname group or individual record is opened. Search normalisation removes diacritics and treats common apostrophe/hyphen variants consistently. Four-character token-prefix shards are intersected across query terms, with limited one-edit typo matching; exact archive IDs use the separate lazy lookup. It does not merge identities. Permanent profile links use the stable archive ID in the URL fragment. The deployment workflow rebuilds both indexes from the letter shards before publishing, and duplicate archive IDs stop the build.
 
 ## Long-term architecture
 GitHub Pages is the initial static presentation layer. The data format is deliberately portable. At scale, search and ingestion should move to a dedicated database and search service, while this repository retains versioned schemas, source documentation, public exports, and deployment assets.
