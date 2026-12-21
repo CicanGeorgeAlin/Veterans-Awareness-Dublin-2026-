@@ -88,7 +88,7 @@ for (const file of files) {
     };
     compactRecords.push(compact);
     for (const token of tokensFor(record)) {
-      const prefixKey = token.slice(0, Math.min(3, token.length));
+      const prefixKey = token.slice(0, Math.min(4, token.length));
       if (!prefixKey) continue;
       if (!tokenShards.has(prefixKey)) tokenShards.set(prefixKey, new Map());
       tokenShards.get(prefixKey).set(record.archive_id, compact);
@@ -127,7 +127,7 @@ const searchIndex = {
   generated_from: "surname-data/*.json",
   record_count: compactRecords.length,
   strategy: "static-token-prefix-shards",
-  token_prefix_length: 3,
+  token_prefix_length: 4,
   shard_count: Object.keys(tokenManifest).length,
   token_shards: tokenManifest,
   countries: [...new Set(compactRecords.flatMap(p => p.country_associations || []))].sort(),
