@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21",
+  "record_count": 14,
+  "description": "Compact searchable fields only. Full evidence and source references remain in surname-data letter shards.",
+  "records": [
+    {
+      "archive_id": "CICAN-WWI-NZ-0002",
+      "display_name": "William Davis",
+      "name_original": "William Davis",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Davis",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "48178",
+      "rank": "Private",
+      "unit_or_formation": "25th Reinforcements, Wellington Infantry Regiment, B Company",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 48178, 25th Reinforcements, Wellington Infantry Regiment, B Company. This is a source-index summary, not an independently inspected service file.",
+      "shard": "D.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0009",
+      "display_name": "Martin Ellis",
+      "name_original": "Martin Ellis",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Ellis",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "52178",
+      "rank": "Private",
+      "unit_or_formation": "29th Reinforcements, Auckland Infantry Regiment, A Company",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 52178, 29th Reinforcements, Auckland Infantry Regiment, A Company. This is a source-index summary, not an independently inspected service file.",
+      "shard": "E.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0013",
+      "display_name": "James Irwin",
+      "name_original": "James Irwin",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Irwin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "47892",
+      "rank": "Private",
+      "unit_or_formation": "26th Reinforcements, E Company, NZEF",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 47892, 26th Reinforcements, E Company, NZEF. This is a source-index summary, not an independently inspected service file.",
+      "shard": "I.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0006",
+      "display_name": "William James",
+      "name_original": "William James",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "James",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "26/453",
+      "rank": "Lance Corporal",
+      "unit_or_formation": "NZ Rifle Brigade, 4th Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Lance Corporal, service number 26/453, NZ Rifle Brigade, 4th Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "J.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0014",
+      "display_name": "William Roy Kelly",
+      "name_original": "William Roy Kelly",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Kelly",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "59661",
+      "rank": "Private",
+      "unit_or_formation": "30th Reinforcements, F Company, NZEF",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 59661, 30th Reinforcements, F Company, NZEF. This is a source-index summary, not an independently inspected service file.",
+      "shard": "K.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0003",
+      "display_name": "Alexander Mitchell",
+      "name_original": "Alexander Mitchell",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Mitchell",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "23/209",
+      "rank": "Rifleman",
+      "unit_or_formation": "NZ Rifle Brigade, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Rifleman, service number 23/209, NZ Rifle Brigade, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "M.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0007",
+      "display_name": "Ernest Martin",
+      "name_original": "Ernest Martin",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Martin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "22505",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 2nd Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 22505, Auckland Infantry Regiment, 2nd Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "M.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0011",
+      "display_name": "William Henry Martin",
+      "name_original": "William Henry Martin",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Martin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "25/996",
+      "rank": "Rifleman",
+      "unit_or_formation": "NZ Rifle Brigade",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Rifleman, service number 25/996, NZ Rifle Brigade. This is a source-index summary, not an independently inspected service file.",
+      "shard": "M.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0012",
+      "display_name": "George Aaron McDonald",
+      "name_original": "George Aaron McDonald",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "McDonald",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "33577",
+      "rank": "Private",
+      "unit_or_formation": "NZEF, 21st Reinforcements, E Company",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 33577, NZEF, 21st Reinforcements, E Company. This is a source-index summary, not an independently inspected service file.",
+      "shard": "M.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0001",
+      "display_name": "Arthur Wilson",
+      "name_original": "Arthur Wilson",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Wilson",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "26730",
+      "rank": "Private",
+      "unit_or_formation": "3rd NZ (Rifles) Brigade",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 26730, 3rd NZ (Rifles) Brigade. This is a source-index summary, not an independently inspected service file.",
+      "shard": "W.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0004",
+      "display_name": "Herbert James West",
+      "name_original": "Herbert James West",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "West",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "14893",
+      "rank": "Corporal",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Corporal, service number 14893, Auckland Infantry Regiment, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "W.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0005",
+      "display_name": "Harold Woodburn Wilson",
+      "name_original": "Harold Woodburn Wilson",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Wilson",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "1/310",
+      "rank": "Sergeant",
+      "unit_or_formation": "NZ Rifle Brigade, 4th Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Sergeant, service number 1/310, NZ Rifle Brigade, 4th Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "W.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0008",
+      "display_name": "Frederick Joseph Wheeler",
+      "name_original": "Frederick Joseph Wheeler",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Wheeler",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "12/3504",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 12/3504, Auckland Infantry Regiment, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "shard": "W.json"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0010",
+      "display_name": "Alfred Hardy Walton",
+      "name_original": "Alfred Hardy Walton",
+      "name_variants": [],
+      "aliases": [],
+      "alternative_names": [],
+      "surname": "Walton",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "39569",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 39569, Auckland Infantry Regiment. This is a source-index summary, not an independently inspected service file.",
+      "shard": "W.json"
+    }
+  ]
+}
