@@ -29,6 +29,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Check archive index builder syntax
+        run: node --check archive/tools/build-search-index.mjs
+
       - name: Build and validate archive search indexes
         run: node archive/tools/build-search-index.mjs
 
