@@ -111,6 +111,8 @@ const searchIndex = {
   strategy: "static-token-prefix-shards",
   token_prefix_length: 3,
   shard_count: Object.keys(shardManifest).length,
+  countries: [...new Set(records.flatMap(p => p.country_associations || []))].sort(),
+  subject_counts: { human: records.filter(p => !/animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length, animal: records.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length },
   token_shards: shardManifest,
   description: "Searchable name and service fields are split into small token-prefix shards. The browser fetches only shards relevant to the entered query. Full evidence remains in surname-data letter files."
 };
