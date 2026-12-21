@@ -88,12 +88,12 @@ for (const file of files) {
 
 await mkdir(searchDir, { recursive: true });
 await mkdir(surnameDir, { recursive: true });
-for (const name of await readdir(searchDir)) if (/^[a-z0-9_-]+\.json$/.test(name)) await (await import("node:fs/promises")).unlink(new URL(name, searchDir));
+for (const name of await readdir(searchDir)) if (/^u[0-9a-f-]+\.json$/.test(name)) await (await import("node:fs/promises")).unlink(new URL(name, searchDir));
 for (const name of await readdir(surnameDir)) if (/^[A-Z_]+\.json$/.test(name)) await (await import("node:fs/promises")).unlink(new URL(name, surnameDir));
 
 const tokenManifest = {};
 for (const [prefix, docs] of [...tokenShards].sort(([a], [b]) => a.localeCompare(b))) {
-  const name = `${prefix}.json`;
+  const name = `u${[...prefix].map(ch => ch.codePointAt(0).toString(16)).join("-")}.json`;
   const values = [...docs.values()];
   await writeFile(new URL(name, searchDir), JSON.stringify({ prefix, count: values.length, records: values }) + "\n");
   tokenManifest[prefix] = { file: `search-data/${name}`, count: values.length };
