@@ -267,7 +267,7 @@ let currentPage=1;
 let activeLetter="";
 let activePrefix="";
 function subjectOf(p){const v=[p.subject_type,p.entity_type,p.record_type,p.category,p.subject].filter(Boolean).join(" ").toLowerCase();return /animal|canine|dog|horse|equine|pigeon|mule|mascot/.test(v)?"animal":"human"}
-function normalizeSearch(value){return String(value??"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().trim()}
+function normalizeSearch(value){return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().trim()}
 function searchableRecord(p){return [p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,p.archive_id,...(p.name_variants||[]),...(p.aliases||[]),...(p.alternative_names||[])].filter(Boolean).join(" ")}
 function surnameOf(p){const explicit=p.surname||p.family_name||p.last_name;if(explicit)return String(explicit).trim();const name=String(p.display_name||p.name_original||"").trim();return name.split(/\s+/).filter(Boolean).pop()||""}
 function updateAlphabet(){const counts=surnameIndex?.letters||{};document.querySelectorAll("#surnameAlphabet [data-letter]").forEach(b=>{const letter=b.dataset.letter;const count=letter?(counts[letter]?.count||0):(surnameIndex?.record_count||0);b.disabled=!!letter&&!count;b.setAttribute("aria-pressed",String(letter===activeLetter));b.textContent=letter?(letter+" "+count):("ALL NAMES "+count);b.setAttribute("aria-label",letter?(letter+", "+count+" records"):(count+" records, load all names"));b.title=count+" published record(s)";});$("alphabetHint").textContent=loading?"Loading records…":activeLetter?"Showing surnames beginning with "+activeLetter:"Choose a letter to browse";}
