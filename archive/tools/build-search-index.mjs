@@ -36,7 +36,7 @@ for (const file of files) {
     if (!["WWI", "WWII"].includes(record.conflict)) throw new Error(`${record.archive_id}: invalid conflict`);
     if (!["verified", "probable", "unverified", "conflicted", "rejected", "source_index"].includes(record.record_status)) throw new Error(`${record.archive_id}: invalid record status`);
     const refs = Array.isArray(record.source_references) ? record.source_references : record.sources;
-    if (!Array.isArray(refs) || !refs.length || refs.some(source => typeof source.url !== "string" || !/^https?:\/\//.test(source.url))) throw new Error(\`${record.archive_id}: missing or invalid source references\`);
+    if (!Array.isArray(refs) || !refs.length || refs.some(source => typeof source.url !== "string" || !(source.url.startsWith("https://") || source.url.startsWith("http://")))) throw new Error(record.archive_id + ": missing or invalid source references");
     seen.add(record.archive_id);
 
     const surname = String(record.family_name || record.surname || record.last_name || "");
