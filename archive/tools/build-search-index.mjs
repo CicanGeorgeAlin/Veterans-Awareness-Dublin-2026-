@@ -34,8 +34,8 @@ for (const file of files) {
     if (!record.archive_id || !record.display_name && !record.name_original) throw new Error(`${file}: record missing stable ID or name`);
     if (seen.has(record.archive_id)) throw new Error(`Duplicate archive ID: ${record.archive_id}`);
     if (!["WWI", "WWII"].includes(record.conflict)) throw new Error(`${record.archive_id}: invalid conflict`);
-    if (!record.record_status) throw new Error(`${record.archive_id}: missing record status`);
-    if (!Array.isArray(record.source_references) && !Array.isArray(record.sources)) throw new Error(`${record.archive_id}: missing source references`);
+    if (!["verified", "probable", "unverified", "conflicted", "rejected", "source_index"].includes(record.record_status)) throw new Error(`${record.archive_id}: invalid record status`);
+    const refs = Array.isArray(record.source_references) ? record.source_references : record.sources;\n    if (!Array.isArray(refs) || !refs.length || refs.some(source => typeof source.url !== "string" || !/^https?:\\/\\//.test(source.url))) throw new Error(`${record.archive_id}: missing or invalid source references`);
     seen.add(record.archive_id);
 
     const surname = String(record.family_name || record.surname || record.last_name || "");
