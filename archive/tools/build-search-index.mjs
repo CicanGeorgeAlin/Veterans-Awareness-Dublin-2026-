@@ -56,7 +56,7 @@ for (const file of files) {
     const compact = {
       archive_id: record.archive_id,
       display_name: record.display_name || record.name_original || "",
-      name_original: record.name_original || record.display_name || "",
+      name_original: record.name_original || "",
       given_names: record.given_names || "",
       family_name: record.family_name || surname,
       surname,
@@ -72,7 +72,7 @@ for (const file of files) {
       rank: record.rank || "",
       unit_or_formation: record.unit_or_formation || "",
       record_status: record.record_status,
-      subject_type: record.subject_type || "human",
+      subject_type: record.subject_type || "unknown",
       service_summary: record.service_summary || "",
       shard
     };
@@ -123,8 +123,9 @@ const searchIndex = {
   record_lookup: Object.fromEntries(compactRecords.map(p => [p.archive_id, p.shard])),
   countries: [...new Set(compactRecords.flatMap(p => p.country_associations || []))].sort(),
   subject_counts: {
-    human: compactRecords.filter(p => !/animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length,
-    animal: compactRecords.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length
+    human: compactRecords.filter(p => p.subject_type === "human").length,
+    animal: compactRecords.filter(p => /animal|canine|dog|horse|equine|pigeon|mule|mascot/i.test(p.subject_type || "")).length,
+    unknown: compactRecords.filter(p => p.subject_type === "unknown").length
   },
   description: "Searchable name and service fields are split into token-prefix shards. The browser fetches only shards relevant to the entered query. Full evidence is split into two-letter surname shards."
 };
