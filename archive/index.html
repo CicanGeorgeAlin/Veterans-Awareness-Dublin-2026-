@@ -257,6 +257,9 @@ footer{padding:28px 0;background:#211e24;color:#cfc7cf;font-size:13px}.footer-in
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let people=[];
+let surnameIndex=null;
+let loadedLetters=new Set();
+let loading=false;
 const PAGE_SIZE=20;
 let currentPage=1;
 let activeLetter="";
@@ -264,7 +267,7 @@ function subjectOf(p){const v=[p.subject_type,p.entity_type,p.record_type,p.cate
 function normalizeSearch(value){return String(value??"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase().trim()}
 function searchableRecord(p){return [p.display_name,p.name_original,p.service_number,p.rank,p.unit_or_formation,p.archive_id,...(p.name_variants||[]),...(p.aliases||[]),...(p.alternative_names||[])].filter(Boolean).join(" ")}
 function surnameOf(p){const explicit=p.surname||p.family_name||p.last_name;if(explicit)return String(explicit).trim();const name=String(p.display_name||p.name_original||"").trim();return name.split(/\s+/).filter(Boolean).pop()||""}
-function updateAlphabet(){const counts={};for(const p of people){const letter=normalizeSearch(surnameOf(p)).charAt(0).toUpperCase();if(/[A-Z]/.test(letter))counts[letter]=(counts[letter]||0)+1}document.querySelectorAll("#surnameAlphabet [data-letter]").forEach(b=>{const letter=b.dataset.letter;const count=letter?counts[letter]||0:people.length;b.disabled=!!letter&&!count;b.setAttribute("aria-pressed",String(letter===activeLetter));b.textContent=letter?(letter+" "+count):("ALL NAMES "+count);b.setAttribute("aria-label",letter?(letter+", "+count+" surnames"):(count+" names, clear letter filter"));b.title=count+" matching surname(s)";});$("alphabetHint").textContent=activeLetter?"Showing surnames beginning with "+activeLetter:"Choose a letter to browse";}
+function updateAlphabet(){const counts=surnameIndex?.letters||{};document.querySelectorAll("#surnameAlphabet [data-letter]").forEach(b=>{const letter=b.dataset.letter;const count=letter?(counts[letter]?.count||0):(surnameIndex?.record_count||0);b.disabled=!!letter&&!count;b.setAttribute("aria-pressed",String(letter===activeLetter));b.textContent=letter?(letter+" "+count):("ALL NAMES "+count);b.setAttribute("aria-label",letter?(letter+", "+count+" records"):(count+" records, load all names"));b.title=count+" published record(s)";});$("alphabetHint").textContent=loading?"Loading records…":activeLetter?"Showing surnames beginning with "+activeLetter:"Choose a letter to browse";}
 function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
 function renderPeople(){
  const q=normalizeSearch($("personQuery").value),war=$("warFilter").value,country=$("countryFilter").value,status=$("statusFilter").value,subject=$("subjectFilter").value;
@@ -290,30 +293,20 @@ function renderPeople(){
  $("nextPage").disabled=currentPage>=totalPages;
 }
 function showRecord(index){const p=people[index];if(!p)return;const fields=[["Name",p.display_name||p.name_original],["Name variants",(p.name_variants||[]).join(" · ")],["Conflict",p.conflict],["Countries",(p.country_associations||[]).join(" · ")],["Record status",p.record_status],["Service number",p.service_number],["Rank",p.rank],["Unit or formation",p.unit_or_formation],["Service summary",p.service_summary],["Archive ID",p.archive_id],["Source",p.attribution],["Source record", (p.source_references||[]).map(s=>s.institution+" · "+s.record_reference+" · "+s.url).join(" | ")],["Reuse licence",(p.source_references||[]).map(s=>s.licence).filter(Boolean).join(" · ")],["Verification note",p.verification_note]];$("dialogTitle").textContent=p.display_name||p.name_original||"Unnamed record";$("dialogBody").innerHTML='<div class="detail-list">'+fields.filter(x=>x[1]).map(([k,v])=>'<div class="detail-item"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join("")+'</div><div class="dialog-note">Only information present in the published archive record is displayed. Missing details have not been inferred. Consult original collections before drawing conclusions.</div>';const d=$("profileDialog");if(typeof d.showModal==="function")d.showModal();else d.setAttribute("open","")}
-async function init(){
- try{
-  const dataUrl=new URL("/Veterans-Awareness-Dublin-2026-/archive/records.json",window.location.origin);
-  const pr=await fetch(dataUrl.href,{cache:"no-store"});
-  if(!pr.ok)throw Error("Archive data could not be loaded.");
-  const pd=await pr.json();
-  people=Array.isArray(pd.records)?pd.records:[];
-  const countries=[...new Set(people.flatMap(p=>p.country_associations||[]))].sort();
-  updateAlphabet();
-  $("countryFilter").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("");
-  renderPeople();
- }catch(error){
-  $("peopleResults").innerHTML='<div class="empty">The people and animal index is temporarily unavailable. Please try again later. No records are being fabricated.</div>';
-  $("searchSummary").textContent="Archive data unavailable.";console.error(error);
- }
-}
-$("personSearch").addEventListener("click",()=>{currentPage=1;renderPeople()});
-$("surnameAlphabet").addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b||b.disabled)return;activeLetter=b.dataset.letter;currentPage=1;renderPeople();$("peopleResults").scrollIntoView({behavior:"smooth",block:"start"})});
+async function fetchJson(path){const url=new URL("/Veterans-Awareness-Dublin-2026-/archive/"+path,window.location.origin);const response=await fetch(url.href,{cache:"no-store"});if(!response.ok)throw Error("Could not load "+path);return response.json()}
+function updateCountries(){const countries=[...new Set(people.flatMap(p=>p.country_associations||[]))].sort();$("countryFilter").innerHTML='<option value="">All countries</option>'+countries.map(c=>'<option value="'+esc(c)+'">'+esc(c)+'</option>').join("")}
+async function loadLetter(letter){if(loadedLetters.has(letter))return;const entry=surnameIndex?.letters?.[letter];if(!entry)return;loading=true;updateAlphabet();try{const shard=await fetchJson(entry.file);if(!Array.isArray(shard.records)||shard.records.length!==entry.count)throw Error("Surname shard count mismatch for "+letter);people.push(...shard.records);loadedLetters.add(letter);updateCountries()}finally{loading=false;updateAlphabet()}}
+async function loadAllLetters(){for(const letter of Object.keys(surnameIndex?.letters||{}))await loadLetter(letter)}
+async function init(){try{surnameIndex=await fetchJson("surname-index.json");if(!surnameIndex||!surnameIndex.letters)throw Error("Surname index is invalid.");updateAlphabet();$("peopleResults").innerHTML='<div class="empty">Choose a letter above to load that surname group. Select ALL NAMES to load the complete published index, or enter a name to search across all groups.</div>';$("searchSummary").textContent=surnameIndex.record_count+" published records indexed across "+Object.keys(surnameIndex.letters).length+" surname groups. Choose a letter to begin.";}catch(error){$("peopleResults").innerHTML='<div class="empty">The surname index is temporarily unavailable. Please try again later. No records are being fabricated.</div>';$("searchSummary").textContent="Archive index unavailable.";console.error(error)}}
+async function ensureSearchData(){if(people.length===surnameIndex?.record_count)return;loading=true;updateAlphabet();try{await loadAllLetters()}finally{loading=false;updateAlphabet()}}
+$("personSearch").addEventListener("click",async()=>{await ensureSearchData();currentPage=1;renderPeople()});
+$("surnameAlphabet").addEventListener("click",async e=>{const b=e.target.closest("[data-letter]");if(!b||b.disabled)return;activeLetter=b.dataset.letter;currentPage=1;try{if(activeLetter)await loadLetter(activeLetter);else await ensureSearchData();renderPeople();$("peopleResults").scrollIntoView({behavior:"smooth",block:"start"})}catch(error){$("searchSummary").textContent="Could not load this surname group. Please try again.";console.error(error)}});
 $("previousPage").addEventListener("click",()=>{if(currentPage>1){currentPage--;renderPeople();$("search").scrollIntoView({behavior:"smooth",block:"start"})}});
 $("nextPage").addEventListener("click",()=>{currentPage++;renderPeople();$("search").scrollIntoView({behavior:"smooth",block:"start"})});
 $("peopleResults").addEventListener("click",e=>{const b=e.target.closest("[data-record-index]");if(b)showRecord(Number(b.dataset.recordIndex))});$("dialogClose").addEventListener("click",()=>$("profileDialog").close());$("profileDialog").addEventListener("click",e=>{if(e.target===$("profileDialog"))$("profileDialog").close()});
-$("personQuery").addEventListener("input",()=>{currentPage=1;renderPeople()});
-$("personQuery").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();currentPage=1;renderPeople()}});
-["warFilter","countryFilter","statusFilter","subjectFilter"].forEach(id=>$(id).addEventListener("change",()=>{currentPage=1;renderPeople()}));
+$("personQuery").addEventListener("input",async()=>{currentPage=1;if($("personQuery").value.trim()){try{await ensureSearchData();renderPeople()}catch(error){$("searchSummary").textContent="Search data could not be loaded.";console.error(error)}}else if(people.length)renderPeople()});
+$("personQuery").addEventListener("keydown",async e=>{if(e.key==="Enter"){e.preventDefault();await ensureSearchData();currentPage=1;renderPeople()}});
+["warFilter","countryFilter","statusFilter","subjectFilter"].forEach(id=>$(id).addEventListener("change",async()=>{await ensureSearchData();currentPage=1;renderPeople()}));
 // Navigation uses visible section links; no dropdown interaction is required.
 init();
 </script>
