@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "record_count": 14,
+  "generated_from": "records.json",
+  "letters": {
+    "D": {
+      "count": 1,
+      "file": "surname-data/D.json",
+      "surnames": [
+        "Davis"
+      ]
+    },
+    "E": {
+      "count": 1,
+      "file": "surname-data/E.json",
+      "surnames": [
+        "Ellis"
+      ]
+    },
+    "I": {
+      "count": 1,
+      "file": "surname-data/I.json",
+      "surnames": [
+        "Irwin"
+      ]
+    },
+    "J": {
+      "count": 1,
+      "file": "surname-data/J.json",
+      "surnames": [
+        "James"
+      ]
+    },
+    "K": {
+      "count": 1,
+      "file": "surname-data/K.json",
+      "surnames": [
+        "Kelly"
+      ]
+    },
+    "M": {
+      "count": 4,
+      "file": "surname-data/M.json",
+      "surnames": [
+        "Martin",
+        "McDonald",
+        "Mitchell"
+      ]
+    },
+    "W": {
+      "count": 5,
+      "file": "surname-data/W.json",
+      "surnames": [
+        "Walton",
+        "West",
+        "Wheeler",
+        "Wilson"
+      ]
+    }
+  }
+}
