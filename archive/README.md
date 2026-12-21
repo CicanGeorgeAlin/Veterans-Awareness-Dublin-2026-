@@ -10,7 +10,10 @@ This directory contains a growing, evidence-led public index. The current record
 
 ## Files
 - `sources.json`: curated research-source register, including coverage and known limitations.
-- `records.json`: published individual profiles. Initially empty.
+- `records.json`: legacy catalogue manifest retained for compatibility. The individual source records are held in `surname-data/*.json`.
+- `surname-index.json`: lightweight A–Z counts and surname shard map, generated during deployment.
+- `search-index.json`: compact global name-search index, generated during deployment; it contains searchable identity/service fields but not the full source evidence.
+- `tools/build-search-index.mjs`: reproducibly rebuilds both indexes and fails deployment if archive IDs are duplicated or a record lacks a stable ID/name.
 - `schema/veteran-record.schema.json`: validation contract for future records.
 - `index.html`: public search interface.
 
@@ -40,6 +43,9 @@ The catalogue points researchers to original custodians and discovery tools. It 
 
 ## Coverage policy
 Coverage is tracked by source, country, conflict, service branch, population type, date range, and digitisation/access status. Known gaps must be documented. No source is described as comprehensive unless its custodian explicitly establishes that scope.
+
+## Search architecture
+The browser loads the compact global index so name searches, spelling-normalised matching, suggestions, filters and pagination do not download full evidence files. Full source references and verification notes are fetched only when a person opens an individual record. Search normalisation removes diacritics and treats common apostrophe/hyphen variants consistently; it does not merge identities. Permanent profile links use the stable archive ID in the URL fragment. The deployment workflow rebuilds both indexes from the letter shards before publishing, and duplicate archive IDs stop the build.
 
 ## Long-term architecture
 GitHub Pages is the initial static presentation layer. The data format is deliberately portable. At scale, search and ingestion should move to a dedicated database and search service, while this repository retains versioned schemas, source documentation, public exports, and deployment assets.
