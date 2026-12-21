@@ -1,0 +1,138 @@
+{
+  "letter": "M",
+  "count": 4,
+  "records": [
+    {
+      "archive_id": "CICAN-WWI-NZ-0003",
+      "display_name": "Alexander Mitchell",
+      "name_original": "Alexander Mitchell",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "23/209",
+      "rank": "Rifleman",
+      "unit_or_formation": "NZ Rifle Brigade, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Rifleman, service number 23/209, NZ Rifle Brigade, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C10827",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10827",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Mitchell"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0007",
+      "display_name": "Ernest Martin",
+      "name_original": "Ernest Martin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "22505",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 2nd Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 22505, Auckland Infantry Regiment, 2nd Battalion. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C10426",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10426",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Martin"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0011",
+      "display_name": "William Henry Martin",
+      "name_original": "William Henry Martin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "25/996",
+      "rank": "Rifleman",
+      "unit_or_formation": "NZ Rifle Brigade",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Rifleman, service number 25/996, NZ Rifle Brigade. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C10453",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C10453",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Martin"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0012",
+      "display_name": "George Aaron McDonald",
+      "name_original": "George Aaron McDonald",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "33577",
+      "rank": "Private",
+      "unit_or_formation": "NZEF, 21st Reinforcements, E Company",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 33577, NZEF, 21st Reinforcements, E Company. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C83951",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C83951",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "McDonald"
+    }
+  ]
+}

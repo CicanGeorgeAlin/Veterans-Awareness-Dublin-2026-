@@ -1,0 +1,171 @@
+{
+  "letter": "W",
+  "count": 5,
+  "records": [
+    {
+      "archive_id": "CICAN-WWI-NZ-0001",
+      "display_name": "Arthur Wilson",
+      "name_original": "Arthur Wilson",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "26730",
+      "rank": "Private",
+      "unit_or_formation": "3rd NZ (Rifles) Brigade",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 26730, 3rd NZ (Rifles) Brigade. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C78109",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C78109",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Wilson"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0004",
+      "display_name": "Herbert James West",
+      "name_original": "Herbert James West",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "14893",
+      "rank": "Corporal",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Corporal, service number 14893, Auckland Infantry Regiment, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C16659",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C16659",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "West"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0005",
+      "display_name": "Harold Woodburn Wilson",
+      "name_original": "Harold Woodburn Wilson",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "1/310",
+      "rank": "Sergeant",
+      "unit_or_formation": "NZ Rifle Brigade, 4th Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Sergeant, service number 1/310, NZ Rifle Brigade, 4th Battalion. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C13546",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C13546",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Wilson"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0008",
+      "display_name": "Frederick Joseph Wheeler",
+      "name_original": "Frederick Joseph Wheeler",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "12/3504",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment, 1st Battalion",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 12/3504, Auckland Infantry Regiment, 1st Battalion. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C16696",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C16696",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Wheeler"
+    },
+    {
+      "archive_id": "CICAN-WWI-NZ-0010",
+      "display_name": "Alfred Hardy Walton",
+      "name_original": "Alfred Hardy Walton",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "39569",
+      "rank": "Private",
+      "unit_or_formation": "Auckland Infantry Regiment",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 39569, Auckland Infantry Regiment. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C17708",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C17708",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Walton"
+    }
+  ]
+}

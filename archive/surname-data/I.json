@@ -1,0 +1,39 @@
+{
+  "letter": "I",
+  "count": 1,
+  "records": [
+    {
+      "archive_id": "CICAN-WWI-NZ-0013",
+      "display_name": "James Irwin",
+      "name_original": "James Irwin",
+      "conflict": "WWI",
+      "country_associations": [
+        "New Zealand"
+      ],
+      "service_branch": [
+        "New Zealand Expeditionary Force"
+      ],
+      "service_number": "47892",
+      "rank": "Private",
+      "unit_or_formation": "26th Reinforcements, E Company, NZEF",
+      "record_status": "source_index",
+      "subject_type": "human",
+      "service_summary": "Published Auckland Museum Online Cenotaph index entry: Private, service number 47892, 26th Reinforcements, E Company, NZEF. This is a source-index summary, not an independently inspected service file.",
+      "source_references": [
+        {
+          "source_id": "NZ-ONLINE-CENOTAPH",
+          "institution": "Auckland War Memorial Museum",
+          "title": "Online Cenotaph individual service record",
+          "record_reference": "C7531",
+          "url": "https://www.aucklandmuseum.com/war-memorial/online-cenotaph/record/C7531",
+          "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+          "attribution": "Auckland War Memorial Museum, Online Cenotaph",
+          "access_date": "2026-12-20"
+        }
+      ],
+      "attribution": "Auckland War Memorial Museum — Online Cenotaph (CC BY 3.0)",
+      "verification_note": "Transcribed from the museum's published individual index entry in research batch 004. Original personnel file not independently inspected. This record is published as a source-index entry, not a fully verified service biography.",
+      "surname": "Irwin"
+    }
+  ]
+}
